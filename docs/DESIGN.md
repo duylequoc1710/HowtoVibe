@@ -1,0 +1,41 @@
+# Thiết kế giao diện HowtoVibe
+
+Đọc trước khi sửa `site/index.html`, `site/style.css` hoặc phần vẽ trang trong `site/app.js`. Mỗi dòng: quyết định, rồi lý do.
+
+## Nguyên tắc
+- **Mỗi màn hình một việc.** Trang chủ: tả hoặc chọn chủ đề. Chủ đề: chọn một mục. Một mục: hiểu nó, rồi lấy câu cho AI. Bản cũ có ba bộ điều hướng và 195 thẻ cùng lúc nên người xem không biết bắt đầu từ đâu.
+- **Bớt trước khi thêm.** Phân chia bằng khoảng trắng và đường kẻ mảnh, không bằng hộp. Nền xám chỉ dành cho hình minh hoạ và câu để sao chép.
+- **Chuyển động ở nơi đang nhìn.** Hình nhỏ đứng yên với khung xám, chỉ chạy và lên màu xanh khi được chỉ vào hoặc nhận bàn phím. Hình lớn ở trang một mục thì luôn chạy. Trên điện thoại hình nhỏ đứng yên.
+
+## Màn hình
+| Màn hình | Địa chỉ | Cách bày |
+|---|---|---|
+| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ, rồi 12 ô: 11 chủ đề và "sáu lớp" |
+| Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
+| Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
+| Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
+| Một mục | `#id` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
+
+- Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
+- Phần "Nói với AI" cho sẵn câu dùng được ngay; các ô điền nằm sau "Chỉnh câu cho đúng ý bạn", vì mở trang ra gặp biểu mẫu dài làm người mới ngại. Nút chỉnh đứng trên câu để trên điện thoại, chọn xong lướt xuống là thấy câu đã đổi.
+- Hình đại diện của mỗi chủ đề khai báo ở `COVER` trong `app.js`.
+
+## Chữ
+- Be Vietnam Pro, 400, 500 và 600: vẽ cho tiếng Việt nên dấu không dính vào chữ. Một phông cho cả trang.
+- Trang chủ 36 đến 72px, tên trang 34 đến 48px, đoạn dẫn 18 đến 19px, chữ thường 17px (điện thoại 16px), chữ phụ nhỏ nhất 14px.
+
+## Màu
+Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
+- `--ink` chữ chính, `--soft` chữ phụ (đều đạt tương phản 4,5:1), `--wash` nền hình, `--rule` đường kẻ, `--edge` viền ô nhập (đạt 3:1).
+- `--sel` màu xanh: khung quanh thứ đang được gọi tên, viền khi dùng bàn phím, lựa chọn đang bật. Không dùng để trang trí. "Cái này" ở trang chủ có khung xanh vì đó chính là thứ đang hỏi tên.
+
+## Khoảng cách và khổ màn hình
+- Nội dung rộng tối đa 1120px. Trang một mục có một trục dọc: cột trái 340px, mọi thứ bên phải thẳng mép với hình.
+- Mốc: 1080, 860 và 700px. Dưới 700px lưới còn 2 cột, nhãn nằm trên chữ, ô tìm bám mép trên.
+- Vùng bấm của nút cao ít nhất 44px. Hình bo 16px, nút chính và ô tìm bo tròn hẳn.
+
+## Bẫy
+- Lớp của trang mang tiền tố `pg-` vì hình minh hoạ dùng tên lớp ngắn; `check.mjs` chặn trùng.
+- Khung xám của hình nhỏ có thêm viền mảnh màu nền, nếu bỏ thì khung chìm mất trên nền tối của Modal, Drawer.
+- `id` trong trang không được trùng `id` của mục (đã gặp với `hero` và `tabs`), nếu không trình duyệt tự cuộn tới đó.
+- Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 195 mục phải chia đôi.

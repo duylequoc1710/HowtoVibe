@@ -6,8 +6,22 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 31/12/2026: Giao diện mới, tối giản hơn
+
+- **Yêu cầu:** dựng lại giao diện hiện đại và tối giản hơn, dễ hiểu cho người thường; giữ nguyên nội dung, tìm kiếm và địa chỉ.
+- **Đã làm:** trang chủ còn một ô tìm và 12 ô chủ đề; mỗi chủ đề và phần "sáu lớp" có trang riêng (`#sau-lop`); kết quả tìm đưa mục khớp nhất lên lớn; trang một mục mở đầu bằng hình và lời giải thích, phần chỉnh câu gập lại.
+- **Quyết định:** ghi trong [DESIGN.md](DESIGN.md).
+- **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% (vi) và 97% (en). 195 mục, 11 chủ đề và trang sáu lớp mở ở hai ngôn ngữ, khổ 375, 768, 1360px: không tràn ngang, không lỗi. Một AI không tham gia dựng đã rà ảnh chụp một vòng, đã sửa theo.
+- **Chưa kiểm:** Safari, Firefox, điện thoại thật, trình đọc màn hình.
+- **Còn yếu:** ở chế độ tối, các hình có nền bị làm mờ (Modal, Drawer) chênh sáng tối ít, do màu trong `demo.css`; muốn sửa phải rà lại cả 195 hình.
+- **Việc còn lại:** thêm liên kết tới `docs/DESIGN.md` vào `CLAUDE.md` (auto mode chặn sửa tệp này, cần chủ dự án đồng ý); nối Vercel.
+- **Đo:** không đo.
 
 ---
 

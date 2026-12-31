@@ -7,8 +7,8 @@ const UI = {
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
-    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', found: 'Kết quả', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
-    topics: 'Hoặc xem theo chủ đề', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
+    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
+    topics: 'Hoặc xem theo chủ đề', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
@@ -18,8 +18,8 @@ const UI = {
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
-    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', found: 'Results', still: 'Stop motion', play: 'Play motion', all: 'All topics',
-    topics: 'Or browse by topic', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
+    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', all: 'All topics',
+    topics: 'Or browse by topic', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
 };
@@ -57,7 +57,7 @@ const refit = () => document.querySelectorAll('.pic,.fit').forEach(e => fit.obse
 const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>`;
 const cell = t => `<a class="pg-cell pg-mini" href="#${t.id}">${pic(t)}<h2>${t.name}</h2><p>${t[LANG].title}</p></a>`;
 const row = (t, title, text) => `<a class="pg-row pg-mini" href="#${t.id}">${pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p></div></a>`;
-const turn = (prev, next, name, words) => `<nav class="pg-turn">${prev ? `<a href="#${prev.id}"><small>${u(words[0])}</small>${name(prev)}</a>` : '<span></span>'}${next ? `<a href="#${next.id}"><small>${u(words[1])}</small>${name(next)}</a>` : ''}</nav>`;
+const turn = (prev, next, name, words) => `<nav class="pg-turn">${prev ? `<a href="#${prev.id}"><small>← ${u(words[0])}</small>${name(prev)}</a>` : '<span></span>'}${next ? `<a href="#${next.id}"><small>${u(words[1])} →</small>${name(next)}</a>` : ''}</nav>`;
 const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
 
 function screen() {
@@ -81,7 +81,7 @@ function renderTopic(g) {
 function renderLayers() {
   $('layers').innerHTML = `${backHome()}<h1 tabindex="-1">${u('lens')}</h1><p class="pg-note">${u('lensNote')}</p>
   <div class="pg-lens"><div><ol id="layer-list">${LAYERS.map((l, n) => `<li><button data-n="${n}">${l[LANG][0]}</button></li>`).join('')}</ol><p id="layer-note"></p></div>
-  <div><div class="fit" aria-hidden="true">${screen()}</div><div class="pg-names" id="names"></div></div></div>`;
+  <div><div class="fit" aria-hidden="true">${screen()}</div><p class="pg-label">${u('pick')}</p><div class="pg-names" id="names"></div></div></div>`;
 }
 const spots = () => LAYERS[layer].spots.filter(([sel, id]) => byId[id] && $('scr')?.querySelector(sel)?.offsetWidth);
 function setLayer(n) {
@@ -120,7 +120,7 @@ function seek() {
   state.q = $('q').value;
   if (!state.q.trim()) return show(at);
   const list = find(state.q).slice(0, 12);
-  $('results').innerHTML = `<h1 class="pg-label">${u('found')}</h1>` + (list.length ? list.map(t => row(t, t[LANG].title, t[LANG].def)).join('') : `<p class="pg-none">${u('none')}</p>${tries()}`);
+  $('results').innerHTML = list.length ? list.map((t, n) => (n < 2 ? `<h2 class="pg-label">${u(n ? 'near2' : 'best')}</h2>` : '') + row(t, t[LANG].title, t[LANG].def)).join('') : `<p class="pg-none">${u('none')}</p>${tries()}${backHome()}`;
   show('results'); scrollTo(0, 0);
 }
 $('q').addEventListener('input', seek);
@@ -135,11 +135,11 @@ function renderTerm() {
   ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
   ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why)).join(''))}
   ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
-  <details id="tune" ${state.open ? 'open' : ''}><summary>${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
+  <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
   ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${url}" target="_blank" rel="noopener">${n}</a>`).join('')}</p>`)}
-  ${turn(all[i - 1], all[i + 1], x => x.name, ['prev', 'next'])}</article>`;
+  ${turn(all[i - 1], all[i + 1], x => `${x.name}<span>${x[LANG].title}</span>`, ['prev', 'next'])}</article>`;
   $('tune').addEventListener('toggle', e => state.open = e.target.open);
   $('where').value = state.where; $('now').value = state.now;
   sync();
