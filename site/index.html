@@ -16,19 +16,18 @@
 <link rel="stylesheet" href="demo.css">
 </head>
 <body>
-<div class="rail">
-  <a class="pg-logo sel" href="#tat-ca">HowtoVibe</a>
-  <nav id="nav"></nav>
-  <div class="tools"><div class="lang" id="lang"></div><button id="still"></button></div>
-</div>
+<header class="pg-top"><a class="pg-logo" href="#tat-ca">HowtoVibe</a><div class="pg-tools"><button id="still"></button><div class="pg-lang" id="lang"></div></div></header>
+<div class="pg-hero" id="intro"><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div id="tries"></div>
 <main>
-  <div class="intro" id="intro"><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-  <div class="seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
   <div id="home"></div>
-  <div id="results" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
   <div id="term" hidden></div>
-  <p class="pg-foot" id="t-foot"></p>
 </main>
+<footer class="pg-foot" id="t-foot"></footer>
 <script src="kit.js"></script>
 <script src="data/bo-cuc.js"></script>
 <script src="data/ve-ngoai.js"></script>
