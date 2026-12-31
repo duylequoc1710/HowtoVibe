@@ -27,12 +27,13 @@
 
 ## Màu
 Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
+- Nền sáng hay tối theo cài đặt của máy cho đến khi người xem bấm nút trên thanh đầu; lựa chọn nhớ trên trình duyệt đó. Lý do có nút: chủ dự án dùng máy nền tối đã tưởng trang chỉ có màu đen.
 - `--ink` chữ chính, `--soft` chữ phụ (đều đạt tương phản 4,5:1), `--wash` nền hình, `--rule` đường kẻ, `--edge` viền ô nhập (đạt 3:1).
 - `--sel` màu xanh: khung quanh thứ đang được gọi tên, viền khi dùng bàn phím, lựa chọn đang bật. Không dùng để trang trí. "Cái này" ở trang chủ có khung xanh vì đó chính là thứ đang hỏi tên.
 
 ## Khoảng cách và khổ màn hình
 - Nội dung rộng tối đa 1120px. Trang một mục có một trục dọc: cột trái 340px, mọi thứ bên phải thẳng mép với hình.
-- Mốc: 1080, 860, 767 (chữ "Dừng hình động" thu thành nút tròn) và 700px. Dưới 700px lưới còn 2 cột, nhãn nằm trên chữ, ô tìm bám mép trên.
+- Mốc: 1220 (các nút trên thanh đầu thu thành nút tròn), 1080, 860 và 700px. Dưới 700px lưới còn 2 cột, nhãn nằm trên chữ, ô tìm bám mép trên.
 - Vùng bấm của nút cao ít nhất 44px. Hình bo 16px, nút chính và ô tìm bo tròn hẳn.
 
 ## Bẫy

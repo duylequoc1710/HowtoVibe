@@ -7,7 +7,7 @@ const UI = {
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
-    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
+    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', light: 'Nền sáng', dark: 'Nền tối', all: 'Tất cả chủ đề',
     topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', or: 'hay', side: 'So sánh với', what: 'Là gì', open: 'Xem mục', more: 'So sánh tiếp', steps: ['Bạn tả', 'Bạn có tên đúng', 'Bạn đưa câu này cho AI'], eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
@@ -18,7 +18,7 @@ const UI = {
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
-    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', all: 'All topics',
+    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', light: 'Light mode', dark: 'Dark mode', all: 'All topics',
     topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', or: 'or', side: 'Compare with', what: 'What it is', open: 'Open', more: 'Compare more', steps: ['You describe it', 'You get the right name', 'You give this to your AI'], eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
@@ -221,7 +221,7 @@ function setLang(l) {
   try { localStorage.setItem('lang', l); } catch {}
   $('t-h1').innerHTML = u('h1'); $('t-sub').textContent = u('sub'); $('t-foot').textContent = u('foot');
   $('q').placeholder = u('seek'); $('q').setAttribute('aria-label', u('seek')); $('q-label').innerHTML = ic('search', 20);
-  drawStill();
+  drawStill(); drawShade();
   $('lang').innerHTML = LANGS.map(x => `<button lang="${x}" aria-pressed="${x === l}">${x.toUpperCase()}</button>`).join('');
   renderHome(); renderLayers();
   if (at) { const y = scrollY, q = state.q; route(); if (q) { $('q').value = q; seek(); } else scrollTo(0, y); }
@@ -229,6 +229,13 @@ function setLang(l) {
 const drawStill = () => { const off = root.classList.contains('still'); $('still').innerHTML = `${ic(off ? 'play' : 'pause', 16)}<span>${u(off ? 'play' : 'still')}</span>`; };
 $('lang').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setLang(b.lang); });
 $('still').addEventListener('click', () => { root.classList.toggle('still'); drawStill(); });
+// Chưa chọn thì theo máy; đã chọn thì nhớ trên trình duyệt này (đoạn script trong index.html áp dụng sớm để không chớp màu).
+const night = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : night.matches;
+const drawShade = () => { const to = isDark() ? 'light' : 'dark'; $('shade').innerHTML = `${ic(to === 'light' ? 'sun' : 'moon', 16)}<span>${u(to)}</span>`; };
+night.addEventListener('change', drawShade);
+new MutationObserver(drawShade).observe(root, { attributeFilter: ['data-theme'] });
+$('shade').addEventListener('click', () => { const to = isDark() ? 'light' : 'dark'; root.dataset.theme = to; try { localStorage.setItem('theme', to); } catch {} });
 
 function start(saved) {
   let lang = 'vi'; try { lang = localStorage.getItem('lang') || lang; } catch {}
