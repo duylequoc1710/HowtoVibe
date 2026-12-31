@@ -21,13 +21,13 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 - Không lên git: ảnh chụp (`$TMPDIR/howtovibe-shots`, chụp lại khi cần).
 
 ## Triển khai: loại A, Vercel
-- **Chưa nối.** Dự kiến: Vercel theo dõi `main`, thư mục xuất bản là `site/`, không có lệnh build. Tên miền gắn sau. Nối xong thì sửa mục này và ghi địa chỉ.
+- **Chưa nối.** Dự kiến: Vercel theo dõi `main`, thư mục xuất bản là `site/`, không có lệnh build (đã ghi trong `vercel.json`). Tên miền gắn sau. Nối xong thì sửa mục này, ghi địa chỉ và điền `SITE` trong `tools/pages.mjs`.
 
 ## Chạy và kiểm tra
 ```bash
 node tools/check.mjs
 ```
-Đạt khi in `Ổn: … mục`. Thêm `--links` để gọi thử mọi nguồn trước khi đưa lên. Đổi tìm kiếm hoặc trường `say` thì chạy `node tools/search-eval.mjs`; mốc 31/12/2026: trong 4 kết quả đầu đạt 97% (vi) và 97% (en), không được thấp hơn. `tools/queries.json` là bài thi mù: không cho người viết nội dung đọc, không chép câu trong đó vào `say`.
+Đạt khi in `Ổn: … mục`. Sửa `site/data/`, `site/index.html`, `kit.js` hoặc chữ trong `app.js` thì chạy `node tools/pages.mjs` trước để tạo lại `site/vi/` và `site/en/` (không sửa tay hai thư mục này). Thêm `--links` để gọi thử mọi nguồn trước khi đưa lên. Đổi tìm kiếm hoặc trường `say` thì chạy `node tools/search-eval.mjs`; mốc 31/12/2026: trong 4 kết quả đầu đạt 97% (vi) và 97% (en), không được thấp hơn. `tools/queries.json` là bài thi mù: không cho người viết nội dung đọc, không chép câu trong đó vào `say`.
 
 Xem trang: `python3 -m http.server 4817 --directory site`.
 

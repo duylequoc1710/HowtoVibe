@@ -14,9 +14,12 @@
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
-| Một mục | `#id` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
+| Một mục | `/vi/id/`, `/en/id/` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
 | So sánh | `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Dễ nhầm với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
 
+- Mỗi mục có địa chỉ thật vì máy chủ và Google không thấy phần sau dấu `#`. Địa chỉ cũ `#id` tự đổi sang địa chỉ thật. Link nói rõ ngôn ngữ thì mở đúng ngôn ngữ đó, không ghi đè lựa chọn người xem đã bấm.
+- Trang so sánh, chủ đề và sáu lớp vẫn dùng `#`: chữ ở đó chỉ ghép từ các mục, nhiều cặp trùng khi đảo chiều, nên tạm chưa có trang riêng.
+- Chữ trang một mục có hai nơi vẽ: `renderTerm` trong `app.js` và `tools/pages.mjs` (bản đọc khi tắt script). Đổi phần nào thì xem cả hai.
 - Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
 - Phần "Nói với AI" cho sẵn câu dùng được ngay; các ô điền nằm sau "Chỉnh câu cho đúng ý bạn", vì mở trang ra gặp biểu mẫu dài làm người mới ngại. Nút chỉnh đứng trên câu để trên điện thoại, chọn xong lướt xuống là thấy câu đã đổi.
 - Hình đại diện của mỗi chủ đề khai báo ở `COVER` trong `app.js`.

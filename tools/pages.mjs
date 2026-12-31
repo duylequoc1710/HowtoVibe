@@ -29,8 +29,9 @@ export function pages() {
       `<meta property="og:type" content="article">`, `<meta property="og:site_name" content="HowtoVibe">`, `<meta property="og:locale" content="${{ vi: 'vi_VN', en: 'en_US' }[l]}">`,
       SITE && `<meta property="og:url" content="${SITE + path(l, t)}">\n<link rel="canonical" href="${SITE + path(l, t)}">`,
       ...LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${SITE + path(x, t)}">`),
-      '<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>',
-      `<style>.d-${t.id}{${t.css || ''}}${t.frames || ''}</style>`,
+      '<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>',
+      // Cỡ hình trước khi app.js đo lại theo khung.
+      `<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-${t.id}{${t.css || ''}}${t.frames || ''}</style>`,
     ].filter(Boolean).join('\n');
     const body = `<article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#${g.id}">${ic('back', 16)}${esc(g[l].name)}</a></p><h1 tabindex="-1">${esc(t.name)}</h1><p>${esc(tr.title)}</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>
