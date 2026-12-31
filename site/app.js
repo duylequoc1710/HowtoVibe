@@ -8,7 +8,7 @@ const UI = {
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
     none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
-    topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
+    topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', steps: ['Bạn tả', 'Bạn có tên đúng', 'Bạn đưa câu này cho AI'], eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
@@ -19,7 +19,7 @@ const UI = {
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
     none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', all: 'All topics',
-    topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
+    topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', steps: ['You describe it', 'You get the right name', 'You give this to your AI'], eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
 };
@@ -70,8 +70,23 @@ function screen() {
   <div class="pgs"><span>1</span><span>2</span><span>3</span></div></div><div class="toast">${ic('check')}${_('Đã lưu đơn', 'Order saved')}</div></div>`;
 }
 
+// Ví dụ sống: chạy thật qua ô tìm và bộ tạo câu, nên luôn khớp với thứ người xem sẽ nhận được.
+const STEP = 9000;
+let shown = 0;
+const live = (e, n) => {
+  const t = find(e)[0], step = k => `<p class="pg-label">${k + 1}. ${u('steps')[k]}</p>`;
+  return `<div class="pg-live${n === shown ? ' on' : ''}"><div>${step(0)}<button data-try aria-label="${e}">${[...e].map((c, i) => `<span style="animation-delay:${200 + i * 45}ms">${c}</span>`).join('')}</button></div>
+  <div>${step(1)}<a href="#${t.id}">${pic(t)}<h3>${t.name}</h3><p>${t[LANG].title}</p></a></div>
+  <div>${step(2)}<p class="pg-say"><span>${buildRequest(t, { act: isConcept(t) ? 'about' : 'fix', picks: [0, 0, 0] })}</span></p></div></div>`;
+};
+setInterval(() => {
+  const box = $('live'); if ($('home').hidden || document.hidden || calm.matches || root.classList.contains('still') || box.matches(':hover,:focus-within')) return;
+  shown = (shown + 1) % box.children.length;
+  [...box.children].forEach((e, i) => e.classList.toggle('on', i === shown));
+}, STEP);
 function renderHome() {
-  $('home').innerHTML = `<h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="#${g.id}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>
+  $('home').innerHTML = `<section id="live">${u('tries').map(live).join('')}</section>
+  <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="#${g.id}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>
   <a class="pg-row pg-peel" href="#${LENS}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>`;
 }
 const backHome = () => `<p class="pg-crumb"><a href="#tat-ca">${ic('back', 16)}${u('all')}</a></p>`;
@@ -114,9 +129,9 @@ $('layers').addEventListener('click', e => {
 });
 setInterval(() => { if (touring && !calm.matches && !root.classList.contains('still') && !$('layers').hidden) point(spot + 1); }, 2200);
 
-const show = view => { for (const v of ['home', 'results', 'topic', 'layers', 'term']) $(v).hidden = v !== view; $('intro').hidden = $('tries').hidden = view !== 'home'; root.dataset.view = view; refit(); };
+const show = view => { for (const v of ['home', 'results', 'topic', 'layers', 'term']) $(v).hidden = v !== view; $('intro').hidden = view !== 'home'; root.dataset.view = view; refit(); };
 const tries = () => `<div class="pg-tries"><span>${u('eg')}</span>${u('tries').map(e => `<button data-try>${e}</button>`).join('')}</div>`;
-document.addEventListener('click', e => { if (e.target.matches('[data-try]')) { $('q').value = e.target.textContent; seek(); $('q').focus(); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-try]'); if (b) { $('q').value = b.textContent; seek(); $('q').focus(); } });
 function seek() {
   state.q = $('q').value;
   if (!state.q.trim()) return show(at);
@@ -193,7 +208,6 @@ function setLang(l) {
   $('q').placeholder = u('seek'); $('q').setAttribute('aria-label', u('seek')); $('q-label').innerHTML = ic('search', 20);
   drawStill();
   $('lang').innerHTML = LANGS.map(x => `<button lang="${x}" aria-pressed="${x === l}">${x.toUpperCase()}</button>`).join('');
-  $('tries').innerHTML = tries();
   renderHome(); renderLayers();
   if (at) { const y = scrollY, q = state.q; route(); if (q) { $('q').value = q; seek(); } else scrollTo(0, y); }
 }

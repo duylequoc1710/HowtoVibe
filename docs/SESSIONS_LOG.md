@@ -17,7 +17,7 @@ Mục mới nhất ở trên cùng.
 - **Yêu cầu:** dựng lại giao diện hiện đại và tối giản hơn, dễ hiểu cho người thường; giữ nguyên nội dung, tìm kiếm và địa chỉ.
 - **Đã làm:** trang chủ còn một ô tìm và 12 ô chủ đề; mỗi chủ đề và phần "sáu lớp" có trang riêng (`#sau-lop`); kết quả tìm đưa mục khớp nhất lên lớn; trang một mục mở đầu bằng hình và lời giải thích, phần chỉnh câu gập lại.
 - **Quyết định:** ghi trong [DESIGN.md](DESIGN.md).
-- **Sửa sau khi chủ dự án xem:** trang chủ không cho thấy còn 195 mục bên trong, nên thêm tổng số ở dòng dẫn, số mục và ba tên đầu dưới mỗi chủ đề, tách "sáu lớp" thành hàng riêng.
+- **Sửa sau khi chủ dự án xem:** trang chủ không cho thấy còn 195 mục bên trong, nên thêm tổng số ở dòng dẫn, số mục và ba tên đầu dưới mỗi chủ đề, tách "sáu lớp" thành hàng riêng. Sau đó thêm ví dụ sống ba bước ở trang chủ, thay cho hàng câu ví dụ dưới ô tìm.
 - **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% (vi) và 97% (en). 195 mục, 11 chủ đề và trang sáu lớp mở ở hai ngôn ngữ, khổ 375, 768, 1360px: không tràn ngang, không lỗi. Một AI không tham gia dựng đã rà ảnh chụp một vòng, đã sửa theo.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật, trình đọc màn hình.
 - **Còn yếu:** ở chế độ tối, các hình có nền bị làm mờ (Modal, Drawer) chênh sáng tối ít, do màu trong `demo.css`; muốn sửa phải rà lại cả 195 hình.

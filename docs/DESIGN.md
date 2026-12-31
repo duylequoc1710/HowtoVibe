@@ -5,12 +5,12 @@
 ## Nguyên tắc
 - **Mỗi màn hình một việc.** Trang chủ: tả hoặc chọn chủ đề. Chủ đề: chọn một mục. Một mục: hiểu nó, rồi lấy câu cho AI. Bản cũ có ba bộ điều hướng và 195 thẻ cùng lúc nên người xem không biết bắt đầu từ đâu.
 - **Bớt trước khi thêm.** Phân chia bằng khoảng trắng và đường kẻ mảnh, không bằng hộp. Nền xám chỉ dành cho hình minh hoạ và câu để sao chép.
-- **Chuyển động ở nơi đang nhìn.** Hình nhỏ đứng yên với khung xám, chỉ chạy và lên màu xanh khi được chỉ vào hoặc nhận bàn phím. Hình lớn ở trang một mục thì luôn chạy. Trên điện thoại hình nhỏ đứng yên.
+- **Chuyển động ở nơi đang nhìn.** Hình nhỏ đứng yên với khung xám, chỉ chạy và lên màu xanh khi được chỉ vào hoặc nhận bàn phím. Hình lớn ở trang một mục thì luôn chạy. Trên điện thoại hình nhỏ đứng yên. Trang chủ có đúng một thứ tự chạy là ví dụ sống, để người lạ hiểu cách dùng mà không phải đọc; nó dừng khi được chỉ vào, khi bấm "Dừng hình động" và khi máy đặt giảm chuyển động.
 
 ## Màn hình
 | Màn hình | Địa chỉ | Cách bày |
 |---|---|---|
-| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ, rồi 11 ô chủ đề, "sáu lớp" thành một hàng riêng bên dưới. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
+| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi 11 ô chủ đề, "sáu lớp" thành một hàng riêng bên dưới. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
