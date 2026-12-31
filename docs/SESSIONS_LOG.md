@@ -23,10 +23,10 @@ Mục mới nhất ở trên cùng.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật; khung xem trước trên Zalo, Facebook; Google lập chỉ mục.
 - **Nối Vercel:** chủ dự án đã Deploy, trang công khai tại https://howtovibe.vercel.app. Đã so 406 tệp trên trang thật với repo: khớp hết. Đã điền `SITE`.
 - **Việc còn lại:** gửi sitemap cho Google Search Console (chủ dự án tự đăng nhập).
-- **Mở công khai:** chủ dự án chọn giấy phép MIT. Repo gốc đổi tên thành `HowtoVibe-archive` (riêng tư, giữ mọi PR cũ); repo `HowtoVibe` này có lịch sử đã lọc tên dự án riêng. Số PR trong nhật ký trước mục này là của repo gốc.
+- **Mở công khai:** chủ dự án chọn giấy phép MIT và chỉ dùng một repo này. Lịch sử đã lọc tên dự án riêng; số PR trong nhật ký trước mục này là của repo gốc, sẽ xoá khi nối xong Vercel. `tools/privacy.mjs` quét mọi lần đẩy.
 - **Đo:** không đo.
 - **Lưu ý cho AI tiếp theo:**
-  - This repo is meant to be public: never write names of the owner's private projects, here or in commit messages and PRs. Never push branches from the `archive` remote to `origin`.
+  - This repo is meant to be public: never write names of the owner's private projects, here or in commit messages and PRs. The pre-push hook (`tools/privacy.mjs --install`) blocks known leaks, but it cannot read pictures, PR text or comments.
   - The domain lives in `site/index.html` (canonical, `og:url`, `og:image`); `tools/pages.mjs` reads it from the canonical tag for every other page, sitemap and robots.
   - Link previews use `site/og-vi.png` and `site/og-en.png`, one picture per language for all entries.
   - Source names are inserted raw in `renderTerm`: "MDN: <hr> element" loses its tag name. Not fixed here.

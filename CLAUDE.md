@@ -14,7 +14,9 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 - **Hình minh hoạ** phải tự giải thích được khi tắt chuyển động. Tên lớp trong hình không trùng `style.css` (`check.mjs` chặn).
 - Trang tĩnh, không thư viện, không bước build. Không thu thập dữ liệu người xem.
 - `id` của mục là địa chỉ chia sẻ (`#modal`): không đổi, không dùng lại.
-- **Trang sẽ công khai:** không đưa vào repo khoá, email, đường dẫn máy. Ví dụ dùng `example.com`.
+- **Repo và trang đều công khai:** không đưa khoá, email, đường dẫn máy, tên dự án riêng của chủ vào tệp, lời nhắn commit, tên nhánh hay PR. Ví dụ dùng `example.com`.
+  - Mỗi máy bật chốt chặn một lần: `node tools/privacy.mjs --install`. Từ đó mọi lần `git push` tự quét; bị chặn thì sửa chính commit đó, không dùng `--no-verify`.
+  - Nội dung PR, bình luận: quét bản nháp bằng `node tools/privacy.mjs <tệp>` trước khi gửi. Ảnh: mở ra xem, máy không đọc được chữ trong ảnh.
 
 ## Nơi làm việc: Mac + cloud
 - **Việc chỉ làm trên Mac:** `tools/shot.sh` (chụp hình minh hoạ, cần Chrome trên Mac) và rà giao diện bằng mắt. Phiên cloud sửa hình thì dừng ở nhánh, ghi rõ "chưa rà hình", rồi bàn giao về Mac.

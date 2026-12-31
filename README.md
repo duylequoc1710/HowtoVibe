@@ -76,6 +76,7 @@ Vercel theo dõi `main` và tự đưa thư mục `site/` lên tại https://how
 - `site/vi/`, `site/en/`: trang riêng của từng mục, ví dụ `/vi/modal/`, để Google và khung xem trước khi gửi link đọc được. Do `node tools/pages.mjs` tạo, không sửa tay.
 - `docs/DESIGN.md`: các quyết định thiết kế và lý do, đọc trước khi sửa giao diện.
 - `tools/HUONG-DAN.md`: quy cách viết một mục. `tools/KIEM-CHUNG.md`: quy trình kiểm chứng. Đưa hai tệp này cho AI khi muốn thêm mục.
+- `tools/privacy.mjs`: chặn thông tin riêng tư trước khi đẩy lên GitHub. Bật bằng `node tools/privacy.mjs --install`.
 - `tools/check.mjs`: chạy `node tools/check.mjs --links` trước mỗi lần đưa lên.
 
 ### Thêm ngôn ngữ
