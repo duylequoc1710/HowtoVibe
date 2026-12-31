@@ -6,9 +6,29 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 31/12/2026: Nút nền sáng tối, bàn giao sang phiên nối Vercel
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 31/12/2026: Nút nền sáng tối, bàn giao sang phiên nối Vercel
+
+- **Yêu cầu:** có nút đổi nền sáng và tối; chân trang ghi "From Duyle1710 with love"; bàn giao phiên mới để nối Vercel và làm phần link trang.
+- **Đã làm:** nút đổi nền trên thanh đầu (chưa chọn thì theo máy, đã chọn thì nhớ trên trình duyệt); dòng tác giả ở chân trang. Trước đó PR 3, 4, 5 đã merge: giao diện mới, ví dụ sống, trang so sánh.
+- **Quyết định:** lý do thiết kế ở [DESIGN.md](DESIGN.md). Chủ dự án chọn làm link trang cùng lúc nối Vercel.
+- **Kiểm tra:** `check.mjs` đạt 195 mục; đổi nền, nhớ lựa chọn, theo máy đều đúng trong Chrome; thanh đầu không chồng nhau từ 320 đến 1360px, hai ngôn ngữ.
+- **Chưa kiểm:** Safari, Firefox, điện thoại thật, trình đọc màn hình; chưa có người thật dùng thử ô tìm.
+- **Việc còn lại:** nối Vercel (thư mục `site/`); trang riêng cho từng mục; sau đó sửa mục "Triển khai" trong `CLAUDE.md`.
+- **Đo:** khởi động ~81k · đỉnh ~379k · compact 0 · cache 97.0% · chi phí quy đổi 2588k · ghi lại cache 1 lần (1 sau nghỉ, 488k) · subagent 5 lần (285k) · effort medium:70 · làm 45 phút · Giao việc: Sonnet 0, Haiku 0; 2 lần rà ảnh chạy Opus.
+- **Lưu ý cho AI tiếp theo:**
+  - Branch from `claude/nen-sang-toi` while its PR is open.
+  - Why per-entry pages: everything lives behind `#id`, which servers and Google never see, so a shared link previews as the generic home page and "modal là gì" cannot find an entry. `#id`, `#g-…`, `#a-vs-b` and `#sau-lop` addresses must keep working.
+  - Conflict to settle first: the project rule is "no build step", yet 195 entries × 2 languages need real HTML files. Smallest fit: a script in `tools/` that writes committed files, with `check.mjs` failing when they are stale. Canonical links and a sitemap need the final domain, which is not chosen.
+  - Going live makes the content public, so it needs the owner's explicit yes. Connecting GitHub to Vercel is a click only the owner can do.
+  - `route()` in `site/app.js` owns navigation. DOM ids must not equal an entry id. A script that walks more than about 200 hash changes in one page hangs in Chrome: split it.
+  - Private preview: artifact slug `817622d2-31cb-4b7b-8466-df79fe72b225`, live version `1798722517-3613`, owner only. Clean paths do not work inside the artifact, only `#` addresses.
 
 ---
 
