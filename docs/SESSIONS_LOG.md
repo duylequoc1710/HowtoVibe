@@ -6,11 +6,21 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 31/12/2026: Đồng bộ kit 2.6 (phiên kit)
 - 31/12/2026: Link riêng cho từng mục, chuẩn bị Vercel
 - 31/12/2026: Nút nền sáng tối, bàn giao sang phiên nối Vercel
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 31/12/2026: Đồng bộ kit 2.6 (phiên kit)
+
+- **Yêu cầu:** giao bản kit 2.6 xuống dự án (`/kitsync`).
+- **Đã làm:** `.claude/WORKFLOW.md` 2.5 → 2.6, thêm hướng dẫn `.claude/workflow/public.md` và máy soi `.claude/privacy_check.py`; hai hướng dẫn mà dự án đã tự sửa trở về đúng bản kit, vì kit cũng đã bỏ ví dụ mang tên riêng. Không đổi trang web.
+- **Hai lớp chặn, giữ cả hai:** `tools/privacy.mjs` chạy ở `git push` trên máy đã bật, soi được cả tên dự án riêng. Hook mới trong `.claude/settings.json` chạy ở mọi phiên Claude mà không cần bật, soi thêm nội dung lệnh `gh`.
+- **Lưu ý cho AI tiếp theo:** something the owner agrees to publish must be allowed in both places: `.claude/privacy-allow.txt` and the rules in `tools/privacy.mjs`.
 
 ---
 
