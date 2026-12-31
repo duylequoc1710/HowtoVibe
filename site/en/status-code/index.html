@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>HTTP status code: The number that reports the result | HowtoVibe</title>
+<meta name="description" content="A three-digit number the server sends with every answer, such as 200, 404 or 500, saying whether the request worked.">
+<meta property="og:title" content="HTTP status code: The number that reports the result">
+<meta property="og:description" content="A three-digit number the server sends with every answer, such as 200, 404 or 500, saying whether the request worked.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/status-code/">
+<link rel="alternate" hreflang="en" href="/en/status-code/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-status-code{.tb{display:flex;width:100%;gap:14px;padding-right:6px}.rows{flex:1}.rows>div{height:42px;display:flex;flex-direction:column;justify-content:center;white-space:nowrap}.rows>div+div{border-top:1px solid var(--d-line)}.codes{flex:none;width:52px;text-align:center;font-size:17px;font-weight:600}.g{color:var(--d-good)}.b{color:var(--d-bad)}.w1,.w2{animation-delay:.25s;animation-fill-mode:backwards}.w2{animation-delay:.5s}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/status-code/">VI</a> <a lang="en" href="/en/status-code/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Behind the screen</a></p><h1 tabindex="-1">HTTP status code</h1><p>The number that reports the result</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-status-code"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="tb"><div class="rows"><div><b>Open sweater page</b><span class="small mute t-show w0">The page loads fine</span></div><div><b>Open a deleted item</b><span class="small mute t-show w1">Nothing at this address</span></div><div><b>Place an order</b><span class="small mute t-show w2">The server had a problem</span></div></div><div class="rows sel codes"><div class="g"><span class="t-show">200</span></div><div><span class="t-show w1">404</span></div><div class="b"><span class="t-show w2">500</span></div></div></div></div></div></div></div>
+<div class="pg-def"><p>A three-digit number the server sends with every answer, such as 200, 404 or 500, saying whether the request worked.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>The first digit tells you where to look: 2 means fine, 3 usually means go to another address, 4 means something is wrong with the request, 5 means the server had a problem. Common ones: 401 is not logged in or the login has expired, 403 is not allowed, 404 is not found, 429 is too many requests.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>The stamp on returned paperwork: &quot;approved&quot;, &quot;wrong address&quot;, &quot;our system is down&quot;. One look tells you what to do next.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Something fails and you need to tell the AI exactly what. This number plus what you just clicked beats &quot;it is broken&quot;.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>A server that answers 200 even though the job failed. The page believes it and shows &quot;Success&quot; while the order was never saved.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/error-page/">Error page</a></b>: An error page is what people see. A status code is the number one machine sends to another.</p><p><b><a href="/en/console-log/">Console log</a></b>: A console log is a note printed by the developer, not an answer from the server.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about HTTP status code (the number that reports the result).
+What I want:
+- What people see: a plain sentence and a retry button, no code
+- On a 401: send them to log in, then back to where they were
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status" target="_blank" rel="noopener">MDN: HTTP response status codes</a></p></div></section>
+<nav class="pg-turn"><a href="/en/http-request/"><small>← Previous</small>HTTP request<span>One question to the server</span></a><a href="/en/json/"><small>Next →</small>JSON<span>Data written as text</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

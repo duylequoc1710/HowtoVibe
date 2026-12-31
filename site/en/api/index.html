@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>API: How programs ask each other | HowtoVibe</title>
+<meta name="description" content="A list of things one system lets other software ask for, along with how to ask and what the answer looks like.">
+<meta property="og:title" content="API: How programs ask each other">
+<meta property="og:description" content="A list of things one system lets other software ask for, along with how to ask and what the answer looks like.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/api/">
+<link rel="alternate" hreflang="en" href="/en/api/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-api{.hint{display:block;padding:3px 8px 5px}.ht{position:relative;z-index:0}.ht i{position:absolute;inset:0;background:var(--d-fill);border-radius:5px;z-index:-1}.w1{animation-delay:.4s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/api/">VI</a> <a lang="en" href="/en/api/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Behind the screen</a></p><h1 tabindex="-1">API</h1><p>How programs ask each other</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-api"><span class="abs small mute" style="left:20px;top:27px">Your page</span><div class="panel abs col" style="left:18px;top:46px;width:122px;gap:11px"><b>Checkout</b><div class="row small"><span class="mute">To</span><span class="push">Main St</span></div><div class="row small"><span class="mute">Shipping</span><b class="push t-show w1">$3</b></div><span class="btn">Order</span></div><div class="abs mute t-show" style="left:149px;top:74px;--dx:-8px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs mute t-show w1" style="left:149px;top:102px;--dx:8px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><span class="abs small mute" style="left:182px;top:27px">Delivery company</span><div class="abs panel sel" style="left:180px;top:50px;width:120px;padding:6px"><span class="small mute hint">You can ask for</span><div class="item ht"><i class="t-show"></i><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>A fee</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>A pickup</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Tracking</div></div></div></div>
+<div class="pg-def"><p>A list of things one system lets other software ask for, along with how to ask and what the answer looks like.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Two programs do not need to know each other's insides, only the agreement: send this, get that back. Your page calls your own API to load orders, or someone else's to get a shipping fee, take a payment or ask an AI. If the other side changes the agreement or goes down, whatever depends on it can break too.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A restaurant menu. You order something on it, the kitchen makes it and hands it over, and you never step into the kitchen.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You connect to another service, or the interface needs data from the server.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Letting the AI guess the commands of an API. A command that does not exist will fail, so give it the official documentation page.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/http-request/">HTTP request</a></b>: An HTTP request is one call. The API is the whole list of calls you are allowed to make.</p><p><b><a href="/en/webhook/">Webhook</a></b>: With an API you ask and get an answer. With a webhook the other side tells you on its own.</p><p><b><a href="/en/api-key/">API key</a></b>: An API key is what lets you use the API.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about API (how programs ask each other).
+What I want:
+- Called from: my own server, where the key stays hidden
+- When the other side fails: say so clearly and offer a retry
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Glossary/API" target="_blank" rel="noopener">MDN Glossary: API</a><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests" target="_blank" rel="noopener">MDN: Making network requests</a></p></div></section>
+<nav class="pg-turn"><a href="/en/backend/"><small>← Previous</small>Backend<span>The part that runs on a server</span></a><a href="/en/http-request/"><small>Next →</small>HTTP request<span>One question to the server</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Race condition: Hai việc giành nhau một lúc | HowtoVibe</title>
+<meta name="description" content="Lỗi chỉ xảy ra khi hai việc chạy gần như cùng lúc, như hai khách cùng mua được cái áo cuối cùng.">
+<meta property="og:title" content="Race condition: Hai việc giành nhau một lúc">
+<meta property="og:description" content="Lỗi chỉ xảy ra khi hai việc chạy gần như cùng lúc, như hai khách cùng mua được cái áo cuối cùng.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/race-condition/">
+<link rel="alternate" hreflang="en" href="/en/race-condition/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-race-condition{.st{display:grid;place-items:center}.st>*{grid-area:1/1}.got{display:flex;gap:3px;align-items:center;font-weight:600;font-size:11px;white-space:nowrap}.stock{left:128px;top:52px;width:64px;height:92px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:grid;place-items:center;place-content:center;gap:6px;font-size:11.5px;white-space:nowrap}.over{color:var(--d-bad);font-size:13px}.w1{animation-delay:.4s;animation-fill-mode:backwards}}@keyframes race-condition-hand{0%{transform:translate(-46px,34px)}22%,26%{transform:none}29%{transform:scale(.82)}33%,88%{transform:none}to{transform:translate(-46px,34px)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/race-condition/">VI</a> <a lang="en" href="/en/race-condition/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Race condition</h1><p>Hai việc giành nhau một lúc</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-race-condition"><div class="phone" style="left:14px;top:30px;width:88px;height:138px"><b style="text-align:center">An</b><div class="img" style="height:52px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="st"><span class="btn t-hide">Mua</span><span class="got t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Mua được</span></div></div><div class="phone" style="left:218px;top:30px;width:88px;height:138px"><b style="text-align:center">Bình</b><div class="img" style="height:52px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="st"><span class="btn t-hide">Mua</span><span class="got t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Mua được</span></div></div><div class="abs mute" style="left:106px;top:91px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs mute" style="left:200px;top:91px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="abs sel stock"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg><b>Còn 1 áo</b><b class="over t-show w1">2 đơn</b></div><i class="hand" style="left:84px;top:163px;"></i><i class="hand" style="left:288px;top:163px;animation-name:race-condition-hand"></i></div></div>
+<div class="pg-def"><p>Lỗi chỉ xảy ra khi hai việc chạy gần như cùng lúc, như hai khách cùng mua được cái áo cuối cùng.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Bán hàng gồm hai bước: xem còn không, rồi trừ kho. Nếu cả hai khách đều được xem trước khi bên nào kịp trừ, máy thấy &quot;còn 1&quot; cả hai lần và nhận cả hai đơn. Muốn đúng, hai bước phải dính liền thành một, ai tới sau phải chờ người trước xong.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Hai nhân viên cùng liếc lên kệ thấy còn một hộp, rồi cùng hứa bán cho khách của mình.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Bán số lượng ít, đặt chỗ, trừ tiền trong ví, mã giảm giá dùng một lần. Lỗi lúc có lúc không là dấu hiệu nên nghi.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tự thử một mình thấy ổn nên bỏ qua. Lỗi chỉ lộ ra khi đông khách, đúng lúc thiệt hại nhiều nhất.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/merge-conflict/">Merge conflict</a></b>: Merge conflict là hai người sửa cùng một đoạn mã nguồn, và có công cụ báo. Race condition xảy ra lúc chạy, thường không ai báo.</p><p><b><a href="/vi/debounce/">Debounce</a></b>: Debounce gộp nhiều lần bấm của một người. Nó không ngăn được hai người khác nhau.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Race condition (hai việc giành nhau một lúc).
+Mong muốn:
+- Khi hai người cùng mua món cuối: kiểm tra và trừ kho trong một bước ở database, người sau được báo hết hàng
+- Cách thử: viết bài thử gửi hai yêu cầu cùng lúc
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://cwe.mitre.org/data/definitions/362.html" target="_blank" rel="noopener">CWE-362: Race Condition</a><a href="https://www.postgresql.org/docs/current/transaction-iso.html" target="_blank" rel="noopener">PostgreSQL: Transaction Isolation</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/state/"><small>← Mục trước</small>State<span>Điều màn hình đang nhớ</span></a><a href="/vi/timeout-retry/"><small>Mục tiếp theo →</small>Timeout and retry<span>Chờ có hạn rồi thử lại</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

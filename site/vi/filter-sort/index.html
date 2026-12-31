@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Filter and sort: Lọc và sắp xếp danh sách | HowtoVibe</title>
+<meta name="description" content="Các nút phía trên danh sách: lọc để bớt những thứ không cần, sắp xếp để đổi cái nào lên trước.">
+<meta property="og:title" content="Filter and sort: Lọc và sắp xếp danh sách">
+<meta property="og:description" content="Các nút phía trên danh sách: lọc để bớt những thứ không cần, sắp xếp để đổi cái nào lên trước.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/filter-sort/">
+<link rel="alternate" hreflang="en" href="/en/filter-sort/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-filter-sort{.ctl{align-self:start}.fc{position:relative;display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 9px;border-radius:12px;border:1px solid var(--d-line);font-size:11px;white-space:nowrap}.hi{position:absolute;inset:-1px;border-radius:12px;border:1.5px solid var(--d-ink)}.lst{position:relative;width:100%}.lst>div{position:absolute;inset:0 0 auto}.it{height:25px}.it .img{width:24px;height:19px;border-radius:4px}.lst .small{display:block;margin-top:4px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/filter-sort/">VI</a> <a lang="en" href="/en/filter-sort/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-luong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Luồng thường gặp</a></p><h1 tabindex="-1">Filter and sort</h1><p>Lọc và sắp xếp danh sách</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-filter-sort"><div class="win" style="bottom:6px"><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="row ctl sel"><span class="fc"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Dưới 200k<i class="hi t-show"></i></span><span class="fc"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M4 15l4 4 4-4M16 19V5M12 9l4-4 4 4"/></svg>Giá thấp trước<i class="hi t-show"></i></span></div><div class="lst"><div class="t-hide"><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Áo khoác<span class="push">450k</span></div><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Áo thun<span class="push">150k</span></div><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Giày da<span class="push">900k</span></div><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Quần short<span class="push">120k</span></div></div><div class="t-show"><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Quần short<span class="push">120k</span></div><div class="row it"><div class="img"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div>Áo thun<span class="push">150k</span></div><span class="small mute">2 trong 4 món</span></div></div></div></div><svg class="ptr" style="left:118px;top:72px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
+<div class="pg-def"><p>Các nút phía trên danh sách: lọc để bớt những thứ không cần, sắp xếp để đổi cái nào lên trước.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Hai việc này khác nhau hẳn. Lọc xét từng mục theo điều kiện và giấu mục không đạt, nên danh sách ngắn lại. Sắp xếp giữ đủ mọi mục, chỉ đổi thứ tự.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Chọn xoài ở sạp: nhặt bỏ trái dập là lọc, xếp từ to tới nhỏ là sắp xếp.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Danh sách dài hơn một hai màn hình và người xem biết tiêu chí mình cần.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Lọc xong không hiện rõ đang lọc gì. Người dùng quên mất, tưởng dữ liệu bị mất.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/search-results/">Search results</a></b>: Tìm kiếm bắt đầu từ chữ bạn gõ. Lọc là chọn trong các điều kiện có sẵn.</p><p><b><a href="/vi/tag/">Tag</a></b>: Tag là nhãn gắn trên từng mục, có thể dùng làm điều kiện lọc.</p><p><b><a href="/vi/tabs/">Tabs</a></b>: Tabs chuyển hẳn sang phần khác. Lọc vẫn ở trong một danh sách.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Filter and sort (lọc và sắp xếp danh sách).
+Mong muốn:
+- Áp dụng: chọn xong bấm nút Áp dụng
+- Đang lọc gì: hiện thành nhãn có dấu x, kèm nút xoá hết
+- Sắp xếp mặc định: mới nhất trước
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.nngroup.com/articles/filters-vs-facets/" target="_blank" rel="noopener">NN/g: Filters vs. Facets</a><a href="https://www.nngroup.com/articles/applying-filters/" target="_blank" rel="noopener">NN/g: User Intent Affects Filter Design</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/search-results/"><small>← Mục trước</small>Search results<span>Trang kết quả tìm kiếm</span></a><a href="/vi/bulk-action/"><small>Mục tiếp theo →</small>Bulk action<span>Làm một lúc nhiều mục</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

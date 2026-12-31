@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Shared element transition: Ảnh nhỏ nối liền thành ảnh lớn | HowtoVibe</title>
+<meta name="description" content="Bấm vào một món trong danh sách, ảnh của nó bay và lớn dần thành ảnh đầu trang chi tiết, thay vì cả màn hình đổi phắt.">
+<meta property="og:title" content="Shared element transition: Ảnh nhỏ nối liền thành ảnh lớn">
+<meta property="og:description" content="Bấm vào một món trong danh sách, ảnh của nó bay và lớn dần thành ảnh đầu trang chi tiết, thay vì cả màn hình đổi phắt.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/shared-element/">
+<link rel="alternate" hreflang="en" href="/en/shared-element/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-shared-element{.fly,.list{left:109px;top:28px}.fly{transform-origin:0 0;animation-name:shared-element-fly;z-index:4}.fly .img{width:102px;height:72px}.list{opacity:0;animation-name:shared-element-list}.detail{left:109px;top:108px;animation-name:shared-element-detail}
+        .was{left:109px;top:130px;width:34px;height:24px;border:1.5px dashed var(--d-mute);border-radius:4px;animation-name:shared-element-detail}.tap{opacity:0;animation-name:shared-element-tap}}@keyframes shared-element-fly{0%,28%{transform:translateY(102px) scale(.3333)}46%,86%{transform:none}98%,to{transform:translateY(102px) scale(.3333)}}@keyframes shared-element-list{0%,28%{opacity:1}36%,90%{opacity:0}98%,to{opacity:1}}@keyframes shared-element-detail{0%,38%{opacity:0}48%,84%{opacity:1}90%,to{opacity:0}}@keyframes shared-element-tap{0%,8%{opacity:0;transform:scale(1.5)}16%{opacity:1;transform:none}23%{opacity:1;transform:scale(.8)}30%,to{opacity:0;transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/shared-element/">VI</a> <a lang="en" href="/en/shared-element/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-chuyen-dong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Chuyển động và cử chỉ</a></p><h1 tabindex="-1">Shared element transition</h1><p>Ảnh nhỏ nối liền thành ảnh lớn</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-shared-element"><div class="phone" style=""></div><div class="abs list"><div class="abs" style="left:0;top:0px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:6px"><i class="ln" style="width:54px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:34px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:40px"><i class="ln" style="width:44px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:68px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:74px"><i class="ln" style="width:58px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:102px"><div class="img" style="width:34px;height:24px;visibility:hidden"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:108px"><i class="ln" style="width:50px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div></div>
+        <div class="abs detail"><b>Áo khoác gió</b><div class="abs" style="left:42px;top:26px"><i class="ln" style="width:60px;"></i><i class="ln" style="width:48px;margin-top:6px"></i><i class="ln" style="width:54px;margin-top:6px"></i></div></div><i class="abs was"></i>
+        <div class="abs fly"><div class="sel"><div class="img"><svg class="ic" width="33" height="33" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div></div><i class="hand tap" style="left:160px;top:144px"></i>
+        <span class="abs small mute" style="left:8px;top:128px;width:84px;text-align:right">Chỗ của ảnh nhỏ lúc nãy</span><span class="abs small mute" style="left:232px;top:46px;width:80px">Lớn dần thành ảnh đầu trang</span></div></div>
+<div class="pg-def"><p>Bấm vào một món trong danh sách, ảnh của nó bay và lớn dần thành ảnh đầu trang chi tiết, thay vì cả màn hình đổi phắt.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Thật ra thường là hai ảnh ở hai màn hình. Máy ghi lại vị trí và cỡ của ảnh ở màn cũ, rồi ở màn mới, và vẽ đoạn biến đổi ở giữa. Nhìn liền một mạch nên bạn biết chắc trang mới là của đúng món vừa bấm.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Trong phim, máy quay bám theo một nhân vật từ phòng này sang phòng kia nên bạn không hỏi &quot;đây là ai&quot;.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Từ lưới ảnh sang trang chi tiết, từ thanh phát nhạc nhỏ mở thành toàn màn hình.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Hai ảnh khác tỉ lệ hoặc khác cách cắt. Lúc bay ảnh dễ bị bóp méo rồi giật một cái khi tới nơi.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/lightbox/">Lightbox</a></b>: Lightbox phủ ảnh lớn lên trang cũ. Shared element đưa ảnh sang hẳn màn mới.</p><p><b><a href="/vi/scale/">Scale</a></b>: Scale chỉ đổi cỡ tại chỗ.</p><p><b><a href="/vi/slide/">Slide</a></b>: Slide đẩy cả trang vào, không nối riêng món nào.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Shared element transition (ảnh nhỏ nối liền thành ảnh lớn).
+Mong muốn:
+- Phần được nối: chỉ ảnh
+- Phần còn lại: mờ dần sang nội dung mới
+- Khi quay lại: ảnh thu về đúng chỗ cũ
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API" target="_blank" rel="noopener">MDN: View Transition API</a><a href="https://developer.android.com/develop/ui/compose/animation/shared-elements" target="_blank" rel="noopener">Android Developers: Shared elements</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/scroll-reveal/"><small>← Mục trước</small>Scroll reveal<span>Cuộn tới đâu hiện tới đó</span></a><a href="/vi/marquee/"><small>Mục tiếp theo →</small>Marquee<span>Dải chữ chạy ngang liên tục</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

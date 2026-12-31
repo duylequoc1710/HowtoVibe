@@ -6,10 +6,27 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 31/12/2026: Link riêng cho từng mục, chuẩn bị Vercel
 - 31/12/2026: Nút nền sáng tối, bàn giao sang phiên nối Vercel
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 31/12/2026: Link riêng cho từng mục, chuẩn bị Vercel
+
+- **Yêu cầu:** nối Vercel và cho mỗi mục một link thật.
+- **Đã làm:** `tools/pages.mjs` tạo 390 trang (195 mục, hai ngôn ngữ) có tiêu đề, mô tả, thẻ xem trước và nội dung đọc được khi tắt script; `app.js` dùng địa chỉ thật; `check.mjs` báo lỗi khi trang cũ hơn nội dung; `vercel.json`.
+- **Quyết định:** trang tạo sẵn và lưu trong repo để giữ quy tắc "không bước build". Trang riêng cho so sánh và chủ đề để sau.
+- **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% và 97%. Chrome mở 390 trang ở khổ 375px, tắt và bật script: đúng chữ, không tràn ngang, không lỗi. Link cũ, lùi và tiến, vị trí cuộn, đổi ngôn ngữ, 516 cặp so sánh đều đạt. Repo không có khoá, email thật, đường dẫn máy.
+- **Chưa kiểm:** Safari, Firefox, điện thoại thật; khung xem trước trên Zalo, Facebook; Google lập chỉ mục.
+- **Việc còn lại:** chủ dự án đồng ý công khai và nối Vercel; điền `SITE` khi có địa chỉ; sửa mục "Triển khai" trong `CLAUDE.md`.
+- **Đo:** không đo.
+- **Lưu ý cho AI tiếp theo:**
+  - `SITE` is empty, so there is no canonical, `og:url`, sitemap or robots, and hreflang is relative (Google wants absolute). Fill it before asking Google to index.
+  - No `og:image` yet, so link previews show text only.
+  - Source names are inserted raw in `renderTerm`: "MDN: <hr> element" loses its tag name. Not fixed here.
 
 ---
 

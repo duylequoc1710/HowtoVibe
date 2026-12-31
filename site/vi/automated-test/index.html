@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Automated test: Bài kiểm tra máy tự chạy | HowtoVibe</title>
+<meta name="description" content="Các bài kiểm tra viết sẵn bằng code: máy tự làm một việc, so kết quả với đáp án, rồi báo đạt hay hỏng.">
+<meta property="og:title" content="Automated test: Bài kiểm tra máy tự chạy">
+<meta property="og:description" content="Các bài kiểm tra viết sẵn bằng code: máy tự làm một việc, so kết quả với đáp án, rồi báo đạt hay hỏng.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/automated-test/">
+<link rel="alternate" hreflang="en" href="/en/automated-test/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-automated-test{.run{width:276px;height:160px;display:grid;padding:12px 14px;align-content:space-between}.mono{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.t{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:11.5px}.good{color:var(--d-good)}.bad{color:var(--d-bad)}.sum{border-top:1px solid var(--d-line);padding-top:9px;font-weight:600;font-size:11.5px;gap:14px}.a{animation-name:automated-test-a}.b{animation-name:automated-test-b}.c{animation-name:automated-test-c}}@keyframes automated-test-a{0%,16%{opacity:0}20%,92%{opacity:1}97%,to{opacity:0}}@keyframes automated-test-b{0%,28%{opacity:0}32%,92%{opacity:1}97%,to{opacity:0}}@keyframes automated-test-c{0%,40%{opacity:0}44%,92%{opacity:1}97%,to{opacity:0}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/automated-test/">VI</a> <a lang="en" href="/en/automated-test/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Automated test</h1><p>Bài kiểm tra máy tự chạy</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-automated-test"><div class="abs" style="left:22px;top:18px"><div class="panel sel run"><div class="row mono mute"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM7 10l3 2-3 2M12 15h4"/></svg>npm test</div><div class="t"><span class="k a good"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span>Thêm 2 bó hoa</span><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span class="mute">tổng là 100k</span></div><div class="t"><span class="k b good"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span>Nhập mã giảm giá</span><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span class="mute">bớt 10%</span></div><div class="t"><span class="k c bad"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span><span>Bỏ trống địa chỉ</span><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span class="mute">phải báo thiếu</span></div><div class="row k c sum"><span class="good">2 đạt</span><span class="bad">1 hỏng</span></div></div></div></div></div>
+<div class="pg-def"><p>Các bài kiểm tra viết sẵn bằng code: máy tự làm một việc, so kết quả với đáp án, rồi báo đạt hay hỏng.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi lần sửa đều có thể làm hỏng chỗ cũ, mà thử tay hết mọi thứ thì không xuể. Viết bài kiểm tra một lần, máy chạy lại được sau mỗi thay đổi. Kết quả &quot;đạt&quot; chỉ nói về những gì có bài kiểm tra, phần không có bài thì vẫn chưa biết.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Máy ở siêu thị cân lại từng túi hàng đóng gói: túi nào lệch là đẩy ra, nhưng nó chỉ biết cân nặng, không biết hàng ngon hay dở.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Phần tính tiền, đăng nhập, đặt hàng, và mọi lỗi từng gặp mà không muốn gặp lại.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>AI làm bài kiểm tra &quot;đạt&quot; bằng cách sửa đáp án thay vì sửa lỗi. Hãy xem nó sửa code hay sửa bài kiểm tra.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/acceptance-criteria/">Acceptance criteria</a></b>: Acceptance criteria là lời mô tả thế nào là xong. Automated test là code kiểm tra điều đó.</p><p><b><a href="/vi/debugging/">Debugging</a></b>: Test báo có lỗi. Debugging tìm nguyên nhân.</p><p><b><a href="/vi/regression/">Regression</a></b>: Regression là chuyện chỗ cũ bị hỏng. Test là lưới để bắt chuyện đó.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Automated test (bài kiểm tra máy tự chạy).
+Mong muốn:
+- Kiểm tra gì: các luồng quan trọng nhất
+- Kiểu kiểm tra: làm như người dùng thật: mở trang, bấm, xem kết quả
+- Khi bài hỏng: sửa code, muốn đổi bài kiểm tra thì hỏi tôi trước
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/ta-what-to-test" target="_blank" rel="noopener">web.dev: What to test and your approach</a><a href="https://playwright.dev/docs/best-practices" target="_blank" rel="noopener">Playwright: Best Practices</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/debugging/"><small>← Mục trước</small>Debugging<span>Lần tìm nguyên nhân lỗi</span></a><a href="/vi/refactor/"><small>Mục tiếp theo →</small>Refactor<span>Dọn code, giữ nguyên cách chạy</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

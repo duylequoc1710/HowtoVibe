@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Bug: Lỗi làm sản phẩm chạy sai | HowtoVibe</title>
+<meta name="description" content="Chỗ sản phẩm làm khác với điều nó phải làm: tính sai tiền, bấm không ăn, hiện nhầm thông tin.">
+<meta property="og:title" content="Bug: Lỗi làm sản phẩm chạy sai">
+<meta property="og:description" content="Chỗ sản phẩm làm khác với điều nó phải làm: tính sai tiền, bấm không ăn, hiện nhầm thông tin.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/bug/">
+<link rel="alternate" hreflang="en" href="/en/bug/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-bug{.qty{border:1px solid var(--d-line);border-radius:7px;height:26px;width:86px;justify-content:space-between;padding:0 8px;margin-top:4px}.swap{display:grid;justify-items:end}.swap>*{grid-area:1/1}.tot{width:104px;height:28px;padding:0 8px;display:flex;align-items:center;background:var(--d-fill);border-radius:6px}.bad{color:var(--d-bad)}.note{left:182px;top:128px;width:124px;display:grid;gap:4px;font-size:11.5px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/bug/">VI</a> <a lang="en" href="/en/bug/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Bug</h1><p>Lỗi làm sản phẩm chạy sai</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-bug"><div class="phone" style="left:36px"><b>Giỏ hàng</b><div class="row"><i class="img" style="width:32px;height:32px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></i><div>Hoa hồng<div class="small mute">50k</div></div></div><div class="row qty"><span><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="swap"><b class="t-hide">1</b><b class="t-show">2</b></span><span><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span></div></div><div class="abs" style="left:46px;top:144px"><div class="sel tot">Tổng<span class="swap push"><b class="t-hide">50k</b><b class="t-show bad">52k</b></span></div></div><svg class="ptr" style="left:108px;top:118px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg><div class="abs t-show note" style="--dx:-10px"><b>2 bó, mỗi bó 50k</b><div class="mute">Phải là 100k, máy lại ra 52k</div></div></div></div>
+<div class="pg-def"><p>Chỗ sản phẩm làm khác với điều nó phải làm: tính sai tiền, bấm không ăn, hiện nhầm thông tin.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Máy làm đúng y những gì code bảo, nên phần lớn bug là do code nói sai ý người viết hoặc quên một trường hợp. Có bug làm máy dừng và hiện báo lỗi, có bug thì chạy êm nhưng cho kết quả sai, loại này khó thấy hơn.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Công thức ghi nhầm &quot;thìa canh&quot; thay vì &quot;thìa cà phê&quot;. Người nấu làm đúng từng chữ mà món vẫn mặn.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Kết quả bạn thấy khác với kết quả đáng lẽ phải có.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Báo &quot;nó bị lỗi rồi, sửa đi&quot;. Thiếu các bước làm lại và kết quả mong đợi thì người sửa, hay AI, chỉ có thể đoán.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/regression/">Regression</a></b>: Regression là loại bug ở chỗ trước đây vẫn chạy đúng.</p><p><b><a href="/vi/validation-error/">Validation error</a></b>: Validation error là lời nhắc người dùng nhập sai, sản phẩm vẫn chạy đúng.</p><p><b><a href="/vi/acceptance-criteria/">Acceptance criteria</a></b>: Nếu chưa ai nói rõ thế nào là đúng thì khó cãi đó là bug hay yêu cầu mới.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Bug (lỗi làm sản phẩm chạy sai).
+Mong muốn:
+- Thông tin kèm theo: các bước làm lại, điều mong đợi, điều thực tế thấy
+- Cách sửa: tìm nguyên nhân gốc rồi mới sửa
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/manage-bugs?view=azure-devops" target="_blank" rel="noopener">Microsoft Learn: Define and manage bugs</a><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_went_wrong" target="_blank" rel="noopener">MDN: What went wrong?</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/version-number/"><small>← Mục trước</small>Version number<span>Số phiên bản ba phần</span></a><a href="/vi/regression/"><small>Mục tiếp theo →</small>Regression<span>Chỗ cũ bỗng dưng hỏng</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

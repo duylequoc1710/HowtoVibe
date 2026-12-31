@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Responsive design: Tự xếp lại theo màn hình | HowtoVibe</title>
+<meta name="description" content="Cùng một trang, cùng nội dung, nhưng tự sắp lại để vừa máy tính, máy tính bảng và điện thoại.">
+<meta property="og:title" content="Responsive design: Tự xếp lại theo màn hình">
+<meta property="og:description" content="Cùng một trang, cùng nội dung, nhưng tự sắp lại để vừa máy tính, máy tính bảng và điện thoại.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/responsive/">
+<link rel="alternate" hreflang="en" href="/en/responsive/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-responsive{.desk{left:12px;top:32px;width:174px;height:124px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px}.mob{left:226px;top:14px;width:70px;height:174px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:12px}.tile{width:46px;height:40px;color:var(--d-ink);font-size:14px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/responsive/">VI</a> <a lang="en" href="/en/responsive/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-bo-cuc"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bố cục</a></p><h1 tabindex="-1">Responsive design</h1><p>Tự xếp lại theo màn hình</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-responsive"><div class="abs desk"><div class="bar"><i></i><i></i><i></i></div></div><div class="abs row" style="left:24px;top:61px;width:150px"><i class="ln" style="width:46px;"></i><i class="ln" style="width:20px;margin-left:auto"></i><i class="ln" style="width:20px;"></i></div><div class="abs sel" style="left:24px;top:93px;width:150px;height:40px"><div class="abs" style="left:0px"><div class="img tile"><b>1</b></div></div><div class="abs" style="left:52px"><div class="img tile"><b>2</b></div></div><div class="abs" style="left:104px"><div class="img tile"><b>3</b></div></div></div>
+        <div class="abs mob"></div><div class="abs row" style="left:238px;top:29px;width:46px"><i class="ln" style="width:22px;"></i><span class="push"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span></div><div class="abs sel" style="left:238px;top:45px;width:46px;height:132px"><div class="abs t-move" style="left:-214px;top:48px;--dx:214px;--dy:-48px"><div class="img tile"><b>1</b></div></div><div class="abs t-move" style="left:-162px;top:48px;--dx:162px;--dy:-2px"><div class="img tile"><b>2</b></div></div><div class="abs t-move" style="left:-110px;top:48px;--dx:110px;--dy:44px"><div class="img tile"><b>3</b></div></div></div>
+        <span class="abs mute" style="left:196px;top:104px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+<div class="pg-def"><p>Cùng một trang, cùng nội dung, nhưng tự sắp lại để vừa máy tính, máy tính bảng và điện thoại.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Chỉ có một trang duy nhất chứ không phải mỗi thiết bị một bản. Kích thước được viết theo tỉ lệ và theo điều kiện bề rộng, nên trình duyệt đo chỗ đang có rồi tự xếp: rộng thì chia cột, hẹp thì chồng dọc.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Nước đổ vào bình nào thì mang hình bình đó, vẫn là chừng ấy nước.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Mọi trang web công khai, vì bạn không biết người xem dùng máy gì.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Chỉ thu nhỏ bản máy tính cho lọt điện thoại. Chữ bé tí và nút sát nhau, phải phóng to mới bấm được.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/breakpoint/">Breakpoint</a></b>: Breakpoint là mốc bề rộng mà bố cục đổi kiểu. Responsive là cả cách làm.</p><p><b><a href="/vi/container/">Container</a></b>: Container chỉ giới hạn bề rộng nội dung, không tự đổi cách xếp.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Responsive design (tự xếp lại theo màn hình).
+Mong muốn:
+- Trên điện thoại: các cột chồng thành một cột
+- Menu trên điện thoại: gom vào nút ba gạch
+- Thiết kế trước cho: điện thoại
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/responsive-web-design-basics" target="_blank" rel="noopener">web.dev: Responsive web design basics</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport" target="_blank" rel="noopener">MDN: viewport meta tag</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/overflow/"><small>← Mục trước</small>Overflow<span>Nội dung tràn khỏi khung</span></a><a href="/vi/breakpoint/"><small>Mục tiếp theo →</small>Breakpoint<span>Mốc bề rộng đổi bố cục</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

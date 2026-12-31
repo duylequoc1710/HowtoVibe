@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Drag and drop: Pick up, move, let go | HowtoVibe</title>
+<meta name="description" content="Hold an item, pull it somewhere else and let go, to reorder things or move them to another group.">
+<meta property="og:title" content="Drag and drop: Pick up, move, let go">
+<meta property="og:description" content="Hold an item, pull it somewhere else and let go, to reorder things or move them to another group.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/drag-and-drop/">
+<link rel="alternate" hreflang="en" href="/en/drag-and-drop/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-drag-and-drop{.colm{top:14px;width:134px;height:172px}.card{display:flex;align-items:center;gap:6px;width:114px;height:40px;padding:0 9px;border:1px solid var(--d-line);border-radius:7px;background:var(--d-bg);white-space:nowrap}.gone{border:1.5px dashed var(--d-mute);background:none}.slot{background:var(--d-fill);animation-name:drag-and-drop-slot}
+        .carry{left:178px;top:94px;z-index:4;animation-name:drag-and-drop-carry;animation-timing-function:ease-in-out}.carry .card{box-shadow:0 8px 18px -8px var(--d-shade)}}@keyframes drag-and-drop-carry{0%,16%{transform:translateX(-150px);opacity:1}22%{transform:translate(-150px,-5px) rotate(-3deg)}44%{transform:translate(0,-5px) rotate(-3deg)}50%,88%{transform:none;opacity:1}93%{transform:none;opacity:0}93.01%{transform:translateX(-150px);opacity:0}98%,to{transform:translateX(-150px);opacity:1}}@keyframes drag-and-drop-slot{0%,28%{opacity:0}34%,92%{opacity:1}96%,to{opacity:0}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/drag-and-drop/">VI</a> <a lang="en" href="/en/drag-and-drop/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-chuyen-dong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Motion and gestures</a></p><h1 tabindex="-1">Drag and drop</h1><p>Pick up, move, let go</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-drag-and-drop"><div class="panel abs colm" style="left:18px"><b>Doing</b></div><div class="panel abs colm" style="left:168px"><b>Done</b></div><div class="abs card" style="left:28px;top:46px">Call client</div><div class="abs card" style="left:178px;top:46px">Send quote</div><div class="abs card gone" style="left:28px;top:94px"></div><div class="abs card gone slot" style="left:178px;top:94px"></div><span class="abs mute" style="left:152px;top:106px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="abs carry"><div class="card sel"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h.01M9 12h.01M9 18h.01M15 6h.01M15 12h.01M15 18h.01" stroke-width="3"/></svg>Take photos</div><svg class="ptr" style="left:98px;top:27px;animation-name:none" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div></div>
+<div class="pg-def"><p>Hold an item, pull it somewhere else and let go, to reorder things or move them to another group.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>The system follows three moments: picked up, being dragged, and dropped. While you drag, it keeps checking which spot is under the pointer and highlights the ones that accept the item. The real change happens only when you let go.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Peeling a sticky note off one column of a whiteboard and sticking it on another.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>Task boards, reordering a list, dropping a file to upload it.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Offering drag and drop as the only way. Keyboard users, people with shaky hands and anyone on a small phone get stuck, so add a move button or menu.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/kanban/">Kanban board</a></b>: A kanban is the board with columns. Drag and drop is how cards move on it.</p><p><b><a href="/en/swipe/">Swipe</a></b>: A swipe is one quick stroke with no chosen landing spot.</p><p><b><a href="/en/long-press/">Long press</a></b>: On phones you usually need to press and hold first before an item lifts.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Fix the Drag and drop (pick up, move, let go).
+What I want:
+- Pick up by: holding anywhere on the card
+- Landing spot: a dashed frame in the exact place
+- Another way to move: a &quot;Move to&quot; menu on each card
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://www.nngroup.com/articles/drag-drop/" target="_blank" rel="noopener">NN/g: Drag-and-Drop</a><a href="https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html" target="_blank" rel="noopener">W3C WCAG: Dragging Movements</a></p></div></section>
+<nav class="pg-turn"><a href="/en/microinteraction/"><small>← Previous</small>Microinteraction<span>Small response to an action</span></a><a href="/en/swipe/"><small>Next →</small>Swipe<span>Quick sideways stroke of a finger</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

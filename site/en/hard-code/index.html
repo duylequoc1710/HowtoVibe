@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Hard-code: Values typed into the code | HowtoVibe</title>
+<meta name="description" content="A price, phone number or name typed straight into the code instead of being read from settings or a database.">
+<meta property="og:title" content="Hard-code: Values typed into the code">
+<meta property="og:description" content="A price, phone number or name typed straight into the code instead of being read from settings or a database.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/hard-code/">
+<link rel="alternate" hreflang="en" href="/en/hard-code/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-hard-code{.set{left:44px;top:16px;width:232px;display:flex;align-items:center;gap:8px;padding:7px 8px 7px 12px}.swap{display:grid}.swap>*{grid-area:1/1}.tile{top:92px;width:132px;display:grid;gap:5px;padding:10px 12px 12px;justify-items:start}.big{font-size:20px;line-height:1.2}.code{font-family:ui-monospace,Menlo,monospace;font-size:11px;white-space:nowrap}.hc{padding:0 2px;margin-left:-2px}.bad{color:var(--d-bad)}.cut{background:var(--d-bg);border-radius:50%}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/hard-code/">VI</a> <a lang="en" href="/en/hard-code/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>How products get made</a></p><h1 tabindex="-1">Hard-code</h1><p>Values typed into the code</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-hard-code"><div class="panel abs set"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/></svg>Delivery fee<span class="fld push"><span class="swap"><b class="t-hide">$3</b><b class="t-show">$2</b></span></span></div><svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M86 58v28M82 82l4 5 4-5"/><path d="M234 58v28" stroke="var(--d-line)" stroke-dasharray="3 4"/></svg><div class="abs bad" style="left:228px;top:64px"><i class="cut"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></i></div><div class="panel abs tile" style="left:20px"><span class="mute">Cart</span><span class="big"><span class="swap"><b class="t-hide">$3</b><b class="t-show">$2</b></span></span><span class="code">fee = config.fee</span></div><div class="panel abs tile" style="left:168px"><span class="mute">Invoice</span><span class="big"><b>$3</b></span><span class="code sel hc">fee = 3</span></div></div></div>
+<div class="pg-def"><p>A price, phone number or name typed straight into the code instead of being read from settings or a database.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Typing it in is quick, and fine for things that never change. But when a value changes often, each change means editing code and deploying again. If it was copied to several places, it is easy to update one and forget another.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Prices carved into wooden signs at three shops. A new price means carving all three, and if you miss one, customers see two prices.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You change a setting and the page still shows the old number.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Typing an API key or password into the code. Anyone who can see the code then has the key.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/environment-variable/">Environment variable</a></b>: An environment variable keeps the value outside the code, the opposite approach.</p><p><b><a href="/en/mock-data/">Mock data</a></b>: Mock data is made-up data for trying things. Hard-coding is a way of writing values, real or fake.</p><p><b><a href="/en/design-token/">Design token</a></b>: A design token gives colors and sizes a shared name, so you do not type each color code.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Hard-code (values typed into the code).
+What I want:
+- Where the value lives: in settings I can edit myself
+- When you find typed-in values: gather them in one place and reuse
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://12factor.net/config" target="_blank" rel="noopener">The Twelve-Factor App: Config</a><a href="https://eslint.org/docs/latest/rules/no-magic-numbers" target="_blank" rel="noopener">ESLint: no-magic-numbers</a></p></div></section>
+<nav class="pg-turn"><a href="/en/technical-debt/"><small>← Previous</small>Technical debt<span>The cost of shortcuts</span></a><a href="/en/mock-data/"><small>Next →</small>Mock data<span>Made-up data for building</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

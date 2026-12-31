@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Cron job: Việc tự chạy theo giờ | HowtoVibe</title>
+<meta name="description" content="Việc máy chủ tự làm theo lịch, như gửi báo cáo lúc 8 giờ mỗi sáng, không cần ai bấm.">
+<meta property="og:title" content="Cron job: Việc tự chạy theo giờ">
+<meta property="og:description" content="Việc máy chủ tự làm theo lịch, như gửi báo cáo lúc 8 giờ mỗi sáng, không cần ai bấm.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/cron-job/">
+<link rel="alternate" hreflang="en" href="/en/cron-job/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-cron-job{.when{display:flex;align-items:center;gap:7px;height:32px;padding:0 13px;border-radius:8px;background:var(--d-key);color:var(--d-onkey);font-weight:600}.dy{top:80px;width:52px;height:70px;padding-top:8px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:flex;flex-direction:column;align-items:center;gap:8px}.nx{background:none;border-style:dashed;border-color:var(--d-mute)}.ft{left:0;right:0;top:166px;text-align:center}.w1,.w2{animation-delay:.35s;animation-fill-mode:backwards}.w2{animation-delay:.7s}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/cron-job/">VI</a> <a lang="en" href="/en/cron-job/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Cron job</h1><p>Việc tự chạy theo giờ</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-cron-job"><div class="abs" style="left:0;right:0;top:24px;display:grid;justify-content:center"><div class="sel when"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8:00 mỗi sáng</div></div><div class="abs dy " style="left:20px"><span class="small mute">T2</span><span class="t-show w0" style="--dy:-12px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></span></div><div class="abs dy " style="left:77px"><span class="small mute">T3</span><span class="t-show w1" style="--dy:-12px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></span></div><div class="abs dy " style="left:134px"><span class="small mute">T4</span><span class="t-show w2" style="--dy:-12px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></span></div><div class="abs dy nx" style="left:191px"><span class="small mute">T5</span></div><div class="abs dy nx" style="left:248px"><span class="small mute">T6</span></div><span class="abs mute small ft">Tự gửi báo cáo, không ai phải bấm</span></div></div>
+<div class="pg-def"><p>Việc máy chủ tự làm theo lịch, như gửi báo cáo lúc 8 giờ mỗi sáng, không cần ai bấm.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Một bộ hẹn giờ trên máy chủ canh đồng hồ, tới giờ thì chạy đoạn việc đã giao. Nó không phụ thuộc vào việc có ai đang mở trang hay không. Cũng vì không ai nhìn, nên nếu việc bị lỗi thì sẽ hỏng trong im lặng, trừ khi bạn dặn nó báo.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Hẹn giờ máy bơm tưới cây. Tới giờ là chạy, chủ nhà đi vắng cũng vậy, và ống nước tuột thì cũng chẳng ai hay.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Báo cáo định kỳ, nhắc hạn thanh toán, sao lưu, dọn dữ liệu cũ, lấy tỷ giá mỗi ngày.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Quên múi giờ. Nhiều máy chủ dùng giờ quốc tế UTC, nên đặt 8 giờ sáng thì khách ở Việt Nam nhận lúc 3 giờ chiều.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/webhook/">Webhook</a></b>: Webhook chạy khi có việc xảy ra. Cron job chạy khi tới giờ.</p><p><b><a href="/vi/realtime/">Realtime</a></b>: Realtime cập nhật ngay khi có tin, không theo lịch.</p><p><b><a href="/vi/automated-test/">Automated test</a></b>: Automated test tự kiểm tra mã nguồn, thường chạy khi mã thay đổi.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Cron job (việc tự chạy theo giờ).
+Mong muốn:
+- Lịch chạy: mỗi ngày lúc 8:00 sáng, giờ Việt Nam
+- Lỡ chạy hai lần: kiểm tra đã làm chưa rồi mới làm
+- Khi lỗi: gửi email báo cho tôi
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/" target="_blank" rel="noopener">Kubernetes: CronJob</a><a href="https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows" target="_blank" rel="noopener">GitHub Docs: schedule event</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/timeout-retry/"><small>← Mục trước</small>Timeout and retry<span>Chờ có hạn rồi thử lại</span></a><a href="/vi/rate-limit/"><small>Mục tiếp theo →</small>Rate limit<span>Giới hạn số lần gọi</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

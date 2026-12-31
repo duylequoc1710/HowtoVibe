@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Microinteraction: Small response to an action | HowtoVibe</title>
+<meta name="description" content="A tiny change that answers one action, such as a heart filling in and the count going up by one when you tap it.">
+<meta property="og:title" content="Microinteraction: Small response to an action">
+<meta property="og:description" content="A tiny change that answers one action, such as a heart filling in and the count going up by one when you tap it.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/microinteraction/">
+<link rel="alternate" hreflang="en" href="/en/microinteraction/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-microinteraction{.post{left:52px;top:12px;width:216px;height:176px;padding:10px}.post .img{height:80px}.deeds{height:72px;padding:0 6px}.like{display:flex;align-items:center;gap:16px;height:54px;padding:0 10px 0 16px}.heart{position:relative;width:30px;height:30px}.full,.rays{position:absolute;left:0;top:0}.full .ic{fill:currentColor}.rays{left:-15px;top:-15px}
+        .num{position:relative;width:32px;height:40px;font-size:17px}.num b{position:absolute;left:0;top:9px}.num .old{transform:translateY(-17px) scale(.65);transform-origin:0 50%;opacity:.55;text-decoration:line-through;animation-name:microinteraction-old}.num .new{animation-name:microinteraction-new}
+        .full{animation-name:microinteraction-pop;animation-timing-function:ease-out}.rays{animation-name:microinteraction-rays}.tap{opacity:0;animation-name:microinteraction-tap}}@keyframes microinteraction-pop{0%,28%{opacity:0;transform:scale(.3)}30%{opacity:1}34%{transform:scale(1.35)}38%{transform:scale(.9)}42%,90%{opacity:1;transform:none}96%,to{opacity:0;transform:none}}@keyframes microinteraction-rays{0%,30%{opacity:0;transform:scale(.5)}40%,86%{opacity:1;transform:none}92%,to{opacity:0;transform:none}}
+        @keyframes microinteraction-old{0%,30%{transform:none;opacity:1;text-decoration-color:transparent}40%,90%{transform:translateY(-17px) scale(.65);opacity:.55}97%,to{transform:none;opacity:1;text-decoration-color:transparent}}@keyframes microinteraction-new{0%,30%{opacity:0;transform:translateY(14px)}40%,88%{opacity:1;transform:none}93%,to{opacity:0;transform:translateY(14px)}}@keyframes microinteraction-tap{0%,8%{opacity:0;transform:scale(1.5)}18%{opacity:1;transform:none}26%{opacity:1;transform:scale(.8)}34%,to{opacity:0;transform:scale(1.2)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/microinteraction/">VI</a> <a lang="en" href="/en/microinteraction/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-chuyen-dong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Motion and gestures</a></p><h1 tabindex="-1">Microinteraction</h1><p>Small response to an action</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-microinteraction"><div class="panel abs post"><div class="img"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="row deeds"><div class="sel like"><div class="heart"><svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></svg><span class="full"><svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></svg></span><svg class="rays" width="60" height="60" viewBox="-30 -30 60 60" stroke="var(--d-ink)" stroke-width="2" stroke-linecap="round"><path d="M0-21V-26" transform="rotate(0)"/><path d="M0-21V-26" transform="rotate(45)"/><path d="M0-21V-26" transform="rotate(90)"/><path d="M0-21V-26" transform="rotate(135)"/><path d="M0-21V-26" transform="rotate(180)"/><path d="M0-21V-26" transform="rotate(225)"/><path d="M0-21V-26" transform="rotate(270)"/><path d="M0-21V-26" transform="rotate(315)"/></svg></div><div class="num"><b class="old">128</b><b class="new">129</b></div></div><span class="push mute"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></span><span class="mute"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></span></div></div><i class="hand tap" style="left:99px;top:138px"></i></div></div>
+<div class="pg-def"><p>A tiny change that answers one action, such as a heart filling in and the count going up by one when you tap it.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>A flat screen cannot give you the click of a real button, so the interface has to answer by itself. Each one is a pair: a trigger, and feedback you can see right away.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>You press an elevator button and its ring lights up, so you know it heard you and stop pressing.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>A like button, a copy button turning into a check mark, a switch, adding to a cart.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Turning a small act into a show. Fireworks for a like are fun once, and in the way by the tenth time.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/pressed/">Pressed</a></b>: Pressed is only how a button looks while held down. A microinteraction is the whole response.</p><p><b><a href="/en/toast/">Toast</a></b>: A toast is a message in the corner. A microinteraction happens right on the thing you tapped.</p><p><b><a href="/en/transition/">Transition</a></b>: A transition is a gradual change. A microinteraction is the small story that uses it.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Fix the Microinteraction (small response to an action).
+What I want:
+- Response: changes shape with a light bounce
+- Tapping again: goes back to how it was
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://www.nngroup.com/articles/microinteractions/" target="_blank" rel="noopener">NN/g: Microinteractions</a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion" target="_blank" rel="noopener">MDN: prefers-reduced-motion</a></p></div></section>
+<nav class="pg-turn"><a href="/en/marquee/"><small>← Previous</small>Marquee<span>Strip of text that keeps running</span></a><a href="/en/drag-and-drop/"><small>Next →</small>Drag and drop<span>Pick up, move, let go</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

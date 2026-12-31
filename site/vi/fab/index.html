@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Floating action button (FAB): Nút nổi ở góc màn hình | HowtoVibe</title>
+<meta name="description" content="Nút to, thường có dấu cộng, nổi ở góc dưới bên phải. Cuộn trang thì nội dung chạy phía sau, còn nút vẫn ở yên đó.">
+<meta property="og:title" content="Floating action button (FAB): Nút nổi ở góc màn hình">
+<meta property="og:description" content="Nút to, thường có dấu cộng, nổi ở góc dưới bên phải. Cuộn trang thì nội dung chạy phía sau, còn nút vẫn ở yên đó.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/fab/">
+<link rel="alternate" hreflang="en" href="/en/fab/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-fab{.clip{flex:1;overflow:hidden;margin-bottom:-9px}.notes{gap:7px;transform:translateY(-40px);animation-name:fab-scroll}.note{border:1px solid var(--d-line);border-radius:7px;padding:8px;display:grid;gap:6px;flex:none}.fab{left:172px;top:140px;width:38px;height:38px;border-radius:12px;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.new{width:108px;height:58px;padding:8px}.caret{width:1.5px;height:12px;background:var(--d-ink);margin-top:5px}}@keyframes fab-scroll{0%,4%{transform:none}19%,90%{transform:translateY(-40px)}98%,to{transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/fab/">VI</a> <a lang="en" href="/en/fab/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-nhap"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bấm và nhập</a></p><h1 tabindex="-1">Floating action button (FAB)</h1><p>Nút nổi ở góc màn hình</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-fab"><div class="phone" style=""><b>Ghi chú</b><div class="clip"><div class="col notes"><div class="note"><i class="ln" style="width:70px;"></i><i class="ln" style="width:48px;"></i></div><div class="note"><i class="ln" style="width:52px;"></i><i class="ln" style="width:30px;"></i></div><div class="note"><i class="ln" style="width:78px;"></i><i class="ln" style="width:56px;"></i></div><div class="note"><i class="ln" style="width:60px;"></i><i class="ln" style="width:38px;"></i></div><div class="note"><i class="ln" style="width:74px;"></i><i class="ln" style="width:52px;"></i></div></div></div></div><div class="abs t-show" style="left:106px;top:47px;--dy:12px"><div class="panel new"><b class="small">Ghi chú mới</b><i class="caret t-pulse"></i></div></div><div class="abs sel fab"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><i class="hand" style="left:204px;top:172px;"></i></div></div>
+<div class="pg-def"><p>Nút to, thường có dấu cộng, nổi ở góc dưới bên phải. Cuộn trang thì nội dung chạy phía sau, còn nút vẫn ở yên đó.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi màn hình thường có một việc được làm nhiều nhất, như viết ghi chú mới. Nút này được gắn vào khung màn hình thay vì vào nội dung, nên cuộn tới đâu nó cũng ở sẵn đó để bấm.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Chuông gọi phục vụ đặt sẵn trên bàn: món ăn đổi liên tục, cái chuông vẫn ở chỗ cũ.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng điện thoại có một việc tạo mới rõ ràng: viết, thêm, soạn tin.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Không chừa khoảng trống cuối danh sách. Nút che mất dòng cuối cùng, cuộn hết cỡ vẫn không bấm được dòng đó.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/icon-button/">Icon button</a></b>: Icon button nằm trong hàng cùng các nút khác, không nổi lên trên nội dung.</p><p><b><a href="/vi/back-to-top/">Back to top</a></b>: Back to top cũng nổi ở góc, nhưng chỉ để cuộn về đầu trang.</p><p><b><a href="/vi/fixed-position/">Fixed position</a></b>: Fixed position là cách ghim một thứ vào khung màn hình. FAB là một nút dùng cách ghim đó.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Floating action button (FAB) (nút nổi ở góc màn hình).
+Mong muốn:
+- Hiển thị: chỉ dấu cộng
+- Vị trí: góc dưới bên phải, cách mép 16px
+- Khi cuộn xuống: đứng yên
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.android.com/develop/ui/compose/components/fab" target="_blank" rel="noopener">Android Developers: Floating action button</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/icon-button/"><small>← Mục trước</small>Icon button<span>Nút chỉ có hình</span></a><a href="/vi/text-link/"><small>Mục tiếp theo →</small>Text link<span>Chữ bấm để sang trang khác</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

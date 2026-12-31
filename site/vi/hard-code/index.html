@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Hard-code: Ghi chết giá trị trong code | HowtoVibe</title>
+<meta name="description" content="Giá, số điện thoại hay tên được gõ thẳng vào code, thay vì đọc từ phần cài đặt hoặc kho dữ liệu.">
+<meta property="og:title" content="Hard-code: Ghi chết giá trị trong code">
+<meta property="og:description" content="Giá, số điện thoại hay tên được gõ thẳng vào code, thay vì đọc từ phần cài đặt hoặc kho dữ liệu.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/hard-code/">
+<link rel="alternate" hreflang="en" href="/en/hard-code/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-hard-code{.set{left:44px;top:16px;width:232px;display:flex;align-items:center;gap:8px;padding:7px 8px 7px 12px}.swap{display:grid}.swap>*{grid-area:1/1}.tile{top:92px;width:132px;display:grid;gap:5px;padding:10px 12px 12px;justify-items:start}.big{font-size:20px;line-height:1.2}.code{font-family:ui-monospace,Menlo,monospace;font-size:11px;white-space:nowrap}.hc{padding:0 2px;margin-left:-2px}.bad{color:var(--d-bad)}.cut{background:var(--d-bg);border-radius:50%}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/hard-code/">VI</a> <a lang="en" href="/en/hard-code/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Hard-code</h1><p>Ghi chết giá trị trong code</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-hard-code"><div class="panel abs set"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/></svg>Phí giao hàng<span class="fld push"><span class="swap"><b class="t-hide">30k</b><b class="t-show">25k</b></span></span></div><svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M86 58v28M82 82l4 5 4-5"/><path d="M234 58v28" stroke="var(--d-line)" stroke-dasharray="3 4"/></svg><div class="abs bad" style="left:228px;top:64px"><i class="cut"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></i></div><div class="panel abs tile" style="left:20px"><span class="mute">Giỏ hàng</span><span class="big"><span class="swap"><b class="t-hide">30k</b><b class="t-show">25k</b></span></span><span class="code">phi = caiDat.phi</span></div><div class="panel abs tile" style="left:168px"><span class="mute">Hoá đơn</span><span class="big"><b>30k</b></span><span class="code sel hc">phi = 30000</span></div></div></div>
+<div class="pg-def"><p>Giá, số điện thoại hay tên được gõ thẳng vào code, thay vì đọc từ phần cài đặt hoặc kho dữ liệu.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Gõ thẳng thì nhanh, và ổn với thứ không bao giờ đổi. Nhưng giá trị hay đổi mà nằm trong code thì mỗi lần đổi phải sửa code và deploy lại. Nếu nó được chép ở nhiều chỗ, rất dễ sửa chỗ này mà quên chỗ kia.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>In giá lên biển gỗ khắc ở ba cửa hàng. Đổi giá là phải khắc lại cả ba, quên một cái là khách thấy hai giá.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Thấy đổi trong phần cài đặt mà trên trang vẫn hiện số cũ.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Gõ thẳng khoá API hay mật khẩu vào code. Ai xem được code là có luôn chìa khoá.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/environment-variable/">Environment variable</a></b>: Biến môi trường để giá trị bên ngoài code, đúng cách làm ngược lại.</p><p><b><a href="/vi/mock-data/">Mock data</a></b>: Mock data là dữ liệu giả để làm thử. Hard-code là cách ghi, giá trị có thể thật hoặc giả.</p><p><b><a href="/vi/design-token/">Design token</a></b>: Design token đặt tên chung cho màu và cỡ, để khỏi gõ thẳng từng mã màu.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Hard-code (ghi chết giá trị trong code).
+Mong muốn:
+- Giá trị này nằm ở: phần cài đặt mà tôi tự sửa được
+- Khi thấy giá trị bị gõ thẳng: gom về một chỗ rồi dùng chung
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://12factor.net/config" target="_blank" rel="noopener">The Twelve-Factor App: Config</a><a href="https://eslint.org/docs/latest/rules/no-magic-numbers" target="_blank" rel="noopener">ESLint: no-magic-numbers</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/technical-debt/"><small>← Mục trước</small>Technical debt<span>Nợ do làm tắt</span></a><a href="/vi/mock-data/"><small>Mục tiếp theo →</small>Mock data<span>Dữ liệu giả để làm thử</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

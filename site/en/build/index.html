@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Build: Packing code so it can run | HowtoVibe</title>
+<meta name="description" content="The step where a machine turns the files you write into a compact set of files ready to go online.">
+<meta property="og:title" content="Build: Packing code so it can run">
+<meta property="og:description" content="The step where a machine turns the files you write into a compact set of files ready to go online.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/build/">
+<link rel="alternate" hreflang="en" href="/en/build/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-build{.src{left:14px;top:18px;display:grid;gap:5px}.src .fld{height:24px;width:92px;font-size:11px;padding:0 7px}.gearbox{width:56px;height:60px;display:grid;place-items:center}.pack{left:222px;top:36px;width:84px;height:108px;display:grid;justify-items:center;align-content:center;gap:4px}.cap{top:166px;text-align:center}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/build/">VI</a> <a lang="en" href="/en/build/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>How products get made</a></p><h1 tabindex="-1">Build</h1><p>Packing code so it can run</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-build"><div class="abs src"><div class="fld"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>home.tsx</div><div class="fld"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>cart.tsx</div><div class="fld"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>price.ts</div><div class="fld"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>theme.css</div><div class="fld"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>menu.css</div></div><div class="abs small mute cap" style="left:14px;width:92px">You write</div><div class="abs mute" style="left:114px;top:82px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></div><div class="abs" style="left:136px;top:58px"><div class="panel sel gearbox"><i class="t-spin"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/></svg></i></div></div><div class="abs small cap" style="left:116px;width:96px">Join and shrink</div><div class="abs mute t-show" style="left:202px;top:82px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></div><div class="panel abs t-show pack" style="--dx:-20px"><div class="mute"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg></div><div class="small">index.html</div><div class="small">app.js</div><div class="small">style.css</div></div><div class="abs small mute cap" style="left:216px;width:96px">Browsers run</div></div></div>
+<div class="pg-def"><p>The step where a machine turns the files you write into a compact set of files ready to go online.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Code is written to be easy for people to read and split up. The build gathers the pieces, translates them into something a browser or phone can run, and shrinks them. Some mistakes surface here, and then usually no new version is produced.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A kitchen that prepares and packs meals. Customers get a box ready to eat, not a basket of raw vegetables.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Before each release. A site made only of hand-written HTML and CSS may not need it.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Skipping the build because it works on your own machine. You find out it fails only when releasing, and the new version never comes out.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/deploy/">Deploy</a></b>: A build makes the package. A deploy takes it to the server.</p><p><b><a href="/en/dependency/">Dependency</a></b>: A dependency is ready-made code used during the build or while running.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Build (packing code so it can run).
+What I want:
+- Kind of build: for real users, compressed
+- If it fails: find the root cause and fix it
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://vite.dev/guide/build" target="_blank" rel="noopener">Vite: Building for Production</a></p></div></section>
+<nav class="pg-turn"><a href="/en/merge-conflict/"><small>← Previous</small>Merge conflict<span>Two edits in one place</span></a><a href="/en/deploy/"><small>Next →</small>Deploy<span>Putting a new version online</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
