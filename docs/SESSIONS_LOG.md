@@ -20,7 +20,7 @@ Mục mới nhất ở trên cùng.
 - **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% (vi) và 97% (en). 195 mục, 11 chủ đề và trang sáu lớp mở ở hai ngôn ngữ, khổ 375, 768, 1360px: không tràn ngang, không lỗi. Một AI không tham gia dựng đã rà ảnh chụp một vòng, đã sửa theo.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật, trình đọc màn hình.
 - **Còn yếu:** ở chế độ tối, các hình có nền bị làm mờ (Modal, Drawer) chênh sáng tối ít, do màu trong `demo.css`; muốn sửa phải rà lại cả 195 hình.
-- **Việc còn lại:** thêm liên kết tới `docs/DESIGN.md` vào `CLAUDE.md` (auto mode chặn sửa tệp này, cần chủ dự án đồng ý); nối Vercel.
+- **Việc còn lại:** nối Vercel.
 - **Đo:** không đo.
 
 ---

@@ -4,7 +4,7 @@
 
 Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứng dụng. Người dùng là người không lập trình đang xây sản phẩm cùng AI: thấy một thứ trên màn hình, không biết tên, tả bằng lời thường thì ra tên đúng, hình động, bản chất và câu để nói với AI. Chia sẻ miễn phí cho cộng đồng.
 
-Đọc khi cần: [README.md](README.md) (cấu trúc, thêm ngôn ngữ), [tools/HUONG-DAN.md](tools/HUONG-DAN.md) (viết một mục), [tools/KIEM-CHUNG.md](tools/KIEM-CHUNG.md) (kiểm chứng), [docs/SESSIONS_LOG.md](docs/SESSIONS_LOG.md) (quyết định).
+Đọc khi cần: [README.md](README.md) (cấu trúc, thêm ngôn ngữ), [tools/HUONG-DAN.md](tools/HUONG-DAN.md) (viết một mục), [tools/KIEM-CHUNG.md](tools/KIEM-CHUNG.md) (kiểm chứng), [docs/DESIGN.md](docs/DESIGN.md) (thiết kế, đọc trước khi sửa giao diện), [docs/SESSIONS_LOG.md](docs/SESSIONS_LOG.md) (quyết định).
 
 ## Quy tắc riêng, phải giữ
 - **Dạy từ gốc, không phải kho prompt.** Mỗi mục nói thứ đó là gì, vì sao tồn tại, hoạt động thế nào. Không so sánh hay bắt chước nội dung của trang khác.
