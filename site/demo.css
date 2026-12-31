@@ -20,7 +20,7 @@
 .d .chk{width:15px;height:15px;border:1.5px solid var(--d-mute);border-radius:4px;display:grid;place-items:center;flex:none}.d .chk.on{background:var(--d-key);border-color:var(--d-key);color:var(--d-onkey)}
 .d .sw{width:32px;height:18px;border-radius:9px;background:var(--d-key);position:relative;flex:none}.d .sw::before{content:"";position:absolute;left:16px;top:2px;width:14px;height:14px;border-radius:50%;background:var(--d-onkey)}
 .d .pill{display:inline-flex;align-items:center;height:18px;padding:0 7px;border-radius:9px;background:var(--d-fill);font-size:10.5px;font-weight:600;white-space:nowrap}
-.d .scrim{position:absolute;inset:0;background:#0c0c0f80}
+.d .scrim{position:absolute;inset:0;background:light-dark(#0c0c0f80,#000000b8)}
 .d .ptr{position:absolute;z-index:9;fill:#111;stroke:#fff;stroke-width:1.5;stroke-linejoin:round;animation-name:k-ptr}
 .d .hand{position:absolute;z-index:9;width:20px;height:20px;margin:-10px;border-radius:50%;background:color-mix(in srgb,var(--d-ink) 28%,transparent);border:1.5px solid var(--d-bg);animation-name:k-ptr}
 /* Khung chọn: gắn lên đúng thứ mang tên thuật ngữ */

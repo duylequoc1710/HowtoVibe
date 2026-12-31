@@ -15,6 +15,7 @@
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
 | Một mục | `#id` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
+| So sánh | `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Dễ nhầm với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
 
 - Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
 - Phần "Nói với AI" cho sẵn câu dùng được ngay; các ô điền nằm sau "Chỉnh câu cho đúng ý bạn", vì mở trang ra gặp biểu mẫu dài làm người mới ngại. Nút chỉnh đứng trên câu để trên điện thoại, chọn xong lướt xuống là thấy câu đã đổi.
@@ -31,7 +32,7 @@ Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
 
 ## Khoảng cách và khổ màn hình
 - Nội dung rộng tối đa 1120px. Trang một mục có một trục dọc: cột trái 340px, mọi thứ bên phải thẳng mép với hình.
-- Mốc: 1080, 860 và 700px. Dưới 700px lưới còn 2 cột, nhãn nằm trên chữ, ô tìm bám mép trên.
+- Mốc: 1080, 860, 767 (chữ "Dừng hình động" thu thành nút tròn) và 700px. Dưới 700px lưới còn 2 cột, nhãn nằm trên chữ, ô tìm bám mép trên.
 - Vùng bấm của nút cao ít nhất 44px. Hình bo 16px, nút chính và ô tìm bo tròn hẳn.
 
 ## Bẫy
