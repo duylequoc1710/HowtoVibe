@@ -52,5 +52,8 @@ Not sure which of two similar things you mean? Put them side by side, for exampl
 ## How accurate is it
 The entries were written with AI, then checked against the sources by a separate AI that did not write them. Every entry links to its sources. If something looks wrong or unclear, please [tell the author](https://github.com/duylequoc1710/HowtoVibe/issues).
 
+## License
+[MIT](LICENSE): use, change and share both the code and the content, commercially too, as long as you keep the copyright notice.
+
 ## For developers
 A static site with no libraries and no build step. Preview it with `python3 -m http.server 4817 --directory site`. Notes on the code, in Vietnamese, are in [README.md](README.md#dành-cho-người-phát-triển).
