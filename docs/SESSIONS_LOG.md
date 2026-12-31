@@ -22,11 +22,11 @@ Mục mới nhất ở trên cùng.
 - **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% và 97%. Chrome mở 390 trang ở khổ 375px, tắt và bật script: đúng chữ, không tràn ngang, không lỗi. Link cũ, lùi và tiến, vị trí cuộn, đổi ngôn ngữ, 516 cặp so sánh đều đạt. Repo không có khoá, email thật, đường dẫn máy.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật; khung xem trước trên Zalo, Facebook; Google lập chỉ mục.
 - **Nối Vercel:** chủ dự án đã Deploy, trang công khai tại https://howtovibe.vercel.app. Đã so 406 tệp trên trang thật với repo: khớp hết. Đã điền `SITE`.
-- **Việc còn lại:** gửi sitemap cho Google Search Console (chủ dự án tự đăng nhập); ảnh cho khung xem trước link.
+- **Việc còn lại:** gửi sitemap cho Google Search Console (chủ dự án tự đăng nhập).
 - **Đo:** không đo.
 - **Lưu ý cho AI tiếp theo:**
-  - `SITE` in `tools/pages.mjs` drives canonical, `og:url`, hreflang, sitemap and robots. Change it there when a custom domain is added.
-  - No `og:image` yet, so link previews show text only.
+  - The domain lives in `site/index.html` (canonical, `og:url`, `og:image`); `tools/pages.mjs` reads it from the canonical tag for every other page, sitemap and robots.
+  - Link previews use `site/og-vi.png` and `site/og-en.png`, one picture per language for all entries.
   - Source names are inserted raw in `renderTerm`: "MDN: <hr> element" loses its tag name. Not fixed here.
 
 ---
