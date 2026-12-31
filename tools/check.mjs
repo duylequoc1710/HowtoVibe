@@ -1,0 +1,44 @@
+// node tools/check.mjs [nhóm]  — kiểm cấu trúc dữ liệu, liên kết chéo và tìm kiếm. Thêm --links để gọi thử mọi nguồn.
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
+const plan = JSON.parse(read('tools/plan.json'));
+const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
+const groups = Object.keys(plan).filter(g => (!only || g === only) && existsSync(new URL(`../site/data/${g}.js`, import.meta.url)));
+assert.ok(groups.length === (only ? 1 : Object.keys(plan).length), `Thiếu tệp nhóm, mới có: ${groups.join(', ') || 'không có'}`);
+const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + ';return {GROUPS,LANGS,terms,find,buildRequest,setLang:l=>LANG=l}')();
+const ids = new Set(Object.values(plan).flat()), errors = [];
+const need = (ok, msg) => ok || errors.push(msg);
+groups.forEach((g, i) => assert.deepEqual(kit.GROUPS[i].terms.map(t => t.id), plan[g], `${g}: thiếu hoặc sai thứ tự mục`));
+for (const g of kit.GROUPS) for (const l of kit.LANGS) need(g[l]?.name && g[l]?.note, `${g.id}.${l}`);
+for (const t of kit.terms()) {
+  for (const l of kit.LANGS) {
+    const tr = t[l]; kit.setLang(l);
+    for (const k of ['title', 'def', 'root', 'like', 'when', 'trap']) need(typeof tr?.[k] === 'string' && tr[k].length > 3, `${t.id}.${l}.${k} trống`);
+    need(tr.say.length >= 4, `${t.id}.${l}.say cần ít nhất 4 câu`);
+    need(Object.keys(tr.not).length, `${t.id}.${l}.not trống`);
+    for (const n of Object.keys(tr.not)) need(ids.has(n) && n !== t.id, `${t.id}.${l}.not trỏ tới "${n}" không có`);
+    need(tr.knobs.length >= 1 && tr.knobs.every(([a, b]) => a && b.length >= 2), `${t.id}.${l}.knobs`);
+    const html = t.demo(); need(html.length > 40 && !/undefined|NaN|\[object/.test(html), `${t.id}.${l}.demo lỗi`);
+    need((html.match(/<(div|span|i|b)\b/g) || []).length === (html.match(/<\/(div|span|i|b)>/g) || []).length, `${t.id}.${l}.demo thẻ đóng mở lệch`);
+    need(!/—/.test(JSON.stringify(tr)), `${t.id}.${l} có dấu gạch dài`);
+  }
+  need(JSON.stringify(t.vi.knobs.map(k => k[1].length)) === JSON.stringify(t.en.knobs.map(k => k[1].length)), `${t.id}.knobs hai tiếng lệch nhau`);
+  need(Object.keys(t.vi.not).join() === Object.keys(t.en.not).join(), `${t.id}.not hai tiếng lệch nhau`);
+  need(t.src.length >= 1 && t.src.every(([n, u]) => n && u.startsWith('https://')), `${t.id}.src`);
+  for (const name of (t.frames || '').matchAll(/@keyframes\s+([\w-]+)/g)) need(name[1].startsWith(t.id), `${t.id}: keyframes "${name[1]}" phải bắt đầu bằng id`);
+  need(!/#[0-9a-f]{3,8}\b/i.test((t.css || '').replace(/#fff\b/g, '')) || t.rawColor, `${t.id}: css có màu cứng, dùng biến --d-* (hoặc đặt rawColor:true nếu mục nói về màu)`);
+}
+if (!only) for (const m of read('site/app.js').matchAll(/\['\.[^']+', '([a-z-]+)'\]/g)) need(ids.has(m[1]), `màn hình mẫu trỏ tới ${m[1]}`);
+if (process.argv.includes('--links')) {
+  const urls = [...new Set(kit.terms().flatMap(t => t.src.map(s => s[1])))];
+  for (let i = 0; i < urls.length; i += 12) await Promise.all(urls.slice(i, i + 12).map(async u => {
+    try { const r = await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) }); if (!r.ok) errors.push(`link ${r.status} ${u}`); } catch (e) { errors.push(`link lỗi ${u} ${e.name}`); }
+  }));
+}
+// Tên lớp của trang mà lọt vào hình sẽ làm vỡ hình, nhất là trên điện thoại.
+const pageClasses = new Set(read('site/style.css').replace(/\/\*[^]*?\*\//g, '').split('}').flatMap(r => (r.split('{').at(-2) || '').split(',')).map(x => x.trim().match(/^[^\s.]*\.([\w-]+)/)?.[1]).filter(c => c && !/^(scr|l\d|d|sel)$/.test(c)));
+for (const t of kit.terms()) for (const c of new Set([...t.demo().matchAll(/class="([^"]*)"/g)].flatMap(m => m[1].split(/\s+/)))) need(!pageClasses.has(c), `${t.id}.demo: lớp "${c}" trùng với style.css, đặt tên khác`);
+errors.forEach(e => console.log('✗', e));
+console.log(errors.length ? `${errors.length} lỗi` : `Ổn: ${kit.terms().length} mục, ${kit.LANGS.length} ngôn ngữ`);
+process.exitCode = errors.length ? 1 : 0;
