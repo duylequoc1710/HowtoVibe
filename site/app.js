@@ -1,23 +1,25 @@
 {
 const UI = {
   vi: {
-    h1: 'Cái này gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
+    h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
     seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'sửa rồi mà vẫn thấy bản cũ'],
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
-    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', found: 'Kết quả', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả',
+    none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
+    topics: 'Hoặc xem theo chủ đề', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
-    h1: 'What is this called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
+    h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
     seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'still seeing the old version'],
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
-    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', found: 'Results', still: 'Stop motion', play: 'Play motion', all: 'All',
+    none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', all: 'All topics',
+    topics: 'Or browse by topic', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
 };
@@ -35,13 +37,17 @@ const LAYERS = [
   { vi: ['Dữ liệu', 'Thứ bạn không nhìn thấy: dữ liệu ở đâu ra, ai được xem, lưu ở đâu. Giao diện đúng mà số sai thì tìm ở lớp này.'], en: ['Data', 'What you cannot see: where data comes from, who may view it, where it is stored. If the page looks right but the numbers are wrong, look here.'],
     spots: [['.tbl', 'api'], ['.r2', 'database'], ['.me', 'authentication'], ['.fld', 'debounce'], ['.bellwrap', 'realtime'], ['.r4 .cash', 'cache']] },
 ];
+// Hình đại diện cho mỗi chủ đề ở trang chủ.
+const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
+const LENS = 'sau-lop';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const all = terms();
 const byId = Object.fromEntries(all.map(t => [t.id, t]));
 const groupOf = Object.fromEntries(GROUPS.flatMap(g => g.terms.map(t => [t.id, g])));
-let state = { id: '', act: 'fix', picks: [], where: '', now: '', q: '' }, layer = 2, homeY = 0, touring = true, spot = 0;
+let state = { id: '', act: 'fix', picks: [], where: '', now: '', q: '', open: false }, at = null, layer = 2, touring = true, spot = 0;
+const scrolled = {};
 const u = key => UI[LANG][key];
 
 document.head.append(Object.assign(document.createElement('style'), { textContent: all.map(t => (t.css ? `.d-${t.id}{${t.css}}` : '') + (t.frames || '')).join('\n') }));
@@ -49,7 +55,10 @@ const fit = new ResizeObserver(list => { for (const e of list) { const w = e.con
 const refit = () => document.querySelectorAll('.pic,.fit').forEach(e => fit.observe(e));
 
 const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>`;
-const cell = t => `<a class="pg-cell" href="#${t.id}">${pic(t)}<h3>${t.name}</h3><p>${t[LANG].title}</p></a>`;
+const cell = t => `<a class="pg-cell pg-mini" href="#${t.id}">${pic(t)}<h2>${t.name}</h2><p>${t[LANG].title}</p></a>`;
+const row = (t, title, text) => `<a class="pg-row pg-mini" href="#${t.id}">${pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p></div></a>`;
+const turn = (prev, next, name, words) => `<nav class="pg-turn">${prev ? `<a href="#${prev.id}"><small>← ${u(words[0])}</small>${name(prev)}</a>` : '<span></span>'}${next ? `<a href="#${next.id}"><small>${u(words[1])} →</small>${name(next)}</a>` : ''}</nav>`;
+const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
 
 function screen() {
   const people = ['Minh Anh', 'Quốc Bảo', 'Thu Hà', 'Gia Huy'], status = [_('Mới', 'New'), _('Đang giao', 'In transit'), _('Đã giao', 'Delivered'), _('Mới', 'New')], cash = ['450.000', '1.280.000', '90.000', '675.000'];
@@ -62,19 +71,23 @@ function screen() {
 }
 
 function renderHome() {
-  $('home').innerHTML = `<div class="tries">${u('tries').map(e => `<button>${e}</button>`).join('')}</div>
-  <section class="lens"><header><h2>${u('lens')}</h2><p>${u('lensNote')}</p></header>
-  <div class="layers" id="layers">${LAYERS.map((l, n) => `<button data-n="${n}">${l[LANG][0]}</button>`).join('')}</div>
-  <p class="pg-soft" id="layer-note"></p><div class="glass"><div class="fit" id="fit" aria-hidden="true">${screen()}</div></div><div class="names" id="names"></div></section>`
-    + GROUPS.map(g => `<section class="group" id="${g.id}"><header><h2>${g[LANG].name}</h2><p>${g[LANG].note}</p></header><div class="grid">${g.terms.map(cell).join('')}</div></section>`).join('');
-  setLayer(layer);
-  document.querySelectorAll('.group').forEach(s => spy.observe(s));
+  $('home').innerHTML = `<h2 class="pg-label">${u('topics')}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="#${g.id}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3></a>`).join('')}<a class="pg-topic" href="#${LENS}"><div class="pic" aria-hidden="true">${sheets}</div><h3>${u('lens')}</h3></a></div>`;
+}
+const backHome = () => `<p class="pg-crumb"><a href="#tat-ca">${ic('back', 16)}${u('all')}</a></p>`;
+function renderTopic(g) {
+  const i = GROUPS.indexOf(g);
+  $('topic').innerHTML = `${backHome()}<h1 tabindex="-1">${g[LANG].name}</h1><p class="pg-note">${g[LANG].note}</p><div class="pg-grid">${g.terms.map(cell).join('')}</div>${turn(GROUPS[i - 1], GROUPS[i + 1], x => x[LANG].name, ['prevT', 'nextT'])}`;
+}
+function renderLayers() {
+  $('layers').innerHTML = `${backHome()}<h1 tabindex="-1">${u('lens')}</h1><p class="pg-note">${u('lensNote')}</p>
+  <div class="pg-lens"><div><ol id="layer-list">${LAYERS.map((l, n) => `<li><button data-n="${n}">${l[LANG][0]}</button></li>`).join('')}</ol><p id="layer-note"></p></div>
+  <div><div class="fit" aria-hidden="true">${screen()}</div><p class="pg-label">${u('pick')}</p><div class="pg-names" id="names"></div></div></div>`;
 }
 const spots = () => LAYERS[layer].spots.filter(([sel, id]) => byId[id] && $('scr')?.querySelector(sel)?.offsetWidth);
 function setLayer(n) {
   layer = n; spot = 0;
   $('scr').className = `d scr l${n}`;
-  $('layers').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', i === n));
+  $('layer-list').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', i === n));
   $('layer-note').textContent = LAYERS[n][LANG][1];
   $('names').innerHTML = spots().map(([, id]) => `<a href="#${id}">${byId[id].name}</a>`).join('');
   point(0);
@@ -89,45 +102,45 @@ function point(n) {
   [...$('names').children].forEach((a, i) => a.classList.toggle('on', i === spot));
 }
 const spotAt = target => { let best = -1, depth = -1; spots().forEach(([sel], i) => { const e = $('scr').querySelector(sel); if (e.contains(target)) { let d = 0; for (let p = e; p; p = p.parentElement) d++; if (d > depth) [best, depth] = [i, d]; } }); return best; };
-$('home').addEventListener('pointerover', e => {
+$('layers').addEventListener('pointerover', e => {
   const n = e.target.closest('#scr') ? spotAt(e.target) : e.target.closest('#names a') ? [...$('names').children].indexOf(e.target.closest('a')) : -1;
-  touring = !e.target.closest('.lens'); if (n >= 0) point(n);
+  touring = !e.target.closest('.pg-lens'); if (n >= 0) point(n);
 });
-$('home').addEventListener('click', e => {
+$('layers').addEventListener('click', e => {
   const b = e.target.closest('button');
-  if (b?.dataset.n) { touring = false; setLayer(+b.dataset.n); }
-  else if (b) { $('q').value = b.textContent; seek(); $('q').focus(); }
+  if (b) { touring = false; setLayer(+b.dataset.n); }
   else if (e.target.closest('#scr')) { const n = spotAt(e.target); if (n >= 0) location.hash = spots()[n][1]; }
 });
-setInterval(() => { if (touring && !calm.matches && !root.classList.contains('still') && !$('home').hidden && $('scr')) point(spot + 1); }, 2200);
+setInterval(() => { if (touring && !calm.matches && !root.classList.contains('still') && !$('layers').hidden) point(spot + 1); }, 2200);
 
-const spy = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) mark(e.target.id); }, { rootMargin: '-30% 0px -65%' });
-const mark = id => document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + id));
-
-const show = view => { for (const v of ['home', 'results', 'term']) $(v).hidden = v !== view; $('intro').hidden = view === 'term'; refit(); };
+const show = view => { for (const v of ['home', 'results', 'topic', 'layers', 'term']) $(v).hidden = v !== view; $('intro').hidden = $('tries').hidden = view !== 'home'; root.dataset.view = view; refit(); };
+const tries = () => `<div class="pg-tries"><span>${u('eg')}</span>${u('tries').map(e => `<button data-try>${e}</button>`).join('')}</div>`;
+document.addEventListener('click', e => { if (e.target.matches('[data-try]')) { $('q').value = e.target.textContent; seek(); $('q').focus(); } });
 function seek() {
   state.q = $('q').value;
-  if (!state.q.trim()) return byId[location.hash.slice(1)] ? show('term') : show('home');
+  if (!state.q.trim()) return show(at);
   const list = find(state.q).slice(0, 12);
-  $('results').innerHTML = list.length ? `<div class="grid" aria-label="${u('found')}">${list.map(cell).join('')}</div>` : `<p class="none">${u('none')}</p>`;
-  show('results'); mark('');
+  $('results').innerHTML = list.length ? list.map((t, n) => (n < 2 ? `<h2 class="pg-label">${u(n ? 'near2' : 'best')}</h2>` : '') + row(t, t[LANG].title, t[LANG].def)).join('') : `<p class="pg-none">${u('none')}</p>${tries()}${backHome()}`;
+  show('results'); scrollTo(0, 0);
 }
 $('q').addEventListener('input', seek);
 $('q').addEventListener('keydown', e => { if (e.key === 'Enter') $('results').querySelector('a')?.click(); });
 addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input')) { e.preventDefault(); $('q').focus(); } });
 
+const part = (title, body, id = '') => `<section class="pg-part"${id && ` id="${id}"`}><h2>${title}</h2><div>${body}</div></section>`;
 function renderTerm() {
-  const t = byId[state.id], g = groupOf[t.id], tr = t[LANG], i = all.indexOf(t), prev = all[i - 1], next = all[i + 1];
-  $('term').innerHTML = `<article class="term"><p class="crumb"><a href="#${g.id}">${g[LANG].name}</a></p><h1>${t.name}</h1><p>${tr.title}</p>
-  <div class="duo"><div>${pic(t)}<p class="lead">${tr.def}</p>
-  <dl class="facts">${['root', 'like', 'when', 'trap'].map(k => `<div><dt>${u(k === 'when' && isConcept(t) ? 'meet' : k)}</dt><dd>${tr[k]}</dd></div>`).join('')}</dl>
-  <section class="near"><h2>${u('near')}</h2><ul>${Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => `<li><a href="#${id}">${pic(byId[id])}</a><div><a href="#${id}"><b>${byId[id].name}</b></a><p>${why}</p></div></li>`).join('')}</ul></section>
-  <section class="srcs"><h2>${u('srcs')}</h2>${t.src.map(([n, url]) => `<a href="${url}" target="_blank" rel="noopener">${n}</a>`).join('')}</section></div>
-  <aside class="pg-ask"><h2>${u('ask')}</h2><div class="acts" ${isConcept(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
-  <div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
-  ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}
-  <output id="out"></output><button class="copy" id="copy"></button></aside></div>
-  <div class="turn">${prev ? `<a href="#${prev.id}">← ${prev.name}</a>` : '<span></span>'}${next ? `<a href="#${next.id}">${next.name} →</a>` : ''}</div></article>`;
+  const t = byId[state.id], g = groupOf[t.id], tr = t[LANG], i = all.indexOf(t);
+  $('term').innerHTML = `<article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="#${g.id}">${ic('back', 16)}${g[LANG].name}</a></p><h1 tabindex="-1">${t.name}</h1><p>${tr.title}</p></div>${pic(t)}
+  <div class="pg-def"><p>${tr.def}</p><button class="pg-key" id="jump">${u('jump')}</button></div></div>
+  ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
+  ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why)).join(''))}
+  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
+  <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
+  ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
+  <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
+  ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${url}" target="_blank" rel="noopener">${n}</a>`).join('')}</p>`)}
+  ${turn(all[i - 1], all[i + 1], x => `${x.name}<span>${x[LANG].title}</span>`, ['prev', 'next'])}</article>`;
+  $('tune').addEventListener('toggle', e => state.open = e.target.open);
   $('where').value = state.where; $('now').value = state.now;
   sync();
 }
@@ -135,7 +148,7 @@ const act = () => isConcept(byId[state.id]) ? 'about' : state.act;
 const request = () => buildRequest(byId[state.id], { ...state, act: act(), now: act() === 'add' ? '' : state.now });
 function sync() {
   document.querySelectorAll('.pg-opts button').forEach(b => b.setAttribute('aria-pressed', state.picks[b.dataset.k] === +b.dataset.n));
-  document.querySelectorAll('.acts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.act === state.act));
+  document.querySelectorAll('.pg-acts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.act === state.act));
   $('now-row').hidden = act() === 'add';
   $('out').textContent = request(); $('copy').textContent = u('copy');
 }
@@ -144,42 +157,48 @@ $('term').addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.k) { state.picks[b.dataset.k] = state.picks[b.dataset.k] === +b.dataset.n ? null : +b.dataset.n; sync(); }
   if (b.dataset.act) { state.act = b.dataset.act; sync(); }
+  if (b.id === 'jump') $('ask').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' });
   if (b.id === 'copy') {
     try { await navigator.clipboard.writeText(request()); b.textContent = u('copied'); }
     catch { getSelection().selectAllChildren($('out')); b.textContent = u('manual'); }
   }
 });
 
+// Vào sâu thì lên đầu trang; quay ra thì về đúng chỗ vừa rời.
+const DEPTH = { home: 0, topic: 1, layers: 1, term: 2 };
+let from = '';
 function route() {
-  const id = location.hash.slice(1), wasHome = !$('home').hidden;
-  if (byId[id]) {
-    if (wasHome) homeY = scrollY;
+  const id = location.hash.slice(1), g = GROUPS.find(x => x.id === id), was = at;
+  if (was && !$(was).hidden) scrolled[from] = scrollY;
+  at = byId[id] ? 'term' : g ? 'topic' : id === LENS ? 'layers' : 'home';
+  from = at === 'home' ? '' : id;
+  if (at === 'term') {
     if (id !== state.id) state = { ...state, id, picks: byId[id][LANG].knobs.map(() => 0), now: '' };
-    state.q = $('q').value = '';
-    renderTerm(); show('term'); mark(groupOf[id].id); scrollTo(0, 0);
-    document.title = `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe`;
-    return;
+    renderTerm();
   }
-  state.q = $('q').value = ''; show('home'); document.title = 'HowtoVibe';
-  const section = GROUPS.some(g => g.id === id) && $(id);
-  if (section) { section.scrollIntoView(); setTimeout(() => section.scrollIntoView(), 120); } else scrollTo(0, id ? 0 : homeY);
+  if (at === 'topic') renderTopic(g);
+  state.q = $('q').value = ''; show(at);
+  if (at === 'layers') setLayer(layer);
+  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : 'HowtoVibe';
+  if (was) $(at).querySelector('h1')?.focus({ preventScroll: true });
+  scrollTo(0, was && DEPTH[at] < DEPTH[was] ? scrolled[from] || 0 : 0);
 }
 addEventListener('hashchange', route);
 
 function setLang(l) {
   LANG = l; root.lang = l;
   try { localStorage.setItem('lang', l); } catch {}
-  $('t-h1').textContent = u('h1'); $('t-sub').textContent = u('sub'); $('t-foot').textContent = u('foot');
+  $('t-h1').innerHTML = u('h1'); $('t-sub').textContent = u('sub'); $('t-foot').textContent = u('foot');
   $('q').placeholder = u('seek'); $('q').setAttribute('aria-label', u('seek')); $('q-label').innerHTML = ic('search', 20);
-  $('still').textContent = u(root.classList.contains('still') ? 'play' : 'still');
+  drawStill();
   $('lang').innerHTML = LANGS.map(x => `<button lang="${x}" aria-pressed="${x === l}">${x.toUpperCase()}</button>`).join('');
-  $('nav').innerHTML = GROUPS.map(g => `<a href="#${g.id}">${g[l].name}<span>${g.terms.length}</span></a>`).join('');
-  renderHome();
-  if (byId[state.id]) renderTerm();
-  refit();
+  $('tries').innerHTML = tries();
+  renderHome(); renderLayers();
+  if (at) { const y = scrollY, q = state.q; route(); if (q) { $('q').value = q; seek(); } else scrollTo(0, y); }
 }
-$('lang').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { setLang(b.lang); if (state.q) seek(); } });
-$('still').addEventListener('click', () => $('still').textContent = u(root.classList.toggle('still') ? 'play' : 'still'));
+const drawStill = () => { const off = root.classList.contains('still'); $('still').innerHTML = `${ic(off ? 'play' : 'pause', 16)}<span>${u(off ? 'play' : 'still')}</span>`; };
+$('lang').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setLang(b.lang); });
+$('still').addEventListener('click', () => { root.classList.toggle('still'); drawStill(); });
 
 function start(saved) {
   let lang = 'vi'; try { lang = localStorage.getItem('lang') || lang; } catch {}
