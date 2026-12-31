@@ -82,4 +82,4 @@ Thêm mã vào `LANGS` và `ASK` trong `kit.js`, thêm khối cùng tên vào `U
 Tìm "HowtoVibe" trong `site/index.html`, `site/app.js` và `tools/pages.mjs`, rồi chạy `node tools/pages.mjs`.
 
 ### Đổi tên miền
-Sửa một dòng `SITE` ở đầu `tools/pages.mjs`, rồi chạy `node tools/pages.mjs`. Lệnh này cũng tạo `sitemap.xml` và `robots.txt`.
+Thay địa chỉ cũ bằng địa chỉ mới trong `site/index.html`, rồi chạy `node tools/pages.mjs`. Lệnh này cũng tạo `sitemap.xml` và `robots.txt`.

@@ -22,7 +22,7 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 
 ## Triển khai: loại A, Vercel
 - **Trang thật: https://howtovibe.vercel.app.** Vercel theo dõi `main`: merge xong vài phút là trang tự cập nhật. Thư mục xuất bản là `site/`, không có lệnh build (`vercel.json`).
-- Gắn tên miền riêng thì sửa `SITE` trong `tools/pages.mjs`, chạy lại công cụ và sửa địa chỉ ở mục này.
+- Gắn tên miền riêng thì thay địa chỉ trong `site/index.html`, chạy `node tools/pages.mjs` và sửa địa chỉ ở mục này.
 
 ## Chạy và kiểm tra
 ```bash
