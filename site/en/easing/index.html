@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Easing: How speed changes along the way | HowtoVibe</title>
+<meta name="description" content="The way speed varies during a movement: even all the way, or fast at first and slowing down on arrival.">
+<meta property="og:title" content="Easing: How speed changes along the way">
+<meta property="og:description" content="The way speed varies during a movement: even all the way, or fast at first and slowing down on arrival.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/easing/">
+<link rel="alternate" hreflang="en" href="/en/easing/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-easing{.rail2{position:absolute;left:0;top:61px;width:206px;height:1px;background:var(--d-line)}.gh,.chip{position:absolute;top:28px;width:28px;height:28px;border-radius:7px}.gh{border:1.5px solid color-mix(in srgb,var(--d-mute) 60%,transparent)}.chip{left:178px;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}
+        .graph{position:absolute;right:0;top:8px;padding:8px;background:var(--d-bg)}.graph svg{display:block}.gx{position:absolute;right:8px;top:8px}.gy{position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--d-ink);border:1.5px solid var(--d-bg)}
+        .chip{animation-name:easing-go}.gx{animation-name:easing-time}.gy{animation-name:easing-far}.gx,.lin .chip,.lin .gy{animation-timing-function:linear}.out .chip,.out .gy{animation-timing-function:cubic-bezier(0,0,.2,1)}}@keyframes easing-go{0%,24%{transform:translateX(-178px);opacity:1}54%,88%{transform:none;opacity:1}93%{transform:none;opacity:0}93.01%{transform:translateX(-178px);opacity:0}98%,to{transform:translateX(-178px);opacity:1}}@keyframes easing-time{0%,24%{transform:translateX(-62px)}54%,93%{transform:none}93.01%,to{transform:translateX(-62px)}}@keyframes easing-far{0%,24%{transform:translateY(46px)}54%,93%{transform:none}93.01%,to{transform:translateY(46px)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/easing/">VI</a> <a lang="en" href="/en/easing/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-chuyen-dong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Motion and gestures</a></p><h1 tabindex="-1">Easing</h1><p>How speed changes along the way</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-easing"><div class="abs lin" style="left:12px;top:16px;width:296px;height:78px"><b>Linear</b> <span class="mute small">even speed</span><i class="rail2"></i><i class="gh" style="left:0px"></i><i class="gh" style="left:35.6px"></i><i class="gh" style="left:71.2px"></i><i class="gh" style="left:106.8px"></i><i class="gh" style="left:142.4px"></i><div class="chip"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></div>
+        <div class="sel graph"><svg width="62" height="46" viewBox="0 0 62 46" fill="none" style="overflow:visible"><path d="M0 0V46H62" stroke="var(--d-line)"/><path d="M0 46L62 0" stroke="var(--d-ink)" stroke-width="2"/></svg><div class="gx"><i class="gy"></i></div></div></div><div class="abs out" style="left:12px;top:106px;width:296px;height:78px"><b>Ease-out</b> <span class="mute small">fast, then slows</span><i class="rail2"></i><i class="gh" style="left:0px"></i><i class="gh" style="left:89px"></i><i class="gh" style="left:134.4px"></i><i class="gh" style="left:160.6px"></i><i class="gh" style="left:174px"></i><div class="chip"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></div>
+        <div class="sel graph"><svg width="62" height="46" viewBox="0 0 62 46" fill="none" style="overflow:visible"><path d="M0 0V46H62" stroke="var(--d-line)"/><path d="M0 46C0 46 12.4 0 62 0" stroke="var(--d-ink)" stroke-width="2"/></svg><div class="gx"><i class="gy"></i></div></div></div></div></div>
+<div class="pg-def"><p>The way speed varies during a movement: even all the way, or fast at first and slowing down on arrival.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Real objects have weight, so they rarely move at a perfectly even speed or stop dead, which is why even motion looks robotic. Easing is a curve that says how far along you are at each moment. Same distance, same time, different curve, completely different feel.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Two buses leave and arrive together: one brakes gently into the stop, the other keeps an even speed and stops with a jolt.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>Every movement has an easing, even if nobody chose one. Mention it when an effect feels stiff or jerky.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Using a slow start (ease-in) for something you just clicked open. It hesitates at first, so people think the app is lagging even though the total time is the same.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/duration/">Duration</a></b>: Duration is how long the trip takes. Easing is which part is fast and which is slow.</p><p><b><a href="/en/spring/">Spring animation</a></b>: A spring goes past the target before it stops. Common easings simply arrive.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Fix the Easing (how speed changes along the way).
+What I want:
+- Pace: fast then slowing (ease-out), for things coming in
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/the-basics-of-easing" target="_blank" rel="noopener">web.dev: The basics of easing</a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function" target="_blank" rel="noopener">MDN: easing-function</a></p></div></section>
+<nav class="pg-turn"><a href="/en/duration/"><small>← Previous</small>Duration<span>How long the effect takes</span></a><a href="/en/stagger/"><small>Next →</small>Stagger<span>Appearing one after another</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

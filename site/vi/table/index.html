@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Table: Bảng dữ liệu | HowtoVibe</title>
+<meta name="description" content="Thông tin xếp theo hàng và cột. Mỗi hàng là một mục, mỗi cột là một loại thông tin, trên cùng có tên cột.">
+<meta property="og:title" content="Table: Bảng dữ liệu">
+<meta property="og:description" content="Thông tin xếp theo hàng và cột. Mỗi hàng là một mục, mỗi cột là một loại thông tin, trên cùng có tên cột.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/table/">
+<link rel="alternate" hreflang="en" href="/en/table/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-table{.tb{width:100%}.tr{position:relative;display:grid;grid-template-columns:1fr 56px 78px;height:22px;align-items:center;padding:0 8px;border-bottom:1px solid var(--d-line)}.tr:last-child{border:0}.th{color:var(--d-mute);font-size:10.5px;font-weight:600}.num{text-align:right;font-variant-numeric:tabular-nums}.lane{position:absolute;right:0;top:0;bottom:0;width:82px;background:var(--d-fill);border-radius:4px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/table/">VI</a> <a lang="en" href="/en/table/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-noi-dung"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Khối nội dung</a></p><h1 tabindex="-1">Table</h1><p>Bảng dữ liệu</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-table"><div class="win" style="bottom:10px"><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="tb sel"><i class="lane t-show"></i><div class="tr th"><span>Khách</span><span>Ngày</span><span class="num">Tiền</span></div><div class="tr "><span>Minh Anh</span><span>12/3</span><span class="num">450.000</span></div><div class="tr "><span>Quốc Bảo</span><span>12/3</span><span class="num">1.280.000</span></div><div class="tr "><span>Thu Hà</span><span>11/3</span><span class="num">90.000</span></div><div class="tr "><span>Gia Huy</span><span>10/3</span><span class="num">675.000</span></div></div></div></div></div></div>
+<div class="pg-def"><p>Thông tin xếp theo hàng và cột. Mỗi hàng là một mục, mỗi cột là một loại thông tin, trên cùng có tên cột.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi con số có nghĩa nhờ hai toạ độ: nó thuộc hàng nào và cột nào. Vì cùng loại thông tin luôn nằm trên một đường thẳng, mắt chỉ cần chạy dọc xuống là so sánh được.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Sổ thu chi kẻ cột ngày, nội dung, số tiền: muốn xem tiền thì chỉ cần nhìn một cột.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Nhiều mục có chung các thông tin và người xem cần dò, so sánh hoặc xử lý: đơn hàng, kho, bảng lương.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để cột số tiền canh trái hoặc canh giữa. Hàng đơn vị không thẳng nhau nên rất khó so số lớn số bé.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/list/">List</a></b>: List chỉ có một chiều, mỗi mục là một dòng, không có tên cột.</p><p><b><a href="/vi/grid/">Grid</a></b>: Grid là cách chia ô để bố trí trang, không nói lên quan hệ giữa các dữ liệu.</p><p><b><a href="/vi/card/">Card</a></b>: Card hợp để lướt xem có ảnh, table hợp để so sánh.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Table (bảng dữ liệu).
+Mong muốn:
+- Khi cuộn: tên cột luôn dính ở trên
+- Canh lề: chữ canh trái, số canh phải
+- Trên điện thoại: cuộn ngang, giữ cố định cột đầu
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://design-system.service.gov.uk/components/table/" target="_blank" rel="noopener">GOV.UK Design System: Table</a><a href="https://www.nngroup.com/articles/data-tables/" target="_blank" rel="noopener">NN/g: Data Tables</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/card/"><small>← Mục trước</small>Card<span>Thẻ nội dung</span></a><a href="/vi/list/"><small>Mục tiếp theo →</small>List<span>Danh sách từng dòng</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

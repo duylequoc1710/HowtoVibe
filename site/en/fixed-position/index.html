@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Fixed position: Stays put on the screen | HowtoVibe</title>
+<meta name="description" content="Something that keeps the same spot on the screen and does not move, however far the page scrolls.">
+<meta property="og:title" content="Fixed position: Stays put on the screen">
+<meta property="og:description" content="Something that keeps the same spot on the screen and does not move, however far the page scrolls.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/fixed-position/">
+<link rel="alternate" hreflang="en" href="/en/fixed-position/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-fixed-position{.feed{display:grid;gap:12px;transform:translateY(-110px);animation-name:fixed-position-scroll}.fabx{width:30px;height:30px;border-radius:50%;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.side{display:grid;gap:4px}.moves{animation-name:fixed-position-arrow}}@keyframes fixed-position-scroll{0%,16%{transform:none}48%,88%{transform:translateY(-110px)}98%,to{transform:none}}@keyframes fixed-position-arrow{0%,16%{transform:none}48%{transform:translateY(-24px)}60%,to{transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/fixed-position/">VI</a> <a lang="en" href="/en/fixed-position/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-bo-cuc"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Layout</a></p><h1 tabindex="-1">Fixed position</h1><p>Stays put on the screen</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-fixed-position"><div class="phone" style=""><div class="feed"><div class="col" style="gap:6px"><div class="img" style="height:46px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><i class="ln" style="width:100%;"></i><i class="ln" style="width:64%;"></i></div><div class="col" style="gap:6px"><div class="img" style="height:46px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><i class="ln" style="width:100%;"></i><i class="ln" style="width:82%;"></i></div><div class="col" style="gap:6px"><div class="img" style="height:46px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><i class="ln" style="width:100%;"></i><i class="ln" style="width:64%;"></i></div><div class="col" style="gap:6px"><div class="img" style="height:46px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><i class="ln" style="width:100%;"></i><i class="ln" style="width:82%;"></i></div></div></div><div class="abs" style="left:182px;top:149px"><span class="sel fabx"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></span></div><div class="abs side" style="left:8px;top:70px;width:78px;justify-items:end"><span class="moves"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></span><span class="small mute">page moves</span></div><div class="abs side" style="left:234px;top:146px;width:80px"><span class="small mute">button stays<br>in place</span></div></div></div>
+<div class="pg-def"><p>Something that keeps the same spot on the screen and does not move, however far the page scrolls.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>The item is lifted out of the page and attached to the visible window. The page no longer keeps a place for it, so it can cover a bit of the content underneath.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A sticker on a car window: the view rushes past, the sticker stays and hides one corner of it.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>A chat button in the corner, a Buy now bar at the bottom of a phone, a back to top button.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Leaving no spare room at the end of the page. The fixed item covers the last line or button, even when scrolled all the way down.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/sticky/">Sticky</a></b>: Sticky scrolls with the page first and holds at the edge. Fixed stays put from the start.</p><p><b><a href="/en/fab/">Floating action button (FAB)</a></b>: A FAB is a floating button for the main action. Fixed is how it is kept in place.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Fix the Fixed position (stays put on the screen).
+What I want:
+- Position: bottom right corner, 16px from the edges
+- What it covers: leave extra room at the end of the page
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/position" target="_blank" rel="noopener">MDN: position</a></p></div></section>
+<nav class="pg-turn"><a href="/en/sticky/"><small>← Previous</small>Sticky<span>Sticks when you scroll to it</span></a><a href="/en/z-index/"><small>Next →</small>Z-index<span>What sits on top</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

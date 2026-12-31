@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Commit: Một lần lưu có ghi chú | HowtoVibe</title>
+<meta name="description" content="Một mốc lưu trong lịch sử dự án, kèm lời nhắn cho biết vừa thay đổi gì.">
+<meta property="og:title" content="Commit: Một lần lưu có ghi chú">
+<meta property="og:description" content="Một mốc lưu trong lịch sử dự án, kèm lời nhắn cho biết vừa thay đổi gì.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/commit/">
+<link rel="alternate" hreflang="en" href="/en/commit/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-commit{.rec{display:flex;gap:9px;height:38px;align-items:center;padding:0 4px}.olds{left:0;top:0;width:150px;display:grid;gap:14px}.dot{width:11px;height:11px;border-radius:50%;background:var(--d-bg);border:2px solid var(--d-mute);flex:none;z-index:1}.dot.on{background:var(--d-ink);border-color:var(--d-ink)}.line{left:8.5px;top:18px;bottom:auto;height:106px;width:2px;background:var(--d-line)}.add{display:flex;align-items:center;gap:5px;height:16px;margin:0 -4px;padding:0 4px;background:var(--d-fill);border-radius:3px;font-weight:600}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/commit/">VI</a> <a lang="en" href="/en/commit/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Commit</h1><p>Một lần lưu có ghi chú</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-commit"><div class="panel abs col" style="left:14px;top:38px;width:108px"><div class="row" style="gap:6px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>gio-hang</div><i class="ln" style="width:90%;"></i><div class="add">+<i class="ln" style="width:70%;background:var(--d-mute)"></i></div><i class="ln" style="width:60%;"></i><span class="btn">Commit</span></div><div class="abs" style="left:150px;top:28px;width:150px"><i class="abs line"></i><div class="t-show" style="--dx:-24px"><div class="sel rec"><i class="dot on"></i><div>Sửa nút mua<div class="small mute">a41f9c · vừa xong</div></div></div></div><div class="abs t-move olds" style="--dy:52px"><div class="rec"><i class="dot"></i><div>Đổi giá hoa<div class="small mute">7be02d · hôm qua</div></div></div><div class="rec"><i class="dot"></i><div>Thêm giỏ hàng<div class="small mute">19cd4a · thứ hai</div></div></div></div></div><svg class="ptr" style="left:92px;top:140px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
+<div class="pg-def"><p>Một mốc lưu trong lịch sử dự án, kèm lời nhắn cho biết vừa thay đổi gì.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi commit ghi lại trạng thái dự án ở thời điểm đó, có mã riêng, tên người lưu, giờ lưu và trỏ về commit ngay trước. Các mốc nối nhau thành dòng thời gian, nên có thể xem lại hoặc quay về bất kỳ mốc nào. Khi làm trên máy mình, commit chỉ nằm trên máy cho tới khi bạn đẩy (push) nó lên repository trên mạng.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Điểm lưu trong trò chơi: đi tiếp mà hỏng thì quay về điểm đã lưu, không phải chơi lại từ đầu.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Mỗi khi xong một việc nhỏ và mọi thứ đang chạy tốt, nhất là trước khi nhờ AI sửa một chỗ lớn.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Dồn cả tuần việc vào một commit ghi &quot;sửa linh tinh&quot;. Khi hỏng, rất khó bỏ riêng phần gây lỗi.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/deploy/">Deploy</a></b>: Commit chỉ lưu vào lịch sử, push gửi lịch sử đó lên repository trên mạng. Deploy mới đưa thay đổi tới người dùng.</p><p><b><a href="/vi/branch/">Branch</a></b>: Branch là một dòng gồm nhiều commit nối nhau.</p><p><b><a href="/vi/version-number/">Version number</a></b>: Số phiên bản đặt cho một bản phát hành, thường gom nhiều commit.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Commit (một lần lưu có ghi chú).
+Mong muốn:
+- Độ lớn: mỗi commit một việc nhỏ
+- Lời nhắn: một câu nói rõ đổi gì và vì sao
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://docs.github.com/en/get-started/using-git/about-git" target="_blank" rel="noopener">GitHub Docs: About Git</a><a href="https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell" target="_blank" rel="noopener">Pro Git: Branches in a Nutshell</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/repository/"><small>← Mục trước</small>Repository<span>Kho chứa cả dự án</span></a><a href="/vi/branch/"><small>Mục tiếp theo →</small>Branch<span>Nhánh làm thử riêng</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

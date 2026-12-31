@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Server-side rendering: Page built on the server | HowtoVibe</title>
+<meta name="description" content="Click a link and the page arrives with its content already in it, instead of a white screen with a spinner before any text.">
+<meta property="og:title" content="Server-side rendering: Page built on the server">
+<meta property="og:description" content="Click a link and the page arrives with its content already in it, instead of a white screen with a spinner before any text.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/server-rendering/">
+<link rel="alternate" hreflang="en" href="/en/server-rendering/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-server-rendering{.hd{left:0;right:0;top:13px;text-align:center}.mw{top:44px;width:132px;height:114px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px}.in{padding:9px 10px;gap:7px}.ring{position:absolute;left:55px;top:56px;width:20px;height:20px;border-radius:50%;border:2.5px solid var(--d-line);border-top-color:var(--d-ink)}.ct{top:170px;width:140px;text-align:center;white-space:nowrap}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/server-rendering/">VI</a> <a lang="en" href="/en/server-rendering/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Behind the screen</a></p><h1 tabindex="-1">Server-side rendering</h1><p>Page built on the server</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-server-rendering"><b class="abs hd">Same moment, right after the click</b><div class="abs sel mw" style="left:18px"><div class="bar"><i></i><i></i><i></i></div><div class="t-show col in"><div class="img" style="height:32px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Winter sweater</b><i class="ln" style="width:100%;"></i></div></div><div class="abs mw" style="left:170px"><div class="bar"><i></i><i></i><i></i></div><i class="ring t-spin"></i></div><span class="abs small ct" style="left:14px">The server sends it finished</span><span class="abs small mute ct" style="left:166px">Device still building it</span></div></div>
+<div class="pg-def"><p>Click a link and the page arrives with its content already in it, instead of a white screen with a spinner before any text.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>There are two ways to deliver a page. One sends a nearly empty page plus code, and your device builds it. The other has the server build the content first and send it finished. The second shows text sooner and is easier for search engines to read, but the server has more work to do.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Buying a cabinet already assembled versus a box of boards. The assembled one looks like a cabinet the moment it is put down.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Articles, product pages, landing pages, anything strangers should find through search.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>The page is visible but clicks do nothing yet, because the code for the buttons is still loading. The heavier the code, the longer this lasts.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/lazy-load/">Lazy loading</a></b>: Lazy loading delays the parts far away. Server rendering builds the content before sending it.</p><p><b><a href="/en/backend/">Backend</a></b>: The backend is everything that runs on the server. Building pages is only one of its jobs.</p><p><b><a href="/en/skeleton/">Skeleton</a></b>: A skeleton is the gray outline shown while a page has no content yet.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Server-side rendering (page built on the server).
+What I want:
+- How it is built: pages that rarely change are built once at publish, changing ones on each visit
+- Personal parts: shared content first, personal parts loaded after
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/rendering-on-the-web" target="_blank" rel="noopener">web.dev: Rendering on the Web</a></p></div></section>
+<nav class="pg-turn"><a href="/en/lazy-load/"><small>← Previous</small>Lazy loading<span>Loads as you scroll</span></a><a href="/en/component/"><small>Next →</small>Component<span>Reusable piece of interface</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

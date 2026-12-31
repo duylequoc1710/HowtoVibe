@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Tabs: Labels that swap content | HowtoVibe</title>
+<meta name="description" content="A row of labels right above a content area. Click one and the area switches to that part, while the rest of the page stays.">
+<meta property="og:title" content="Tabs: Labels that swap content">
+<meta property="og:description" content="A row of labels right above a content area. Click one and the area switches to that part, while the rest of the page stays.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/tabs/">
+<link rel="alternate" hreflang="en" href="/en/tabs/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-tabs{.tl{position:relative;display:flex;height:26px;align-items:center;border-bottom:1px solid var(--d-line);margin:2px 0 6px}.tl i{width:70px;text-align:center}.tl .un{position:absolute;left:0;bottom:-1px;height:2px;background:var(--d-ink)}.st{display:grid}.st>*{grid-area:1/1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/tabs/">VI</a> <a lang="en" href="/en/tabs/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-dieu-huong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Navigation</a></p><h1 tabindex="-1">Tabs</h1><p>Labels that swap content</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-tabs"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="row"><i class="av">L</i><b>Lan Tran</b><span class="mute small">regular</span></div><div class="tl sel"><i>Details</i><i>Orders</i><i>Notes</i><i class="un t-move" style="--dx:70px"></i></div>
+        <div class="st"><div class="col t-hide"><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg>0900 000 000</div><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>12 Lê Lợi</div></div><div class="col t-show"><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Order 102<span class="pill">In transit</span></div><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Order 98<span class="pill">Delivered</span></div></div></div></div></div><svg class="ptr" style="left:154px;top:108px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
+<div class="pg-def"><p>A row of labels right above a content area. Click one and the area switches to that part, while the rest of the page stays.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Showing several parts about the same thing at once makes the page too long, so they take turns in one space. Only one part shows at a time. The others are still there, just hidden.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A patient file with dividers. Turn to &quot;Test results&quot; and &quot;Prescriptions&quot; is covered, but it is still the same patient.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>A customer profile, product details, or a page with a few groups of content that people read one at a time.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Splitting things people need to compare. They click back and forth and have to remember the numbers.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/tab-bar/">Tab bar</a></b>: A tab bar switches the main sections of a phone app.</p><p><b><a href="/en/segmented-control/">Segmented control</a></b>: A segmented control usually changes how the same data is shown, such as Day, Week, Month.</p><p><b><a href="/en/accordion/">Accordion</a></b>: An accordion stacks vertically and opens in place, and some allow several parts open at once.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Fix the Tabs (labels that swap content).
+What I want:
+- Active tab: bold with an underline
+- Open at first: the first tab
+- When space runs out: swipe sideways for more
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://www.w3.org/WAI/ARIA/apg/patterns/tabs/" target="_blank" rel="noopener">W3C ARIA APG: Tabs</a><a href="https://www.nngroup.com/articles/tabs-used-right/" target="_blank" rel="noopener">NN/g: Tabs, Used Right</a></p></div></section>
+<nav class="pg-turn"><a href="/en/tab-bar/"><small>← Previous</small>Tab bar<span>Section bar at the bottom</span></a><a href="/en/breadcrumb/"><small>Next →</small>Breadcrumb<span>Path back to parent pages</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

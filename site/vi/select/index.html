@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Select: Ô chọn từ danh sách | HowtoVibe</title>
+<meta name="description" content="Ô trông như ô nhập nhưng có mũi tên chỉ xuống. Bấm vào thì xổ ra danh sách, chọn một mục thì mục đó nằm lại trong ô.">
+<meta property="og:title" content="Select: Ô chọn từ danh sách">
+<meta property="og:description" content="Ô trông như ô nhập nhưng có mũi tên chỉ xuống. Bấm vào thì xổ ra danh sách, chọn một mục thì mục đó nằm lại trong ô.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/select/">
+<link rel="alternate" hreflang="en" href="/en/select/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-select{.fld{height:30px}.val{display:grid}.val span{grid-area:1/1}.opts{width:180px;padding:4px}.sa{opacity:0;animation-name:select-out}.sb{animation-name:select-in}.go{inset:0;animation-name:select-go}}@keyframes select-go{0%,36%{transform:translate(50px,-90px)}44%,90%{transform:none}98%,to{transform:translate(50px,-90px)}}@keyframes select-in{0%,47%{opacity:0}49%,90%{opacity:1}96%,to{opacity:0}}@keyframes select-out{0%,47%{opacity:1}49%,90%{opacity:0}96%,to{opacity:1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/select/">VI</a> <a lang="en" href="/en/select/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-nhap"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bấm và nhập</a></p><h1 tabindex="-1">Select</h1><p>Ô chọn từ danh sách</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-select"><div class="abs" style="left:70px;top:18px;width:180px;display:grid;gap:10px"><b>Cỡ giày</b><div class="sel"><div class="fld"><span class="val"><span class="mute sa">Chọn cỡ</span><span class="sb">38</span></span><span class="push"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span></div></div></div><div class="abs t-open" style="left:70px;top:84px"><div class="panel opts"><div class="item ">36</div><div class="item ">37</div><div class="item hot">38<span class="push sb"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="item ">39</div></div></div><div class="abs go"><svg class="ptr" style="left:160px;top:148px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div></div>
+<div class="pg-def"><p>Ô trông như ô nhập nhưng có mũi tên chỉ xuống. Bấm vào thì xổ ra danh sách, chọn một mục thì mục đó nằm lại trong ô.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Danh sách đóng kín nên không ai gõ sai hay gõ khác kiểu, dữ liệu nhận về luôn đồng nhất. Đổi lại, các lựa chọn bị giấu cho đến khi mở ra. Nó giữ một giá trị để gửi cùng form, không chạy lệnh nào.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Nhân viên đưa bảng cỡ giày và bạn chỉ vào một cỡ, không tự nghĩ ra cỡ khác được.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Chọn một trong khoảng 6 đến 15 mục cố định, ở nơi không đủ chỗ bày hết ra.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Dùng cho danh sách rất dài như quốc gia mà không cho gõ để lọc, bắt người dùng cuộn mãi. Dùng cho hai ba mục cũng thừa, bày thẳng ra nhanh hơn.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/dropdown-menu/">Dropdown menu</a></b>: Dropdown menu chứa lệnh như Sửa, Xoá, bấm là chạy ngay. Select chứa giá trị, chọn xong thì giá trị nằm lại trong ô.</p><p><b><a href="/vi/autocomplete/">Autocomplete</a></b>: Autocomplete cho gõ chữ để lọc gợi ý. Select chỉ cho chọn trong danh sách.</p><p><b><a href="/vi/radio/">Radio button</a></b>: Radio bày sẵn mọi lựa chọn, hợp khi chỉ có vài mục.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Select (ô chọn từ danh sách).
+Mong muốn:
+- Lúc đầu: chưa chọn gì, ghi &quot;Chọn...&quot;
+- Thứ tự: mục hay dùng lên đầu
+- Kiểu danh sách: dùng loại có sẵn của trình duyệt
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/select" target="_blank" rel="noopener">MDN: The select element</a><a href="https://design-system.service.gov.uk/components/select/" target="_blank" rel="noopener">GOV.UK Design System: Select</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/textarea/"><small>← Mục trước</small>Textarea<span>Ô nhập nhiều dòng</span></a><a href="/vi/autocomplete/"><small>Mục tiếp theo →</small>Autocomplete<span>Ô gõ có gợi ý</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Pull request: A proposal to merge changes | HowtoVibe</title>
+<meta name="description" content="A page showing what was added and removed on a branch, so others can read, comment and agree before it is merged.">
+<meta property="og:title" content="Pull request: A proposal to merge changes">
+<meta property="og:description" content="A page showing what was added and removed on a branch, so others can read, comment and agree before it is merged.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/pull-request/">
+<link rel="alternate" hreflang="en" href="/en/pull-request/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-pull-request{.pr{width:272px;display:grid;gap:9px;padding:13px}.swap{display:grid;justify-items:end}.swap>*{grid-area:1/1}.ok{gap:4px}.diff{border:1px solid var(--d-line);border-radius:6px;padding:7px 9px;display:grid;gap:4px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.bad{color:var(--d-bad)}.good{color:var(--d-good)}.say{background:var(--d-fill);border-radius:7px;padding:4px 7px;font-size:11px;white-space:nowrap}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/pull-request/">VI</a> <a lang="en" href="/en/pull-request/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>How products get made</a></p><h1 tabindex="-1">Pull request</h1><p>A proposal to merge changes</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-pull-request"><div class="abs" style="left:24px;top:18px"><div class="panel sel pr"><div class="row"><b>Make buy button bigger</b><span class="swap push"><span class="pill t-hide">Waiting</span><span class="pill t-show ok"><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Approved</span></span></div><div class="row small mute" style="gap:5px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 5-12 3-12 7"/></svg>buy-button<svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>main</div><div class="diff"><div class="bad">− button width 60</div><div class="good">+ button width 120</div></div><div class="row"><i class="av">B</i><span class="say t-show">Easier to tap, go ahead</span><span class="swap push"><span class="btn off t-hide">Merge</span><span class="btn t-show">Merge</span></span></div></div></div></div></div>
+<div class="pg-def"><p>A page showing what was added and removed on a branch, so others can read, comment and agree before it is merged.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Code merged into the main version affects everyone, so there is a stop for checking. A pull request compares your branch with the one that will receive the changes, usually the main one, lays out the difference, and gathers the discussion and test results in one place. GitLab calls it a merge request.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Sending a contract draft with the edits marked. Only when both sides agree does it replace the old one.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Work on a branch is finished, or an AI is done and you want to look before accepting.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Putting thousands of lines in one pull request. Nobody can read it, so people just approve.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/branch/">Branch</a></b>: A branch is where the work happens. A pull request asks to merge it.</p><p><b><a href="/en/merge-conflict/">Merge conflict</a></b>: A merge conflict is when merging gets stuck because both sides changed the same place.</p><p><b><a href="/en/deploy/">Deploy</a></b>: Merged does not always mean users can see it. That takes a deploy.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Pull request (a proposal to merge changes).
+What I want:
+- Size: small, one task only
+- Description: why, what changed and how to check it
+- Status: ready for review
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests" target="_blank" rel="noopener">GitHub Docs: About pull requests</a></p></div></section>
+<nav class="pg-turn"><a href="/en/branch/"><small>← Previous</small>Branch<span>A separate line of work</span></a><a href="/en/merge-conflict/"><small>Next →</small>Merge conflict<span>Two edits in one place</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

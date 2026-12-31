@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Tab bar: Thanh mục dưới đáy ứng dụng | HowtoVibe</title>
+<meta name="description" content="Hàng vài biểu tượng kèm chữ ở đáy ứng dụng điện thoại, chạm vào là chuyển sang khu khác.">
+<meta property="og:title" content="Tab bar: Thanh mục dưới đáy ứng dụng">
+<meta property="og:description" content="Hàng vài biểu tượng kèm chữ ở đáy ứng dụng điện thoại, chạm vào là chuyển sang khu khác.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/tab-bar/">
+<link rel="alternate" hreflang="en" href="/en/tab-bar/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-tab-bar{.st{display:grid}.st>*{grid-area:1/1}.tb{left:110px;top:138px;width:100px;height:38px;display:flex}.tb span{position:relative;width:33px;display:grid;justify-items:center;align-content:center;gap:1px;font-size:10px;line-height:1.25}.on{position:absolute;left:1px;top:0;width:31px;height:38px;border-radius:8px;background:var(--d-fill)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/tab-bar/">VI</a> <a lang="en" href="/en/tab-bar/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-dieu-huong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Điều hướng</a></p><h1 tabindex="-1">Tab bar</h1><p>Thanh mục dưới đáy ứng dụng</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-tab-bar"><div class="phone" style=""><div class="st"><div class="col t-hide"><div class="img" style="height:50px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><i class="ln" style="width:90%;"></i><i class="ln" style="width:70%;"></i><i class="ln" style="width:80%;"></i></div><div class="col t-show"><div class="fld"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="mute">Tìm món</span></div><div class="row"><i class="img" style="width:16px;height:16px;border-radius:4px"></i><i class="ln" style="width:52px;"></i></div><div class="row"><i class="img" style="width:16px;height:16px;border-radius:4px"></i><i class="ln" style="width:64px;"></i></div><div class="row"><i class="img" style="width:16px;height:16px;border-radius:4px"></i><i class="ln" style="width:44px;"></i></div></div></div></div><div class="abs tb sel"><i class="on t-move" style="--dx:33px"></i><span><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg>Nhà</span><span><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm</span><span><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>Tôi</span></div><i class="hand" style="left:161px;top:182px;"></i></div></div>
+<div class="pg-def"><p>Hàng vài biểu tượng kèm chữ ở đáy ứng dụng điện thoại, chạm vào là chuyển sang khu khác.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Những khu dùng nhiều nhất được bày sẵn ở vùng ngón cái dễ với, lúc nào cũng nhìn thấy. Vì bề ngang có hạn, nó chỉ chứa được khoảng 3 đến 5 mục, và mỗi mục là một nơi để đến chứ không phải một lệnh.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Dãy nút tầng trong thang máy: ít nút, luôn ở đó, bấm là tới.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng điện thoại có 3 đến 5 khu quan trọng ngang nhau.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Nhồi 6, 7 mục vào. Chữ bị cắt, ô chạm nhỏ nên hay bấm nhầm.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/tabs/">Tabs</a></b>: Tabs đổi nội dung bên trong một trang, tab bar chuyển cả khu của ứng dụng.</p><p><b><a href="/vi/navbar/">Navbar</a></b>: Navbar nằm trên đầu website.</p><p><b><a href="/vi/bottom-sheet/">Bottom sheet</a></b>: Bottom sheet trượt lên khi cần rồi đóng lại.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Tab bar (thanh mục dưới đáy ứng dụng).
+Mong muốn:
+- Số mục: 4 mục
+- Mỗi mục có: biểu tượng và chữ
+- Khi cuộn: luôn đứng yên
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.android.com/develop/ui/compose/components/navigation-bar" target="_blank" rel="noopener">Android Developers: Navigation bar</a><a href="https://developer.apple.com/design/human-interface-guidelines/tab-bars" target="_blank" rel="noopener">Apple HIG: Tab bars</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/hamburger-menu/"><small>← Mục trước</small>Hamburger menu<span>Nút ba gạch mở menu</span></a><a href="/vi/tabs/"><small>Mục tiếp theo →</small>Tabs<span>Các thẻ chuyển nội dung</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

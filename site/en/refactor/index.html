@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Refactor: Tidy code, same behavior | HowtoVibe</title>
+<meta name="description" content="Rearranging code so it is cleaner and easier to change, while what users see and can do stays exactly the same.">
+<meta property="og:title" content="Refactor: Tidy code, same behavior">
+<meta property="og:description" content="Rearranging code so it is cleaner and easier to change, while what users see and can do stays exactly the same.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/refactor/">
+<link rel="alternate" hreflang="en" href="/en/refactor/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-refactor{.area{width:272px;height:114px}.fn{display:grid;place-items:center;width:84px;height:22px;border-radius:5px;background:var(--d-key);color:var(--d-onkey);font-size:11px;font-weight:600}.res{left:24px;right:24px;top:152px;display:flex;align-items:center;justify-content:center;gap:10px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/refactor/">VI</a> <a lang="en" href="/en/refactor/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-lam-san-pham"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>How products get made</a></p><h1 tabindex="-1">Refactor</h1><p>Tidy code, same behavior</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-refactor"><div class="abs" style="left:24px;top:18px"><div class="panel sel area"></div></div><div class="abs row" style="left:38px;top:32px;gap:6px;height:22px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Home</div><div class="abs row" style="left:38px;top:64px;gap:6px;height:22px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Cart</div><div class="abs row" style="left:38px;top:96px;gap:6px;height:22px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Invoice</div><svg class="abs t-show" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M122 43h30q10 0 18 14t18 18h4M122 75h70M122 107h30q10 0 18-14t18-18h4"/></svg><div class="abs t-move" style="left:122px;top:32px;--dx:74px;--dy:32px"><span class="fn">add total</span></div><div class="abs t-move" style="left:122px;top:64px;--dx:74px;--dy:0px"><span class="fn">add total</span></div><div class="abs t-move" style="left:122px;top:96px;--dx:74px;--dy:-32px"><span class="fn">add total</span></div><div class="abs res"><span class="mute">Customers still see</span><span class="fld">Total <b>$100</b></span></div></div></div>
+<div class="pg-def"><p>Rearranging code so it is cleaner and easier to change, while what users see and can do stays exactly the same.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Code written in a hurry gets repeated and tangled, so the next change is slow and risky. Refactoring goes in small steps, and after each one the product still works as before. If users notice a difference, it is no longer a refactor but a feature change.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Rearranging the stockroom so things are easier to reach. Customers at the counter still buy the same items.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Before adding a feature to a messy area, or when the same code has been copied to several places.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Tidying and adding a feature in one go. When it breaks, you cannot tell which of the two did it.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/technical-debt/">Technical debt</a></b>: Technical debt is the mess left lying around. Refactoring is one way to pay some of it back.</p><p><b><a href="/en/bug/">Bug</a></b>: Fixing a bug changes behavior from wrong to right. Refactoring keeps behavior the same.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Refactor (tidy code, same behavior).
+What I want:
+- Scope: only the part about to change
+- What must hold: same look and results, run the tests after each step
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://refactoring.com/" target="_blank" rel="noopener">refactoring.com (Martin Fowler)</a></p></div></section>
+<nav class="pg-turn"><a href="/en/automated-test/"><small>← Previous</small>Automated test<span>Checks the computer runs itself</span></a><a href="/en/technical-debt/"><small>Next →</small>Technical debt<span>The cost of shortcuts</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

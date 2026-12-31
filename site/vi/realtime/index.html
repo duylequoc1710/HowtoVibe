@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Realtime: Tự cập nhật ngay lập tức | HowtoVibe</title>
+<meta name="description" content="Màn hình tự đổi khi có tin mới, không cần tải lại trang. Ví dụ tin nhắn tới, hay chấm shipper chạy trên bản đồ.">
+<meta property="og:title" content="Realtime: Tự cập nhật ngay lập tức">
+<meta property="og:description" content="Màn hình tự đổi khi có tin mới, không cần tải lại trang. Ví dụ tin nhắn tới, hay chấm shipper chạy trên bản đồ.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/realtime/">
+<link rel="alternate" hreflang="en" href="/en/realtime/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-realtime{.map{position:relative;height:92px;background:var(--d-fill);border-radius:6px;overflow:hidden}.map>svg{display:block;fill:none;stroke:var(--d-bg);stroke-width:5}.map .rd{stroke:var(--d-mute);stroke-width:1.5;stroke-dasharray:3 3}.hm{position:absolute;right:5px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--d-bg);display:grid!important;place-items:center}.dot{position:absolute;left:12px;top:68px;width:12px;height:12px;border-radius:50%;background:var(--d-key);border:2px solid var(--d-bg)}.st{display:grid;place-items:center}.st>*{grid-area:1/1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/realtime/">VI</a> <a lang="en" href="/en/realtime/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Realtime</h1><p>Tự cập nhật ngay lập tức</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-realtime"><div class="phone" style="left:24px;top:22px;width:124px;height:156px"><b style="text-align:center">Người giao</b><div class="map"><svg width="104" height="92" viewBox="0 0 104 92"><path d="M0 30H104M36 0V92M78 0V92M0 72H104"/><path class="rd" d="M18 74 84 24"/></svg><i class="hm"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg></i><i class="dot t-move " style="--dx:42px;--dy:-32px"></i></div><div class="st small"><span class="t-hide">Còn 5 phút</span><b class="t-show">Còn 1 phút</b></div></div><div class="phone" style="left:172px;top:22px;width:124px;height:156px"><b style="text-align:center">Khách</b><div class="map"><svg width="104" height="92" viewBox="0 0 104 92"><path d="M0 30H104M36 0V92M78 0V92M0 72H104"/><path class="rd" d="M18 74 84 24"/></svg><i class="hm"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg></i><i class="dot t-move sel" style="--dx:42px;--dy:-32px"></i></div><div class="st small"><span class="t-hide">Còn 5 phút</span><b class="t-show">Còn 1 phút</b></div></div></div></div>
+<div class="pg-def"><p>Màn hình tự đổi khi có tin mới, không cần tải lại trang. Ví dụ tin nhắn tới, hay chấm shipper chạy trên bản đồ.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Bình thường trang phải hỏi thì máy chủ mới trả lời, nên có tin mới trang cũng không biết. Realtime giữ một đường nối mở sẵn (hay dùng WebSocket) để máy chủ đẩy tin xuống ngay khi có. Cách đơn giản hơn là cứ một lúc trang tự hỏi lại một lần (polling): tin tới trễ hơn, nhưng đủ cho nhiều trường hợp.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Giữ điện thoại không cúp máy để nghe tin ngay, thay vì cứ năm phút gọi lại hỏi &quot;có gì mới chưa&quot;.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Nhắn tin, theo dõi giao hàng, nhiều người cùng sửa một tài liệu, đơn mới hiện ở bếp.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Không tính lúc rớt mạng. Đường nối đứt mà màn hình im lặng, người xem tưởng số liệu vẫn mới.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/webhook/">Webhook</a></b>: Webhook là máy chủ báo cho máy chủ. Realtime là đẩy tin xuống màn hình người dùng.</p><p><b><a href="/vi/pull-to-refresh/">Pull to refresh</a></b>: Pull to refresh là người dùng tự kéo để hỏi lại.</p><p><b><a href="/vi/cron-job/">Cron job</a></b>: Cron job chạy theo giờ đã hẹn, không phải ngay khi có việc.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Realtime (tự cập nhật ngay lập tức).
+Mong muốn:
+- Mức độ nhanh: tự hỏi lại, khoảng 10 đến 30 giây một lần
+- Khi mất kết nối: báo &quot;đang kết nối lại&quot; và tự nối
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" target="_blank" rel="noopener">MDN: WebSocket API</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events" target="_blank" rel="noopener">MDN: Server-sent events</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/cache/"><small>← Mục trước</small>Cache<span>Bản chép tạm cho nhanh</span></a><a href="/vi/webhook/"><small>Mục tiếp theo →</small>Webhook<span>Hệ thống khác tự báo tin</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

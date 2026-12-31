@@ -1,6 +1,7 @@
 // node tools/check.mjs [nhóm]  — kiểm cấu trúc dữ liệu, liên kết chéo và tìm kiếm. Thêm --links để gọi thử mọi nguồn.
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { pages } from './pages.mjs';
 const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const plan = JSON.parse(read('tools/plan.json'));
 const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
@@ -39,6 +40,12 @@ if (process.argv.includes('--links')) {
 // Tên lớp của trang mà lọt vào hình sẽ làm vỡ hình, nhất là trên điện thoại.
 const pageClasses = new Set(read('site/style.css').replace(/\/\*[^]*?\*\//g, '').split('}').flatMap(r => (r.split('{').at(-2) || '').split(',')).map(x => x.trim().match(/^[^\s.]*\.([\w-]+)/)?.[1]).filter(c => c && !/^(scr|l\d|d|sel)$/.test(c)));
 for (const t of kit.terms()) for (const c of new Set([...t.demo().matchAll(/class="([^"]*)"/g)].flatMap(m => m[1].split(/\s+/)))) need(!pageClasses.has(c), `${t.id}.demo: lớp "${c}" trùng với style.css, đặt tên khác`);
+// Trang riêng của từng mục phải khớp dữ liệu hiện tại.
+if (!only) {
+  const made = pages(), at = f => new URL('../site/' + f, import.meta.url), stale = Object.keys(made).filter(f => !existsSync(at(f)) || read('site/' + f) !== made[f]);
+  for (const l of kit.LANGS) if (existsSync(at(l))) stale.push(...readdirSync(at(l)).filter(d => !made[`${l}/${d}/index.html`]));
+  need(!stale.length, `${stale.length} trang riêng đã cũ (${stale.slice(0, 3).join(', ')}…), chạy: node tools/pages.mjs`);
+}
 errors.forEach(e => console.log('✗', e));
 console.log(errors.length ? `${errors.length} lỗi` : `Ổn: ${kit.terms().length} mục, ${kit.LANGS.length} ngôn ngữ`);
 process.exitCode = errors.length ? 1 : 0;

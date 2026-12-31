@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Autocomplete: Ô gõ có gợi ý | HowtoVibe</title>
+<meta name="description" content="Gõ vài chữ thì danh sách gợi ý khớp hiện ngay bên dưới, chọn một dòng là ô tự điền nốt.">
+<meta property="og:title" content="Autocomplete: Ô gõ có gợi ý">
+<meta property="og:description" content="Gõ vài chữ thì danh sách gợi ý khớp hiện ngay bên dưới, chọn một dòng là ô tự điền nốt.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/autocomplete/">
+<link rel="alternate" hreflang="en" href="/en/autocomplete/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-autocomplete{.q{height:38px;font-size:14px;gap:7px;border:1.5px solid var(--d-ink)}.q .t-type{margin-right:-5px}.caret{width:1.5px;height:16px;background:var(--d-ink)}.res{margin-top:15px;padding:5px}.res .item{height:32px;color:var(--d-mute);font-size:13px}.res b{color:var(--d-ink);font-weight:700}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/autocomplete/">VI</a> <a lang="en" href="/en/autocomplete/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-nhap"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bấm và nhập</a></p><h1 tabindex="-1">Autocomplete</h1><p>Ô gõ có gợi ý</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-autocomplete"><div class="abs" style="left:50px;top:16px;width:220px"><div class="sel"><div class="fld q"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="t-type" style="--w:20px">đà</span><i class="caret t-pulse"></i></div></div><div class="t-show" style="--dy:-6px"><div class="panel sel res"><div class="item hot"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Đà</b> Nẵng</span></div><div class="item "><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Đà</b> Lạt</span></div><div class="item "><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Sân bay <b>Đà</b> Nẵng</span></div></div></div></div></div></div>
+<div class="pg-def"><p>Gõ vài chữ thì danh sách gợi ý khớp hiện ngay bên dưới, chọn một dòng là ô tự điền nốt.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi lần bạn gõ, phần mềm đem mấy chữ đó dò trong một danh sách và chỉ đưa ra mục khớp. Nhờ vậy danh sách dài hàng nghìn mục vẫn dùng được, vì nhận ra một cái tên dễ hơn nhớ và gõ đủ nó. Tuỳ cách làm, ô có thể nhận cả chữ ngoài danh sách.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Nói với thủ thư &quot;sách tên là Đất gì đó&quot;, họ đưa ra vài cuốn để bạn nhận ra cuốn cần tìm.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Danh sách quá dài để cuộn: thành phố, địa chỉ, tên khách, ô tìm kiếm.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Không báo gì khi không có mục nào khớp. Người dùng không biết mình gõ sai, máy đang tải hay ô bị hỏng.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/select/">Select</a></b>: Select không cho gõ tự do, chỉ mở danh sách ra chọn.</p><p><b><a href="/vi/dropdown-menu/">Dropdown menu</a></b>: Dropdown menu là danh sách lệnh mở từ một nút, không liên quan tới gõ chữ.</p><p><b><a href="/vi/command-palette/">Command palette</a></b>: Command palette gõ để chạy lệnh hoặc nhảy trang, không điền giá trị vào ô.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Autocomplete (ô gõ có gợi ý).
+Mong muốn:
+- Chữ ngoài danh sách: không nhận, phải chọn một gợi ý
+- Bắt đầu gợi ý: từ chữ thứ hai
+- Không có kết quả: ghi rõ &quot;Không tìm thấy&quot;
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.w3.org/WAI/ARIA/apg/patterns/combobox/" target="_blank" rel="noopener">W3C ARIA APG: Combobox</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/select/"><small>← Mục trước</small>Select<span>Ô chọn từ danh sách</span></a><a href="/vi/checkbox/"><small>Mục tiếp theo →</small>Checkbox<span>Ô vuông đánh dấu</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

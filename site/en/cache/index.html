@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Cache: A saved copy for speed | HowtoVibe</title>
+<meta name="description" content="A copy kept so the same thing need not be fetched from scratch next time. Pages open faster, but may show something old.">
+<meta property="og:title" content="Cache: A saved copy for speed">
+<meta property="og:description" content="A copy kept so the same thing need not be fetched from scratch next time. Pages open faster, but may show something old.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/cache/">
+<link rel="alternate" hreflang="en" href="/en/cache/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-cache{.cd{height:88px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:grid;place-items:center;place-content:center;gap:5px;white-space:nowrap}.sheet{border-style:dashed;border-color:var(--d-mute)}.st{display:grid;place-items:center}.st>*{grid-area:1/1}.cd b,.pr{font-size:14px}.old{color:var(--d-bad);font-weight:600;white-space:nowrap}.w1{animation-delay:.3s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/cache/">VI</a> <a lang="en" href="/en/cache/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Behind the screen</a></p><h1 tabindex="-1">Cache</h1><p>A saved copy for speed</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-cache"><div class="abs cd" style="left:14px;top:56px;width:80px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><span class="small mute">Real price</span><div class="st"><b class="t-hide">$20</b><b class="t-show">$15</b></div></div><div class="abs t-hide mute" style="left:99px;top:92px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs cd sel sheet" style="left:122px;top:56px;width:80px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span class="small mute">Copied 9:00</span><b>$20</b></div><div class="abs mute" style="left:210px;top:92px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="phone" style="left:229px;top:26px;width:80px;height:148px"><div class="img" style="height:50px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Sweater</b><b class="pr">$20</b><span class="small old t-show w1">Still old</span></div></div></div>
+<div class="pg-def"><p>A copy kept so the same thing need not be fetched from scratch next time. Pages open faster, but may show something old.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Fetching from the server takes time, so the browser on your device, a machine in between or the server itself keeps a copy and reuses it for a while. If the original changes before the copy expires, people still see the old one. That is why a fix can look live on your screen and not on a customer's.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Copying the price list onto a slip so you do not have to run to the stockroom. If prices change and the slip is not updated, you keep quoting the old one.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>A page is slow because it loads the same thing again and again, or a change you made does not show up.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Storing a page with personal details in a shared cache. The next visitor may see the previous person's name and orders.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/database/">Database</a></b>: The database holds the original. A cache is only a copy, and can be fetched again if deleted.</p><p><b><a href="/en/lazy-load/">Lazy loading</a></b>: Lazy loading holds off until something is needed. A cache keeps what was already loaded.</p><p><b><a href="/en/session/">Session</a></b>: A session keeps you logged in. It is not there for speed.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Cache (a saved copy for speed).
+What I want:
+- How long to keep: images and design files for long, renamed on each change, prices and stock always checked again
+- When data changes: drop the server-side copy as soon as the change is saved
+- Pages with personal details: never kept in a shared cache
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching" target="_blank" rel="noopener">MDN: HTTP caching</a></p></div></section>
+<nav class="pg-turn"><a href="/en/api-key/"><small>← Previous</small>API key<span>The key to a service</span></a><a href="/en/realtime/"><small>Next →</small>Realtime<span>Updates by itself, right away</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

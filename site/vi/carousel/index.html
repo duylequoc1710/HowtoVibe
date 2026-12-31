@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Carousel: Khung ảnh trượt ngang | HowtoVibe</title>
+<meta name="description" content="Một khung chiếu lần lượt nhiều ảnh hoặc nội dung ở cùng một chỗ, có mũi tên hai bên và dãy chấm bên dưới.">
+<meta property="og:title" content="Carousel: Khung ảnh trượt ngang">
+<meta property="og:description" content="Một khung chiếu lần lượt nhiều ảnh hoặc nội dung ở cùng một chỗ, có mũi tên hai bên và dãy chấm bên dưới.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/carousel/">
+<link rel="alternate" hreflang="en" href="/en/carousel/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-carousel{.cr{left:40px;top:24px;width:240px;height:150px}.view{height:128px;overflow:hidden;border-radius:8px}.reel{display:flex;height:100%}.reel .img{width:240px;height:128px;flex:none;border-radius:0;position:relative}.reel .img b{position:absolute;left:10px;top:7px}.nav{position:absolute;top:50px;width:28px;height:28px;border-radius:50%;background:var(--d-bg);border:1px solid var(--d-line);display:grid;place-items:center}.nav.l{left:8px}.nav.r{right:8px}.dots{position:absolute;left:103px;top:138px;display:flex;gap:8px}.dots i{width:6px;height:6px;border-radius:50%;background:var(--d-line)}.dots .on{position:absolute;left:0;background:var(--d-ink)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/carousel/">VI</a> <a lang="en" href="/en/carousel/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-noi-dung"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Khối nội dung</a></p><h1 tabindex="-1">Carousel</h1><p>Khung ảnh trượt ngang</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-carousel"><div class="abs cr sel"><div class="view"><div class="reel t-move" style="--dx:-240px"><div class="img"><svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg><b>1</b></div><div class="img"><svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><b>2</b></div><div class="img"><svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></svg><b>3</b></div></div></div><span class="nav l"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></span><span class="nav r"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span><div class="dots"><i></i><i></i><i></i><i class="on t-move" style="--dx:14px"></i></div></div><svg class="ptr" style="left:264px;top:92px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
+<div class="pg-def"><p>Một khung chiếu lần lượt nhiều ảnh hoặc nội dung ở cùng một chỗ, có mũi tên hai bên và dãy chấm bên dưới.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Nhiều nội dung dùng chung một khoảng màn hình, đổi lại chỉ một phần được thấy mỗi lúc. Nhiều người lướt qua luôn và chỉ kịp thấy tấm đầu, nên thứ tự các tấm rất quan trọng.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Biển quảng cáo lật ngoài ngã tư: một chỗ mà nhiều hình, đi ngang chỉ kịp thấy một hình.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Nhiều ảnh của cùng một sản phẩm, một dãy món gợi ý vuốt ngang.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để tin quan trọng ở tấm thứ ba, hoặc tự chạy quá nhanh. Nhiều người không thấy, còn người đang đọc thì bị giật mất chữ.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/lightbox/">Lightbox</a></b>: Lightbox phủ lên trang để xem ảnh lớn. Carousel nằm ngay trong trang.</p><p><b><a href="/vi/slider/">Slider</a></b>: Slider là thanh kéo để chọn một con số, dù nhiều người quen gọi carousel là slider.</p><p><b><a href="/vi/tabs/">Tabs</a></b>: Tabs có tên từng mục để chọn thẳng.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Carousel (khung ảnh trượt ngang).
+Mong muốn:
+- Chuyển tấm: chỉ khi người dùng bấm hoặc vuốt
+- Báo còn nữa: hé mép tấm kế tiếp
+- Số tấm: tối đa 5
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.w3.org/WAI/ARIA/apg/patterns/carousel/" target="_blank" rel="noopener">W3C ARIA APG: Carousel</a><a href="https://www.nngroup.com/articles/designing-effective-carousels/" target="_blank" rel="noopener">NN/g: Designing Effective Carousels</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/call-to-action/"><small>← Mục trước</small>Call to action (CTA)<span>Nút kêu gọi hành động</span></a><a href="/vi/timeline/"><small>Mục tiếp theo →</small>Timeline<span>Dòng thời gian</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Infinite scroll: Cuộn tới đâu tải tới đó | HowtoVibe</title>
+<meta name="description" content="Kéo gần hết danh sách thì nội dung mới tự nối thêm bên dưới, không phải bấm sang trang.">
+<meta property="og:title" content="Infinite scroll: Cuộn tới đâu tải tới đó">
+<meta property="og:description" content="Kéo gần hết danh sách thì nội dung mới tự nối thêm bên dưới, không phải bấm sang trang.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/infinite-scroll/">
+<link rel="alternate" hreflang="en" href="/en/infinite-scroll/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-infinite-scroll{.feed{display:flex;flex-direction:column;gap:7px;transform:translateY(-98px);animation-name:infinite-scroll-feed}.feed .img{height:44px;flex:none}.more{position:relative;height:95px;flex:none}.new{display:grid;gap:7px;animation-name:infinite-scroll-new}.ring{position:absolute;left:44px;top:6px;width:16px;height:16px;border-radius:50%;border:2px solid var(--d-fill);border-top-color:var(--d-ink)}.new .img{position:relative}.trk{left:230px;top:20px;width:5px;height:160px;border-radius:3px;background:var(--d-fill)}.trk i{height:96px;border-radius:3px;background:var(--d-mute);transform-origin:top;transform:translateY(102px) scaleY(.6);animation-name:infinite-scroll-bar}}@keyframes infinite-scroll-feed{0%,6%{transform:none}22%,34%{transform:translateY(-36px)}46%,92%{transform:translateY(-98px)}99%,to{transform:none}}@keyframes infinite-scroll-new{0%,30%{opacity:0}35%,92%{opacity:1}96%,to{opacity:0}}@keyframes infinite-scroll-bar{0%,6%{transform:none}22%,31%{transform:translateY(64px)}36%{transform:translateY(38px) scaleY(.6)}46%,92%{transform:translateY(102px) scaleY(.6)}99%,to{transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/infinite-scroll/">VI</a> <a lang="en" href="/en/infinite-scroll/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-dieu-huong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Điều hướng</a></p><h1 tabindex="-1">Infinite scroll</h1><p>Cuộn tới đâu tải tới đó</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-infinite-scroll"><div class="phone" style=""><div class="feed"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="more"><i class="ring t-spin"></i><div class="new sel"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div></div></div></div></div><div class="abs trk"><i></i></div><div class="abs mute small" style="left:246px;top:78px;width:68px">Thanh cuộn ngắn lại vì trang dài ra</div></div></div>
+<div class="pg-def"><p>Kéo gần hết danh sách thì nội dung mới tự nối thêm bên dưới, không phải bấm sang trang.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Trang theo dõi xem bạn đã cuộn gần đáy chưa, gần tới thì gọi máy chủ xin phần tiếp theo rồi nối vào cuối. Vì danh sách cứ dài ra nên thanh cuộn ngắn lại dần, và cũng không có số trang nào để nhớ chỗ mà quay lại.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Đi chợ đêm không đánh số gian hàng: cứ đi là có gian mới, nhưng muốn quay lại đúng gian lúc nãy thì khó.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Nội dung xem để giải trí, lướt không mục đích: bảng tin, ảnh, video ngắn.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Dùng cho trang có thông tin quan trọng ở chân trang. Cứ gần tới đáy là nội dung mới đẩy nó xuống, rất khó bấm trúng.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/pagination/">Pagination</a></b>: Pagination chia thành trang có số, người dùng tự bấm sang.</p><p><b><a href="/vi/lazy-load/">Lazy loading</a></b>: Lazy load hoãn tải từng ảnh hoặc phần nặng, còn độ dài trang có thể đã biết trước.</p><p><b><a href="/vi/pull-to-refresh/">Pull to refresh</a></b>: Pull to refresh kéo từ đỉnh xuống để lấy cái mới nhất.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Infinite scroll (cuộn tới đâu tải tới đó).
+Mong muốn:
+- Tải thêm: tự động khi gần tới đáy
+- Khi quay lại: về đúng chỗ đang xem
+- Khi hết: hiện dòng &quot;Bạn đã xem hết&quot;
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.nngroup.com/articles/infinite-scrolling-tips/" target="_blank" rel="noopener">NN/g: Infinite Scrolling, When to Use It</a><a href="https://www.nngroup.com/articles/footers/" target="_blank" rel="noopener">NN/g: Footers 101</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/pagination/"><small>← Mục trước</small>Pagination<span>Chia danh sách thành trang</span></a><a href="/vi/accordion/"><small>Mục tiếp theo →</small>Accordion<span>Danh sách gập mở</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

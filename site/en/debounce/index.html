@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Debounce: Waits until you stop | HowtoVibe</title>
+<meta name="description" content="You type in a search box and the page waits for a short pause before searching, instead of searching after every letter.">
+<meta property="og:title" content="Debounce: Waits until you stop">
+<meta property="og:description" content="You type in a search box and the page waits for a short pause before searching, instead of searching after every letter.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="vi" href="/vi/debounce/">
+<link rel="alternate" hreflang="en" href="/en/debounce/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-debounce{.fld .t-type{animation-timing-function:steps(6)!important}.axis{left:20px;right:20px;top:112px;border-top:1.5px solid var(--d-line)}.key{top:103px;width:17px;height:19px;border:1px solid var(--d-mute);border-radius:4px;background:var(--d-bg);text-align:center;line-height:16px;font-size:11px}.gap{display:flex;align-items:center;justify-content:center;gap:4px;width:70px;height:29px;background:var(--d-fill);border-radius:4px;font-size:11px;font-weight:600;white-space:nowrap}.go i{width:30px;height:30px;border-radius:50%;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.w1,.w2{animation-delay:.3s;animation-fill-mode:backwards}.w2{animation-delay:.7s}.k0{animation-name:debounce-0}.k1{animation-name:debounce-1}.k2{animation-name:debounce-2}.k3{animation-name:debounce-3}.k4{animation-name:debounce-4}.k5{animation-name:debounce-5}}@keyframes debounce-0{0%,10%{opacity:0}12%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-1{0%,15%{opacity:0}17%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-2{0%,20%{opacity:0}22%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-3{0%,25%{opacity:0}27%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-4{0%,30%{opacity:0}32%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-5{0%,35%{opacity:0}37%,92%{opacity:1}98%,to{opacity:0}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/debounce/">VI</a> <a lang="en" href="/en/debounce/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-phia-sau"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Behind the screen</a></p><h1 tabindex="-1">Debounce</h1><p>Waits until you stop</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-debounce"><div class="fld abs" style="left:28px;top:28px;width:264px;height:34px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="t-type" style="--w:30px">coat</span></div><i class="abs axis"></i><i class="abs key k0" style="left:28px">c</i><i class="abs key k1" style="left:47px">o</i><i class="abs key k2" style="left:66px">a</i><i class="abs key k3" style="left:85px">t</i><span class="abs small mute" style="left:28px;top:142px">Each key: no search</span><div class="abs t-show w1" style="left:156px;top:98px"><div class="sel gap"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>0.3 s</div></div><div class="abs t-show w2 go" style="left:248px;top:97px"><i><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></i></div><span class="abs small t-show w2" style="left:228px;top:142px;width:68px;text-align:center">One search</span></div></div>
+<div class="pg-def"><p>You type in a search box and the page waits for a short pause before searching, instead of searching after every letter.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Typing &quot;coat&quot; takes four key presses. If each one sent a request, the server would work four times and the list would keep flickering. Debounce starts a short countdown, and every new key starts it over. Only when it runs out with no new key does the work happen, once.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Elevator doors: each person who steps in resets the timer, and the lift leaves only when nobody else comes.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Search boxes, saving while someone writes, recalculating while a window is being resized.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Using it to stop a double click on Place order. It only merges presses close together, so lock the button while sending and let the server spot duplicates.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/rate-limit/">Rate limit</a></b>: A rate limit is the server capping calls. Debounce is the page merging them before it calls.</p><p><b><a href="/en/autocomplete/">Autocomplete</a></b>: Autocomplete is the list of suggestions. Debounce decides when to go and get them.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Debounce (waits until you stop).
+What I want:
+- Wait: about 0.3 seconds after the last key
+- On Enter: search at once, no waiting
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Glossary/Debounce" target="_blank" rel="noopener">MDN Glossary: Debounce</a></p></div></section>
+<nav class="pg-turn"><a href="/en/webhook/"><small>← Previous</small>Webhook<span>Another system tells you</span></a><a href="/en/lazy-load/"><small>Next →</small>Lazy loading<span>Loads as you scroll</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

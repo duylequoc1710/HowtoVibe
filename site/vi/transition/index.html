@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Transition: Chuyển dần giữa hai trạng thái | HowtoVibe</title>
+<meta name="description" content="Khi một thứ đổi màu, đổi chỗ hoặc đổi cỡ, nó đổi từ từ thay vì nhảy phắt sang trạng thái mới.">
+<meta property="og:title" content="Transition: Chuyển dần giữa hai trạng thái">
+<meta property="og:description" content="Khi một thứ đổi màu, đổi chỗ hoặc đổi cỡ, nó đổi từ từ thay vì nhảy phắt sang trạng thái mới.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<link rel="alternate" hreflang="vi" href="/vi/transition/">
+<link rel="alternate" hreflang="en" href="/en/transition/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none}</style></noscript>
+<style>.d-transition{.panel{width:138px;height:164px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 0}.track{width:88px;height:48px;border-radius:24px;background:var(--d-fill);flex:none;margin:2px 0 6px}
+        .lit{position:absolute;inset:0;border-radius:24px;background:var(--d-key)}.knob,.gh{position:absolute;top:4px;left:44px;width:40px;height:40px;border-radius:50%}.knob{background:var(--d-bg);box-shadow:0 1px 4px var(--d-shade)}
+        .gh{background:color-mix(in srgb,var(--d-onkey) var(--o,0%),transparent);animation-name:transition-trail}.dash{border:1.5px dashed var(--d-mute)}
+        .cut .track{position:relative}.cut .lit{animation-name:transition-lit-cut}.cut .knob{animation-name:transition-knob-cut}.glide .lit{animation-name:transition-lit;animation-timing-function:ease-in-out}.glide .knob{animation-name:transition-knob;animation-timing-function:ease-in-out}}@keyframes transition-lit-cut{0%,28%{opacity:0}28.01%,90%{opacity:1}90.01%,to{opacity:0}}@keyframes transition-knob-cut{0%,28%{transform:translateX(-40px)}28.01%,90%{transform:none}90.01%,to{transform:translateX(-40px)}}
+        @keyframes transition-lit{0%,28%{opacity:0}46%,84%{opacity:1}98%,to{opacity:0}}@keyframes transition-knob{0%,28%{transform:translateX(-40px)}46%,84%{transform:none}98%,to{transform:translateX(-40px)}}@keyframes transition-trail{0%,28%{opacity:0}42%,82%{opacity:1}88%,to{opacity:0}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/transition/">VI</a> <a lang="en" href="/en/transition/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-chuyen-dong"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Chuyển động và cử chỉ</a></p><h1 tabindex="-1">Transition</h1><p>Chuyển dần giữa hai trạng thái</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-transition"><div class="panel abs cut" style="left:16px;top:18px"><b>Đổi phắt</b>
+        <div class=" track"><span class="lit"></span><span class="gh dash" style="left:4px"></span><span class="knob"></span></div>
+        <svg width="106" height="37" viewBox="0 0 106 37" fill="none"><path d="M0 36.5H106" stroke="var(--d-line)"/><path d="M1 33H40V4H106" stroke="var(--d-ink)" stroke-width="2"/></svg><span class="mute small">thời gian →</span></div><div class="panel abs glide" style="left:166px;top:18px"><b>Đổi dần</b>
+        <div class="sel track"><span class="lit"></span><span class="gh" style="left:4px;--o:10%"></span><span class="gh" style="left:16px;--o:20%"></span><span class="gh" style="left:29px;--o:34%"></span><span class="knob"></span></div>
+        <svg width="106" height="37" viewBox="0 0 106 37" fill="none"><path d="M0 36.5H106" stroke="var(--d-line)"/><path d="M1 33H26C48 33 48 4 70 4H106" stroke="var(--d-ink)" stroke-width="2"/></svg><span class="mute small">thời gian →</span></div></div></div>
+<div class="pg-def"><p>Khi một thứ đổi màu, đổi chỗ hoặc đổi cỡ, nó đổi từ từ thay vì nhảy phắt sang trạng thái mới.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Người viết code chỉ khai báo trạng thái đầu, trạng thái cuối và thời gian. Máy tự vẽ các hình ở giữa, thường khoảng 60 hình mỗi giây, nên mắt bạn theo kịp cái gì vừa biến thành cái gì.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Đèn có núm vặn sáng dần, so với công tắc bật cái là sáng choang.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Nút đổi màu khi rê chuột, công tắc gạt, hộp mở ra đóng lại.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Bật cho mọi thuộc tính cùng lúc. Những thứ không định cho động, như kích thước hay vị trí, cũng trôi theo và trang trông lờ đờ.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/easing/">Easing</a></b>: Easing là nhịp nhanh chậm bên trong một transition.</p><p><b><a href="/vi/duration/">Duration</a></b>: Duration là transition kéo dài bao lâu.</p><p><b><a href="/vi/microinteraction/">Microinteraction</a></b>: Microinteraction là cả một phản hồi nhỏ trọn vẹn, có thể dùng transition bên trong.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Transition (chuyển dần giữa hai trạng thái).
+Mong muốn:
+- Thứ được đổi: chỉ màu nền và độ mờ
+- Thời gian: khoảng 0,15 giây
+- Người đã bật giảm chuyển động: đổi ngay, không chạy hiệu ứng
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions" target="_blank" rel="noopener">MDN: Using CSS transitions</a><a href="https://web.dev/learn/css/transitions" target="_blank" rel="noopener">web.dev: Transitions</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/unsaved-changes/"><small>← Mục trước</small>Unsaved changes<span>Đã sửa nhưng chưa lưu</span></a><a href="/vi/fade/"><small>Mục tiếp theo →</small>Fade<span>Hiện dần, mờ dần</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
