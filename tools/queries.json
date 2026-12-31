@@ -1,0 +1,782 @@
+{
+ "container": {
+  "vi": "cái khung vô hình giữ nội dung không bè ra hai bên",
+  "en": "invisible wrapper keeping everything centered with a max width"
+ },
+ "grid": {
+  "vi": "xep hinh san pham thanh hang va cot deu nhau",
+  "en": "arrange products in even rows and columns"
+ },
+ "flexbox": {
+  "vi": "mấy cái ô tự giãn tự xếp ngang một hàng",
+  "en": "css way items in one line stretch and share room"
+ },
+ "padding": {
+  "vi": "khoang ho ben trong khung, chu dung dinh sat vien",
+  "en": "breathing room inside a box around its words"
+ },
+ "margin": {
+  "vi": "khoang cach ben ngoai giua khung nay voi cai khac",
+  "en": "empty space outside a box pushing neighbors away"
+ },
+ "gap": {
+  "vi": "chỉnh khoảng trống giữa mấy ô nằm kế nhau cho đều",
+  "en": "spacing only between items sitting side by side"
+ },
+ "alignment": {
+  "vi": "mấy dòng chữ bị lệch, muốn canh thẳng hàng nhau",
+  "en": "things look crooked, need them lined up evenly"
+ },
+ "white-space": {
+  "vi": "chừa nhiều chỗ trống cho đỡ rối mắt",
+  "en": "leaving lots of blank area so page breathes"
+ },
+ "sticky": {
+  "vi": "cuon xuong thi thanh do dinh lai o tren",
+  "en": "header scrolls normally then stays stuck while scrolling"
+ },
+ "fixed-position": {
+  "vi": "cục chat luôn nằm một góc dù kéo trang cỡ nào",
+  "en": "chat bubble never moves from the corner when scrolling"
+ },
+ "z-index": {
+  "vi": "cái bảng bị che mất nằm dưới hình khác",
+  "en": "my menu hides behind a picture, wrong stacking order"
+ },
+ "overflow": {
+  "vi": "chu dai qua tran ra ngoai khung",
+  "en": "content spills outside its box"
+ },
+ "responsive": {
+  "vi": "web xem trên điện thoại bị vỡ, muốn tự co theo máy",
+  "en": "make site fit nicely on phones and computers"
+ },
+ "breakpoint": {
+  "vi": "mốc chiều rộng màn hình thì giao diện đổi kiểu",
+  "en": "screen width where the design switches arrangement"
+ },
+ "aspect-ratio": {
+  "vi": "hinh bi meo, giu ti le ngang doc khi thu nho",
+  "en": "keep picture width and height proportion, no stretching"
+ },
+ "layout-shift": {
+  "vi": "đang bấm thì trang tự nhảy xuống, bấm nhầm hoài",
+  "en": "page jumps while loading and I tap wrong thing"
+ },
+ "above-the-fold": {
+  "vi": "phần thấy ngay khi mở web chưa cần kéo",
+  "en": "what visitors see first before scrolling down"
+ },
+ "font-family": {
+  "vi": "đổi kiểu chữ có chân hay không chân",
+  "en": "change the typeface style of all my words"
+ },
+ "font-weight": {
+  "vi": "chinh chu dam nhat",
+  "en": "make letters thicker or thinner"
+ },
+ "type-scale": {
+  "vi": "bộ cỡ chữ tiêu đề với nội dung đồng bộ",
+  "en": "consistent set of sizes for headings and paragraphs"
+ },
+ "line-height": {
+  "vi": "mấy dòng chữ sát nhau quá khó đọc, muốn thưa ra",
+  "en": "rows of writing too cramped vertically"
+ },
+ "truncate": {
+  "vi": "tên dài quá thì cắt bớt hiện ba chấm",
+  "en": "cut long names off with three dots"
+ },
+ "contrast": {
+  "vi": "chu xam nhat tren nen trang doc khong noi",
+  "en": "pale grey words hard to read on white"
+ },
+ "accent-color": {
+  "vi": "một màu nổi để nhấn mấy chỗ quan trọng",
+  "en": "one bright highlight hue for important spots"
+ },
+ "color-palette": {
+  "vi": "bộ mấy màu dùng chung cho cả tiệm trên web",
+  "en": "set of matching shades used across my website"
+ },
+ "design-token": {
+  "vi": "đặt tên cho màu với cỡ, sửa một chỗ đổi hết",
+  "en": "named values for colours and spacing, change once everywhere"
+ },
+ "dark-mode": {
+  "vi": "giao dien nen den xem ban dem do choi mat",
+  "en": "night appearance with black background for eyes"
+ },
+ "border": {
+  "vi": "duong ke vien bao quanh cai o",
+  "en": "thin line drawn around a box"
+ },
+ "border-radius": {
+  "vi": "bo tròn mấy góc nhọn của khung",
+  "en": "make sharp corners of boxes rounded"
+ },
+ "shadow": {
+  "vi": "cái ô nhìn như nổi lên có bóng mờ phía dưới",
+  "en": "soft dark edge under box so it floats"
+ },
+ "gradient": {
+  "vi": "màu nền chuyển dần từ tím qua hồng",
+  "en": "background smoothly blending from purple into pink"
+ },
+ "opacity": {
+  "vi": "lam hinh trong suot nhin xuyen qua duoc",
+  "en": "make something see-through or half visible"
+ },
+ "blur": {
+  "vi": "nền phía sau bị nhòe mờ như kính mờ",
+  "en": "frosted glass fuzzy effect behind a panel"
+ },
+ "icon": {
+  "vi": "mấy hình nhỏ xíu tượng trưng như cái nhà, kính lúp",
+  "en": "tiny pictures like a house or magnifying glass"
+ },
+ "svg": {
+  "vi": "loại file hình phóng to cỡ nào cũng không bể",
+  "en": "image file that stays sharp at any zoom"
+ },
+ "visual-hierarchy": {
+  "vi": "nhin vao khong biet cai nao quan trong de doc truoc",
+  "en": "everything looks equally loud, eye doesn't know where first"
+ },
+ "card": {
+  "vi": "mỗi sản phẩm nằm trong một ô riêng có hình và giá",
+  "en": "rectangular box holding photo, name and price together"
+ },
+ "table": {
+  "vi": "danh sách đơn hàng kẻ cột kẻ dòng như excel",
+  "en": "spreadsheet looking rows and columns of orders"
+ },
+ "list": {
+  "vi": "mấy mục xếp dọc từ trên xuống từng dòng",
+  "en": "items stacked one under another vertically"
+ },
+ "badge": {
+  "vi": "chấm đỏ có số nằm trên cái chuông",
+  "en": "little red dot with count on bell"
+ },
+ "tag": {
+  "vi": "mấy cái nhãn nhỏ ghi giảm giá, hàng mới để phân loại",
+  "en": "small coloured labels categorising a product like keywords"
+ },
+ "avatar": {
+  "vi": "hinh tron nho dai dien cho khach",
+  "en": "small round photo of the user"
+ },
+ "thumbnail": {
+  "vi": "hình xem trước bé xíu bấm vô mới ra hình lớn",
+  "en": "tiny preview picture you click for bigger one"
+ },
+ "divider": {
+  "vi": "đường gạch ngang mờ ngăn hai phần",
+  "en": "faint horizontal line separating two sections"
+ },
+ "hero": {
+  "vi": "khúc to đùng đầu trang chủ có hình và câu khẩu hiệu",
+  "en": "huge picture and headline area opening the homepage"
+ },
+ "call-to-action": {
+  "vi": "nut bu chinh keu khach mua ngay dang ky ngay",
+  "en": "main prompt urging visitors: buy now, sign up"
+ },
+ "carousel": {
+  "vi": "hình quảng cáo tự chạy qua lại, có mấy chấm ở dưới",
+  "en": "banners rotating sideways with little dots underneath"
+ },
+ "timeline": {
+  "vi": "các mốc đơn hàng theo thời gian, đường dọc có chấm",
+  "en": "history shown as dots along a vertical line"
+ },
+ "kanban": {
+  "vi": "may cot viec can lam, dang lam, xong roi keo qua",
+  "en": "columns todo doing done where you move cards"
+ },
+ "tree-view": {
+  "vi": "thu muc long nhau bam mui ten xo ra cap con",
+  "en": "nested folders that expand with little arrows"
+ },
+ "chart": {
+  "vi": "hình cột hình tròn thể hiện doanh thu",
+  "en": "bars and pie showing my sales figures"
+ },
+ "pricing-table": {
+  "vi": "mấy gói cước đặt cạnh nhau để so giá",
+  "en": "plans side by side comparing monthly cost and features"
+ },
+ "button": {
+  "vi": "cái ô bấm vô để gửi đơn hàng",
+  "en": "clickable rectangle that submits my order"
+ },
+ "icon-button": {
+  "vi": "chỗ bấm chỉ có hình thùng rác không có chữ",
+  "en": "clickable trash can picture with no words"
+ },
+ "fab": {
+  "vi": "nut tron noi goc duoi ben phai co dau cong",
+  "en": "round plus circle hovering bottom right corner"
+ },
+ "text-link": {
+  "vi": "chữ màu xanh gạch chân bấm vào chuyển trang",
+  "en": "blue underlined words that open another page"
+ },
+ "form": {
+  "vi": "cả cái khung điền họ tên số điện thoại địa chỉ rồi gửi",
+  "en": "group of boxes to fill name, phone, address"
+ },
+ "text-field": {
+  "vi": "ô một dòng để khách gõ tên",
+  "en": "single line box where people type their name"
+ },
+ "placeholder": {
+  "vi": "chữ mờ mờ gợi ý trong ô, gõ vô là mất",
+  "en": "grey hint inside box disappearing when typing"
+ },
+ "textarea": {
+  "vi": "o lon de khach viet ghi chu nhieu dong",
+  "en": "bigger box for writing several lines of notes"
+ },
+ "select": {
+  "vi": "bấm vào xổ xuống để chọn một tỉnh thành",
+  "en": "choose one province from a list that drops"
+ },
+ "autocomplete": {
+  "vi": "gõ vài chữ là nó tự gợi ý phần còn lại",
+  "en": "typing a few letters and suggestions finish it"
+ },
+ "checkbox": {
+  "vi": "o vuong nho danh dau tick chon nhieu mon",
+  "en": "little squares you tick to pick several"
+ },
+ "radio": {
+  "vi": "mấy vòng tròn chỉ được chọn một cái thôi",
+  "en": "round circles where only one can be picked"
+ },
+ "toggle": {
+  "vi": "cái công tắc gạt qua gạt lại bật tắt",
+  "en": "little switch you flip on and off"
+ },
+ "segmented-control": {
+  "vi": "thanh hai ba ô dính liền chọn ngày tuần tháng",
+  "en": "joined pill of options like day week month"
+ },
+ "slider": {
+  "vi": "keo cuc tron tren thanh de chinh gia tu thap den cao",
+  "en": "drag a dot along a line for price range"
+ },
+ "number-stepper": {
+  "vi": "dấu trừ dấu cộng để tăng giảm số lượng món",
+  "en": "minus and plus beside quantity in cart"
+ },
+ "date-picker": {
+  "vi": "bấm vô hiện tờ lịch để khách chọn ngày giao",
+  "en": "popup calendar for choosing delivery day"
+ },
+ "file-upload": {
+  "vi": "chỗ cho khách gửi hình chuyển khoản lên",
+  "en": "area to attach a photo from my device"
+ },
+ "otp-input": {
+  "vi": "may o vuong nhap ma sau so gui ve dien thoai",
+  "en": "six little boxes for the SMS code"
+ },
+ "rating": {
+  "vi": "cham sao danh gia mon an",
+  "en": "five stars customers click to score food"
+ },
+ "navbar": {
+  "vi": "thanh ngang trên cùng có logo với mấy mục",
+  "en": "horizontal strip across the head with logo and menu"
+ },
+ "side-nav": {
+  "vi": "cột danh mục nằm dọc bên trái màn hình quản lý",
+  "en": "vertical menu column on the left of screen"
+ },
+ "hamburger-menu": {
+  "vi": "ba gạch ngang ở góc bấm ra danh mục",
+  "en": "three stacked lines icon opening navigation choices"
+ },
+ "tab-bar": {
+  "vi": "hang hinh duoi day app: trang chu, gio hang, tai khoan",
+  "en": "row of icons at phone app bottom edge"
+ },
+ "tabs": {
+  "vi": "mấy thẻ kế nhau, bấm đổi nội dung tại chỗ",
+  "en": "clickable headings switching content in the same spot"
+ },
+ "breadcrumb": {
+  "vi": "dòng nhỏ trang chủ > áo > áo thun",
+  "en": "small trail like home > shirts > tees"
+ },
+ "pagination": {
+  "vi": "số 1 2 3 ở cuối để qua trang kế",
+  "en": "numbered 1 2 3 at bottom for next products"
+ },
+ "infinite-scroll": {
+  "vi": "luot mai hang cu tu hien them khong het",
+  "en": "keeps loading more items as I keep going down"
+ },
+ "accordion": {
+  "vi": "câu hỏi thường gặp bấm vô mới xổ câu trả lời",
+  "en": "questions that expand to reveal answers when tapped"
+ },
+ "wizard": {
+  "vi": "chia việc điền thông tin thành bước 1 2 3 bấm tiếp",
+  "en": "long setup split into steps with next"
+ },
+ "table-of-contents": {
+  "vi": "danh sách các mục trong bài, bấm nhảy tới đoạn đó",
+  "en": "article heading outline that jumps down when clicked"
+ },
+ "mega-menu": {
+  "vi": "rê chuột vô danh mục xổ ra bảng to đùng nhiều cột",
+  "en": "huge wide dropdown with many columns of categories"
+ },
+ "footer": {
+  "vi": "phần cuối trang ghi địa chỉ, hotline, chính sách",
+  "en": "area at very end with address and policies"
+ },
+ "back-to-top": {
+  "vi": "mui ten nho bam cai vot len dau trang",
+  "en": "little arrow that zooms you up again"
+ },
+ "modal": {
+  "vi": "cái bảng nhảy ra giữa màn hình bắt tắt mới làm tiếp được",
+  "en": "window popping in the middle blocking everything until closed"
+ },
+ "backdrop": {
+  "vi": "lớp đen mờ phủ sau cái bảng nhảy ra",
+  "en": "dark see-through layer covering page behind popup"
+ },
+ "popover": {
+  "vi": "bấm vô hiện cái khung nhỏ kế bên có vài lựa chọn chỉnh",
+  "en": "small floating panel anchored beside what you clicked"
+ },
+ "tooltip": {
+  "vi": "de chuot len hinh thi hien chu giai thich nho xiu",
+  "en": "tiny explanation appears when mouse rests on icon"
+ },
+ "toast": {
+  "vi": "dòng thông báo nhỏ đã lưu hiện góc rồi tự biến mất",
+  "en": "brief saved message in corner that vanishes itself"
+ },
+ "banner": {
+  "vi": "dải thông báo nằm ngang đầu trang báo nghỉ Tết",
+  "en": "wide announcement strip across page about holiday closing"
+ },
+ "drawer": {
+  "vi": "bang truot tu canh ben ra, nhu gio hang",
+  "en": "panel sliding in from the side, like cart"
+ },
+ "bottom-sheet": {
+  "vi": "bang keo tu duoi man hinh dien thoai len",
+  "en": "panel rising from phone's lower edge with options"
+ },
+ "dropdown-menu": {
+  "vi": "bấm vào tên mình xổ ra đăng xuất, cài đặt",
+  "en": "click my name and options unfold underneath"
+ },
+ "context-menu": {
+  "vi": "bấm chuột phải hiện ra danh sách lệnh",
+  "en": "list of commands appearing on right click"
+ },
+ "lightbox": {
+  "vi": "bấm hình thì phóng to giữa màn, nền tối thui",
+  "en": "photo enlarges over darkened screen when clicked"
+ },
+ "command-palette": {
+  "vi": "bam ctrl k hien o go lenh tim nhanh moi thu",
+  "en": "press ctrl k to search and run anything"
+ },
+ "hover": {
+  "vi": "rê chuột qua thì ô đổi màu",
+  "en": "colour changes when mouse passes over"
+ },
+ "focus": {
+  "vi": "bấm phím tab thấy viền sáng quanh ô đang chọn",
+  "en": "glowing outline showing where keyboard currently is"
+ },
+ "pressed": {
+  "vi": "lúc đang nhấn giữ tay thì ô lún xuống đổi màu",
+  "en": "how it looks exactly while finger pushes down"
+ },
+ "disabled": {
+  "vi": "nut xam mo bam khong duoc",
+  "en": "greyed out and cannot be clicked"
+ },
+ "selected": {
+  "vi": "món khách đã chọn có viền đậm với dấu tick",
+  "en": "highlighted look showing which option is currently chosen"
+ },
+ "loading-spinner": {
+  "vi": "vòng tròn xoay xoay khi đang chờ",
+  "en": "circle spinning while waiting"
+ },
+ "progress-bar": {
+  "vi": "thanh chạy phần trăm tải lên tới đâu rồi",
+  "en": "horizontal line filling up showing percent done"
+ },
+ "skeleton": {
+  "vi": "mấy khối xám nhấp nháy giả hình trước khi nội dung hiện",
+  "en": "grey shimmering blocks shaped like content before arriving"
+ },
+ "empty-state": {
+  "vi": "giỏ hàng chưa có gì thì hiện hình với câu rủ mua",
+  "en": "what screen shows when there's nothing yet"
+ },
+ "validation-error": {
+  "vi": "chu do duoi o bao so dien thoai nhap sai",
+  "en": "red message under box saying phone is wrong"
+ },
+ "error-page": {
+  "vi": "vào web ra trang báo 404 không tìm thấy",
+  "en": "whole screen saying 404 not found"
+ },
+ "offline-state": {
+  "vi": "mất mạng thì app hiện gì cho khách",
+  "en": "what app shows when internet drops"
+ },
+ "read-only": {
+  "vi": "chỉ cho xem không cho sửa",
+  "en": "people can view but not edit fields"
+ },
+ "unsaved-changes": {
+  "vi": "lo tat trang chua luu thi hoi co chac thoat khong",
+  "en": "warn me before leaving and losing edits"
+ },
+ "transition": {
+  "vi": "đổi màu từ từ mượt chứ đừng giật cái rụp",
+  "en": "smooth change between two looks instead of snapping"
+ },
+ "fade": {
+  "vi": "hình từ từ hiện rõ lên rồi mờ dần đi",
+  "en": "gradually appearing or disappearing softly"
+ },
+ "slide": {
+  "vi": "bang chay truot ngang tu ngoai vo",
+  "en": "element moves in sideways from offscreen"
+ },
+ "scale": {
+  "vi": "phong to nhe len khi xuat hien hay re chuot",
+  "en": "grows slightly bigger or shrinks smoothly"
+ },
+ "duration": {
+  "vi": "hiệu ứng chạy chậm quá, chỉnh thời gian mấy giây",
+  "en": "how many milliseconds the animation lasts"
+ },
+ "easing": {
+  "vi": "chuyển động nhanh rồi chậm dần cho tự nhiên",
+  "en": "starts slow, speeds up, slows at end curve"
+ },
+ "stagger": {
+  "vi": "mấy ô hiện lần lượt cái trước cái sau",
+  "en": "items appearing one after another with tiny delays"
+ },
+ "spring": {
+  "vi": "nảy nảy đàn hồi như lò xo khi dừng",
+  "en": "bouncy elastic movement that overshoots then settles"
+ },
+ "parallax": {
+  "vi": "keo trang thi hinh nen chay cham hon chu tao chieu sau",
+  "en": "background moves slower than foreground giving depth"
+ },
+ "scroll-reveal": {
+  "vi": "kéo tới đâu thì nội dung mới hiện ra tới đó",
+  "en": "sections animate in as you reach them"
+ },
+ "shared-element": {
+  "vi": "bấm hình nhỏ nó bay phóng thành hình lớn trang sau",
+  "en": "photo seems to fly and grow into next screen"
+ },
+ "marquee": {
+  "vi": "chữ chạy ngang liên tục như bảng đèn led",
+  "en": "words running sideways nonstop like a ticker"
+ },
+ "microinteraction": {
+  "vi": "bấm tim nó nảy lên một cái cho vui",
+  "en": "tiny delightful feedback like heart popping when liked"
+ },
+ "drag-and-drop": {
+  "vi": "giữ chuột kéo món qua chỗ khác rồi thả",
+  "en": "grab an item, move it somewhere else, release"
+ },
+ "swipe": {
+  "vi": "vuot ngon tay qua trai de xoa tin",
+  "en": "flick finger sideways across a row to delete"
+ },
+ "long-press": {
+  "vi": "nhấn giữ lâu trên điện thoại thì hiện thêm lựa chọn",
+  "en": "hold finger down a while for extra options"
+ },
+ "pull-to-refresh": {
+  "vi": "kéo màn hình xuống rồi thả để tải cái mới",
+  "en": "drag screen downward and release for new content"
+ },
+ "pinch-zoom": {
+  "vi": "dùng hai ngón banh ra cho hình to",
+  "en": "spread two fingers to enlarge a photo"
+ },
+ "landing-page": {
+  "vi": "một trang riêng để chạy quảng cáo giới thiệu một món",
+  "en": "single site built for ads promoting one product"
+ },
+ "onboarding": {
+  "vi": "mấy màn hướng dẫn lần đầu mở app",
+  "en": "welcome walkthrough for first time users"
+ },
+ "login": {
+  "vi": "chỗ nhập tài khoản mật khẩu để vào",
+  "en": "screen asking for email and password to enter"
+ },
+ "forgot-password": {
+  "vi": "khach quen mat khau thi lay lai sao",
+  "en": "customer can't remember their secret code, reset it"
+ },
+ "checkout": {
+  "vi": "màn điền địa chỉ, chọn trả tiền rồi chốt đơn",
+  "en": "final steps paying and confirming the order"
+ },
+ "dashboard": {
+  "vi": "trang dau cho chu quan xem doanh thu, don hom nay",
+  "en": "owner's overview screen with today's numbers at glance"
+ },
+ "search-results": {
+  "vi": "trang hiện ra sau khi gõ tìm món",
+  "en": "page listing what matched the words I typed"
+ },
+ "filter-sort": {
+  "vi": "lọc theo giá, xếp từ rẻ tới mắc",
+  "en": "narrow by price and order cheapest first"
+ },
+ "bulk-action": {
+  "vi": "chon nhieu don cung luc roi xoa mot luot",
+  "en": "tick many orders and delete them at once"
+ },
+ "undo": {
+  "vi": "lỡ tay xóa rồi muốn lấy lại liền",
+  "en": "I deleted by mistake, bring it back"
+ },
+ "permission-request": {
+  "vi": "app hỏi cho dùng camera, vị trí có đồng ý không",
+  "en": "app asking to use my camera or location"
+ },
+ "notification-center": {
+  "vi": "chỗ bấm chuông xem lại hết tin báo",
+  "en": "bell panel collecting all past alerts"
+ },
+ "paywall": {
+  "vi": "muốn đọc tiếp thì bắt trả tiền mới cho xem",
+  "en": "content locked until you pay to subscribe"
+ },
+ "settings-page": {
+  "vi": "trang để chỉnh ngôn ngữ, đổi mật khẩu, tắt thông báo",
+  "en": "screen where users change language and preferences"
+ },
+ "frontend": {
+  "vi": "phần khách nhìn thấy và bấm trên web",
+  "en": "part of website users see and touch"
+ },
+ "backend": {
+  "vi": "phan chay ngam xu ly don phia may chu",
+  "en": "hidden server side doing the work behind scenes"
+ },
+ "api": {
+  "vi": "cửa để app này nói chuyện lấy dữ liệu từ app kia",
+  "en": "how my app talks to another service"
+ },
+ "http-request": {
+  "vi": "trình duyệt gửi lời hỏi lên máy chủ để xin dữ liệu",
+  "en": "message browser sends asking server for data"
+ },
+ "status-code": {
+  "vi": "mấy con số 200 404 500 nghĩa là gì",
+  "en": "what do numbers like 200 and 500 mean"
+ },
+ "json": {
+  "vi": "dữ liệu viết trong ngoặc nhọn tên hai chấm giá trị",
+  "en": "data written with curly braces and key value pairs"
+ },
+ "database": {
+  "vi": "chỗ cất hết đơn hàng khách hàng lâu dài",
+  "en": "where all orders and customers are permanently stored"
+ },
+ "authentication": {
+  "vi": "kiem tra dung la nguoi do chua khi dang nhap",
+  "en": "proving a user really is who they claim"
+ },
+ "authorization": {
+  "vi": "nhân viên chỉ được xem, chủ mới được xóa",
+  "en": "staff may view but only owner can delete"
+ },
+ "session": {
+  "vi": "sao đăng nhập rồi lát sau bị đá ra",
+  "en": "server remembering I'm signed in for a while"
+ },
+ "api-key": {
+  "vi": "chuỗi mã bí mật để app được gọi dịch vụ bên ngoài",
+  "en": "secret string given by a service, don't leak"
+ },
+ "cache": {
+  "vi": "sua roi ma web van hien ban cu",
+  "en": "updated site but browser still shows old version"
+ },
+ "realtime": {
+  "vi": "đơn mới tự nhảy lên liền không cần tải lại",
+  "en": "new orders appear instantly without reloading"
+ },
+ "webhook": {
+  "vi": "khách chuyển khoản thì ngân hàng tự báo qua web mình",
+  "en": "other service automatically pings my server when paid"
+ },
+ "debounce": {
+  "vi": "đợi khách ngừng gõ rồi mới tìm, đừng tìm mỗi chữ",
+  "en": "wait until typing stops before searching"
+ },
+ "lazy-load": {
+  "vi": "hinh keo toi dau moi tai cho web nhe",
+  "en": "only download pictures when they come into view"
+ },
+ "server-rendering": {
+  "vi": "máy chủ dựng sẵn trang rồi mới gửi để google đọc được",
+  "en": "page built on host before sending, good for google"
+ },
+ "component": {
+  "vi": "một khối giao diện làm một lần xài lại nhiều chỗ",
+  "en": "reusable building block of the interface"
+ },
+ "state": {
+  "vi": "dữ liệu app đang nhớ, đổi là màn hình đổi theo",
+  "en": "what the app remembers right now that redraws screen"
+ },
+ "race-condition": {
+  "vi": "hai người mua cùng lúc món cuối cùng bị bán hai lần",
+  "en": "two actions at once, result depends who finishes first"
+ },
+ "timeout-retry": {
+  "vi": "mang cham cho lau qua thi bao loi va tu thu lai",
+  "en": "give up after waiting too long then try again"
+ },
+ "cron-job": {
+  "vi": "hẹn giờ mỗi đêm máy tự chạy gửi báo cáo",
+  "en": "task that runs automatically every night on schedule"
+ },
+ "rate-limit": {
+  "vi": "gửi nhiều quá bị chặn báo thử lại sau",
+  "en": "blocked for too many requests in a minute"
+ },
+ "domain-hosting": {
+  "vi": "mua tên miền với thuê chỗ để web chạy",
+  "en": "buying a web address and renting server space"
+ },
+ "repository": {
+  "vi": "kho chứa toàn bộ mã nguồn của dự án trên github",
+  "en": "project folder on github holding all code history"
+ },
+ "commit": {
+  "vi": "lưu lại một mốc thay đổi code có ghi chú",
+  "en": "save a snapshot of code changes with message"
+ },
+ "branch": {
+  "vi": "tách một nhánh riêng làm thử không đụng bản chính",
+  "en": "separate copy line to experiment without touching main"
+ },
+ "pull-request": {
+  "vi": "xin gộp phần code mới vào bản chính để người khác xem",
+  "en": "asking teammates to review before combining my changes"
+ },
+ "merge-conflict": {
+  "vi": "hai nguoi sua cung mot dong code gio gop khong duoc",
+  "en": "two people edited same line, git can't combine"
+ },
+ "build": {
+  "vi": "đóng gói code thành bản chạy được, bị báo lỗi",
+  "en": "turning source code into runnable package fails"
+ },
+ "deploy": {
+  "vi": "đưa web lên mạng cho khách xài",
+  "en": "put my finished website online for customers"
+ },
+ "staging-production": {
+  "vi": "bản chạy thử riêng và bản thật khách đang dùng",
+  "en": "testing copy versus the live one customers use"
+ },
+ "rollback": {
+  "vi": "bản mới lỗi quá, quay về bản cũ gấp",
+  "en": "new release broke, go back to previous one"
+ },
+ "environment-variable": {
+  "vi": "file env chứa mật khẩu, cấu hình khác nhau mỗi máy",
+  "en": "secret settings kept outside code in .env file"
+ },
+ "framework": {
+  "vi": "bộ khung làm sẵn để viết web như react, next",
+  "en": "ready made skeleton like Next or Laravel to start"
+ },
+ "dependency": {
+  "vi": "thư viện người khác viết mà dự án mình phải cài thêm",
+  "en": "outside libraries my project needs installed"
+ },
+ "version-number": {
+  "vi": "mấy số 2.1.3 của app nghĩa là sao",
+  "en": "what do digits like 2.1.3 mean"
+ },
+ "bug": {
+  "vi": "phan mem chay sai lam khong dung y",
+  "en": "something in the app behaves wrong"
+ },
+ "regression": {
+  "vi": "sửa chỗ này xong chỗ trước đang ngon lại hư",
+  "en": "used to work, broke after latest update"
+ },
+ "console-log": {
+  "vi": "in chữ ra bảng F12 để xem code chạy tới đâu",
+  "en": "print messages into the F12 window from code"
+ },
+ "debugging": {
+  "vi": "dò từng bước tìm nguyên nhân lỗi nằm đâu",
+  "en": "hunting down why the code misbehaves step by step"
+ },
+ "automated-test": {
+  "vi": "máy tự bấm thử kiểm tra xem còn chạy đúng không",
+  "en": "scripts that check everything still works by themselves"
+ },
+ "refactor": {
+  "vi": "don lai code cho gon ma chay y nhu cu",
+  "en": "clean up messy code without changing behaviour"
+ },
+ "technical-debt": {
+  "vi": "làm ẩu cho lẹ giờ sửa gì cũng khó",
+  "en": "shortcuts earlier now make every change slow"
+ },
+ "hard-code": {
+  "vi": "AI ghi chết giá tiền, không chỉnh được",
+  "en": "price written directly inside the program, can't change"
+ },
+ "mock-data": {
+  "vi": "dữ liệu giả để coi thử giao diện",
+  "en": "fake sample customers just to preview screens"
+ },
+ "mvp": {
+  "vi": "bản đơn giản nhất làm trước để khách dùng thử",
+  "en": "smallest first version to see if people want it"
+ },
+ "acceptance-criteria": {
+  "vi": "danh sach dieu kien de coi tinh nang lam xong dat chua",
+  "en": "checklist deciding whether a feature counts as done"
+ },
+ "prompt": {
+  "vi": "câu mình gõ ra lệnh cho AI làm",
+  "en": "the instruction I write telling AI what to do"
+ },
+ "context-window": {
+  "vi": "chat dài quá AI quên mất chuyện nói lúc đầu",
+  "en": "AI forgets earlier messages in long chats"
+ },
+ "token": {
+  "vi": "AI tính tiền theo đơn vị gì, sao tốn dữ vậy",
+  "en": "tiny chunks of words AI counts for billing"
+ }
+}
