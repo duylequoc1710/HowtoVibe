@@ -6,7 +6,24 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
+
+- **Yêu cầu:** chủ dự án thấy giao diện hiện tại chưa đủ hiện đại và tối giản. Phiên mới dùng `ui-ux-pro-max` dựng lại một phiên bản.
+- **Đã làm:** merge PR 1 (trang và kit 2.5) và PR 51 của kit. `main` đúng bản kit, 195 mục đạt.
+- **Quyết định:** nội dung, tìm kiếm và địa chỉ `#id` giữ nguyên, chỉ đổi giao diện.
+- **Việc còn lại:** giao diện mới (phiên kế tiếp); chủ dự án tạo môi trường cloud `HowtoVibe`; nối Vercel sau khi chốt giao diện.
+- **Đo:** khởi động ~73k · đỉnh ~499k · compact 0 · cache 98.2% · chi phí quy đổi 2991k · ghi lại cache 0 lần (0 sau nghỉ, 0k) · subagent 170 lần (9158k) · effort high:77 · làm 49 phút · Giao việc: Sonnet 1, Haiku 0; 8 agent viết và 6 agent kiểm chứng chạy Opus vì làm trước khi có kit.
+- **Lưu ý cho AI tiếp theo:**
+  - Branch from `claude/ban-giao-giao-dien-moi` while its PR is open, so this log does not conflict.
+  - Free to change: `site/index.html`, `site/style.css`, `site/app.js`. Do not touch text in `site/data/`. `site/demo.css` class names and `--d-*` variables are used by 195 drawings: change values only, then review every sheet from `tools/shot.sh`.
+  - What feels heavy now: the home page shows an intro, search, examples, a six-layer explorer and all 195 cards at once; three navigations compete (side rail, layer tabs, name chips); every card carries a blue frame; the term page stacks many text sections next to a long form.
+  - Traps: `content-visibility` makes jumps to a group land off, so `route()` scrolls twice; page class names must not collide with drawing classes (`check.mjs` enforces it); ids `settings`, `sidebar`, `search`-like hashes are reserved by the artifact host, hence `side-nav` and `settings-page`.
+  - Private preview: artifact slug `817622d2-31cb-4b7b-8466-df79fe72b225`, live version `1798714020-ee21`, title HowtoVibe, owner only.
 
 ---
 
