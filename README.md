@@ -55,6 +55,9 @@ Gọi đúng tên thì AI hiểu đúng ý. HowtoVibe giúp bạn đi từ lời
 ## Độ đúng của nội dung
 Nội dung được viết cùng AI, sau đó một AI khác không tham gia viết đối chiếu lại với nguồn. Mỗi mục đều dẫn nguồn. Nếu bạn thấy chỗ nào sai hoặc khó hiểu, hãy [báo cho tác giả](https://github.com/duylequoc1710/HowtoVibe/issues).
 
+## Giấy phép
+[MIT](LICENSE): bạn được dùng, sửa và chia sẻ lại cả mã lẫn nội dung, kể cả cho mục đích thương mại, miễn là giữ dòng ghi bản quyền.
+
 ---
 
 ## Dành cho người phát triển
