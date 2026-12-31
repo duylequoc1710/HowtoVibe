@@ -10,7 +10,7 @@
 ## Màn hình
 | Màn hình | Địa chỉ | Cách bày |
 |---|---|---|
-| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ, rồi 12 ô: 11 chủ đề và "sáu lớp" |
+| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ, rồi 11 ô chủ đề, "sáu lớp" thành một hàng riêng bên dưới. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |

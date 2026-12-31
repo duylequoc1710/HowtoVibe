@@ -8,7 +8,7 @@ const UI = {
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
     none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', all: 'Tất cả chủ đề',
-    topics: 'Hoặc xem theo chủ đề', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
+    topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
@@ -19,7 +19,7 @@ const UI = {
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
     none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', all: 'All topics',
-    topics: 'Or browse by topic', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
+    topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
 };
@@ -71,7 +71,8 @@ function screen() {
 }
 
 function renderHome() {
-  $('home').innerHTML = `<h2 class="pg-label">${u('topics')}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="#${g.id}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3></a>`).join('')}<a class="pg-topic" href="#${LENS}"><div class="pic" aria-hidden="true">${sheets}</div><h3>${u('lens')}</h3></a></div>`;
+  $('home').innerHTML = `<h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="#${g.id}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>
+  <a class="pg-row pg-peel" href="#${LENS}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>`;
 }
 const backHome = () => `<p class="pg-crumb"><a href="#tat-ca">${ic('back', 16)}${u('all')}</a></p>`;
 function renderTopic(g) {
