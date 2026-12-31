@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://howtovibe.vercel.app/sitemap.xml

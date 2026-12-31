@@ -21,10 +21,11 @@ Mục mới nhất ở trên cùng.
 - **Quyết định:** trang tạo sẵn và lưu trong repo để giữ quy tắc "không bước build". Trang riêng cho so sánh và chủ đề để sau.
 - **Kiểm tra:** `check.mjs` đạt 195 mục; tìm kiếm giữ 97% và 97%. Chrome mở 390 trang ở khổ 375px, tắt và bật script: đúng chữ, không tràn ngang, không lỗi. Link cũ, lùi và tiến, vị trí cuộn, đổi ngôn ngữ, 516 cặp so sánh đều đạt. Repo không có khoá, email thật, đường dẫn máy.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật; khung xem trước trên Zalo, Facebook; Google lập chỉ mục.
-- **Việc còn lại:** chủ dự án đồng ý công khai và nối Vercel; điền `SITE` khi có địa chỉ; sửa mục "Triển khai" trong `CLAUDE.md`.
+- **Nối Vercel:** chủ dự án đã Deploy, trang công khai tại https://howtovibe.vercel.app. Đã so 406 tệp trên trang thật với repo: khớp hết. Đã điền `SITE`.
+- **Việc còn lại:** gửi sitemap cho Google Search Console (chủ dự án tự đăng nhập); ảnh cho khung xem trước link.
 - **Đo:** không đo.
 - **Lưu ý cho AI tiếp theo:**
-  - `SITE` is empty, so there is no canonical, `og:url`, sitemap or robots, and hreflang is relative (Google wants absolute). Fill it before asking Google to index.
+  - `SITE` in `tools/pages.mjs` drives canonical, `og:url`, hreflang, sitemap and robots. Change it there when a custom domain is added.
   - No `og:image` yet, so link previews show text only.
   - Source names are inserted raw in `renderTerm`: "MDN: <hr> element" loses its tag name. Not fixed here.
 

@@ -5,7 +5,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Địa chỉ thật của trang, ví dụ 'https://example.com', không có / ở cuối. Để trống thì chưa có canonical và sitemap.
-const SITE = '';
+const SITE = 'https://howtovibe.vercel.app';
 
 const file = f => new URL('../' + f, import.meta.url), read = f => readFileSync(file(f), 'utf8');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

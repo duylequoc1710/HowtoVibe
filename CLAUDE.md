@@ -21,7 +21,8 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 - Không lên git: ảnh chụp (`$TMPDIR/howtovibe-shots`, chụp lại khi cần).
 
 ## Triển khai: loại A, Vercel
-- **Chưa nối.** Dự kiến: Vercel theo dõi `main`, thư mục xuất bản là `site/`, không có lệnh build (đã ghi trong `vercel.json`). Tên miền gắn sau. Nối xong thì sửa mục này, ghi địa chỉ và điền `SITE` trong `tools/pages.mjs`.
+- **Trang thật: https://howtovibe.vercel.app.** Vercel theo dõi `main`: merge xong vài phút là trang tự cập nhật. Thư mục xuất bản là `site/`, không có lệnh build (`vercel.json`).
+- Gắn tên miền riêng thì sửa `SITE` trong `tools/pages.mjs`, chạy lại công cụ và sửa địa chỉ ở mục này.
 
 ## Chạy và kiểm tra
 ```bash

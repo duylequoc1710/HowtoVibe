@@ -3,7 +3,7 @@
 Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứng dụng, dành cho người không lập trình đang xây sản phẩm cùng AI.
 
 ## Đưa lên website
-Vercel theo dõi `main` và tự đưa thư mục `site/` lên (cấu hình ở `vercel.json`, chưa nối). Máy chủ khác thì chép nguyên thư mục `site/` vào gốc tên miền. Đây là trang tĩnh, không cần cài đặt, không cần cơ sở dữ liệu, không thu thập dữ liệu người xem. Chỉ phông chữ được tải từ Google Fonts.
+Vercel theo dõi `main` và tự đưa thư mục `site/` lên tại https://howtovibe.vercel.app (cấu hình ở `vercel.json`). Máy chủ khác thì chép nguyên thư mục `site/` vào gốc tên miền. Đây là trang tĩnh, không cần cài đặt, không cần cơ sở dữ liệu, không thu thập dữ liệu người xem. Chỉ phông chữ được tải từ Google Fonts.
 
 ## Thư mục
 - `site/data/*.js`: nội dung, mỗi nhóm một tệp. Sửa chữ thì sửa ở đây.
