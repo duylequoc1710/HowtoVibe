@@ -6,6 +6,8 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Thêm bốn dạng màn hình mẫu
+- 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
 - 02/01/2027: Thêm chủ đề Phong cách giao diện
 - 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
 - 02/01/2027: Bàn giao sau khi mở công khai
@@ -15,6 +17,41 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 02/01/2027: Thêm bốn dạng màn hình mẫu
+
+- **Yêu cầu:** trang Phong cách giao diện có 6 dạng màn hình × 10 phong cách, cả hai ngôn ngữ, máy tính và điện thoại.
+- **Đã làm:** thêm giới thiệu sản phẩm (học ngoại ngữ), chat với AI, bài viết (tạp chí du lịch), ứng dụng cá nhân (sức khoẻ). Thanh chọn dạng làm lại cho sáu lựa chọn, có biểu tượng.
+- **Quyết định:**
+  - Tên trang này thu còn 36px để thanh chọn nằm cùng hàng, màn hình mẫu lên cao hơn.
+  - Trên điện thoại, sáu dạng xếp lưới 3 × 2 thay vì cuộn ngang: thấy đủ ngay, và khác hẳn hàng tên phong cách.
+  - Tên phong cách ở khổ vừa vẫn xuống hai hàng: cuộn ngang thì người dùng chuột khó tới các tên cuối.
+- **Kiểm tra:** 240 tổ hợp (6 dạng, 10 phong cách, 2 ngôn ngữ, 2 khổ) đo bằng máy, không chữ nào tràn khung. Xem bằng mắt trên Chrome và nhân Safari: 1280, 1210, 900, 390px, sáng và tối. Một AI khác soi ảnh như người dùng khó tính, 19 ý, sửa các ý đúng. `check.mjs` đạt 205 mục, tìm kiếm giữ 97% và 97%.
+- **Còn yếu:** Neumorphism tương phản thấp, nút chính và nút phụ gần giống nhau; đó là nhược điểm thật của phong cách này.
+- **Chưa kiểm:** iPhone thật.
+- **Việc còn lại:** chủ đề "Bộ giao diện dựng sẵn"; Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console.
+- **Đo:** không đo.
+
+## 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
+
+- **Yêu cầu:** chủ dự án hỏi vì sao chỉ có mẫu bán hàng và quản lý, rồi chốt làm thêm bốn dạng, mỗi dạng một ngành. PR 6 đã merge, trang thật đã khớp.
+- **Việc cho phiên mới:** thêm vào `SCREENS` bốn mẫu, để có 6 dạng × 10 phong cách:
+  - Trang giới thiệu sản phẩm: ứng dụng học ngoại ngữ (phần mở đầu, tính năng, bảng giá).
+  - Trò chuyện với AI: trợ lý AI (khung chat, ô nhập, lịch sử).
+  - Bài viết, blog: tạp chí du lịch (chữ dài, ảnh, mục lục).
+  - Ứng dụng cá nhân: theo dõi sức khoẻ (thẻ số liệu, mục tiêu, lịch).
+- **Quyết định:** dừng ở 6 dạng, nhiều hơn thì người xem bị ngợp. Giữ hai mẫu quán cà phê.
+- **Việc còn lại khác:** chủ đề "Bộ giao diện dựng sẵn"; thử trên iPhone thật; hai việc chỉ chủ dự án bấm được (Secret scanning, Search Console); các ý để sau ở mục bàn giao trước.
+- **Đo:** khởi động ~81k · đỉnh ~503k · compact 0 · cache 98.0% · chi phí quy đổi 2678k · ghi lại cache 0 lần (0 sau nghỉ, 0k) · subagent 10 lần (419k) · effort medium:80 · làm 49 phút · Giao việc: Sonnet 0, Haiku 0.
+- **Lưu ý cho AI tiếp theo:**
+  - Layout HTML is in `site/screens.js`, skins in `site/screens.css`. A skin is mostly `--x-*` variables, so a new screen built from the shared parts (`.sx-c`, `.sx-b`, `.sx-g`, `.sx-f`, `.sx-th`, `.sx-p`, `.sx-nav`, `.sx-side`) gets most of the look for free. Bento, Minimalism and Liquid Glass need their own layout rules per screen.
+  - Liquid Glass: glass only on bars and floating buttons, never on content cards (Apple HIG). Put something recognisable behind the glass or it reads as a plain gradient.
+  - `.pg-kinds` is a two-button switch. Six kinds will not fit beside the title or on a phone: redesign it, and keep it visibly different from the row of style names.
+  - `tools/screens.sh <kinds> [styles|all] [wide|phone] [vi|en]` prints one picture of every style. A skin rule that hits the wrong screen shows up there at once.
+  - Pseudo-elements inside `:is()` are ignored by browsers; write them outside.
+  - In WebKit, `takeSnapshot` does not draw `backdrop-filter`; capture the real window instead. Python's plain `http.server` drops files when four browsers load at once.
 
 ---
 
