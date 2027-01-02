@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Bàn giao, đợt 3 "Mới bắt đầu?"
 - 02/01/2027: Trang theo triệu chứng
 - 02/01/2027: Sửa câu mẫu để nhờ AI
 - 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
@@ -29,6 +30,21 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Bàn giao, đợt 3 "Mới bắt đầu?"
+
+- **Yêu cầu:** chủ dự án bảo bàn giao đợt 3 sang phiên mới. PR 15 tới PR 18 đã merge, trang thật đã khớp. Không có việc dở.
+- **Đợt 3:** một lối vào cho người mới, khoảng 20 mục có sẵn xếp theo hành trình: ý tưởng, làm, sửa, đưa lên mạng, giữ an toàn. Lý do: 275 mục và 18 chủ đề làm người mới ngợp, và ô tìm chỉ giúp người đã biết mình cần gì. Câu "nên dùng công cụ nào để bắt đầu" hiện ra Onboarding, lối vào này nên trả lời được.
+- **Chủ dự án đã quyết:** "sáu lớp" đứng đầu trang chủ. Push protection và thử trên iPhone đã xong, sitemap để từ từ: không nhắc lại. Lịch rà nội dung, ngày kiểm lần cuối, ảnh xem trước từng mục, tên miền riêng: để sau.
+- **Chưa làm, đã nói với chủ dự án:** mốc tìm kiếm 80% cho bộ câu kể chuyện hỏng chưa vào `CLAUDE.md` (bị chặn, chờ chủ dự án bảo). Xin câu thật từ người không biết lập trình. Trang theo tình huống và ví dụ trước/sau thì xem sau đợt 3.
+- **Đo:** khởi động ~81k · đỉnh ~417k · compact 0 · cache 98.1% · chi phí quy đổi 2422k · ghi lại cache 0 lần (0 sau nghỉ, 0k) · subagent 18 lần (514k) · effort medium:74 · làm 51 phút · Giao việc: Sonnet 1, Haiku 0, Opus kiểm chứng 2.
+- **Lưu ý cho AI tiếp theo:**
+  - Reuse the symptom list page: `signsHtml` inside the `/* dùng chung */` block of `app.js` is rendered by both the app and `tools/pages.mjs`. A new view needs: a container in `index.html`, `viewOf`, `pageOf`, `here`, `show`, `DEPTH`, the title in `route`, a `page()` call, a slug per language, and the slug check in `check.mjs`.
+  - Code in that block must not touch the DOM. In `pages.mjs` it runs inside its own function, because data files also declare names such as `row`.
+  - Home already has three rows above the topics. Adding a fourth makes it long: consider where a newcomer looks first, but keep the six layers on top unless the owner agrees.
+  - New text that teaches something needs a source and a checker who did not write it. Plain reordering of existing entries does not.
+  - Two fact-checkers running at once overwrote each other's downloads: give each its own temp folder.
+  - `git switch -c x origin/main` makes the branch track `main`; add `--no-track`.
 
 ## 02/01/2027: Trang theo triệu chứng
 
