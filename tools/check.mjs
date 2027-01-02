@@ -7,7 +7,7 @@ const plan = JSON.parse(read('tools/plan.json'));
 const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
 const groups = Object.keys(plan).filter(g => (!only || g === only) && existsSync(new URL(`../site/data/${g}.js`, import.meta.url)));
 assert.ok(groups.length === (only ? 1 : Object.keys(plan).length), `Thiếu tệp nhóm, mới có: ${groups.join(', ') || 'không có'}`);
-const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + ';return {SIGNS,signSlug,SIGNS_SLUG,GROUPS,LANGS,terms,find,buildRequest,waysOf,WAYS,isConcept,firstPicks,setLang:l=>LANG=l,slugOf}')();
+const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/start.js') + ';return {START,find,SIGNS,signSlug,SIGNS_SLUG,GROUPS,LANGS,terms,buildRequest,waysOf,WAYS,isConcept,firstPicks,setLang:l=>LANG=l,slugOf}')();
 const ids = new Set(Object.values(plan).flat()), errors = [];
 const need = (ok, msg) => ok || errors.push(msg);
 groups.forEach((g, i) => assert.deepEqual(kit.GROUPS[i].terms.map(t => t.id), plan[g], `${g}: thiếu hoặc sai thứ tự mục`));
@@ -38,10 +38,16 @@ for (const t of kit.terms()) {
   need(!/#[0-9a-f]{3,8}\b/i.test((t.css || '').replace(/#fff\b/g, '')) || t.rawColor, `${t.id}: css có màu cứng, dùng biến --d-* (hoặc đặt rawColor:true nếu mục nói về màu)`);
 }
 if (!only) for (const m of read('site/app.js').matchAll(/\['\.[^']+', '([a-z-]+)'\]/g)) need(ids.has(m[1]), `màn hình mẫu trỏ tới ${m[1]}`);
+// Trang Mới bắt đầu.
+if (!only) {
+  const S = kit.START, mine = S.path.flat();
+  need(mine.every(id => ids.has(id)) && new Set(mine).size === mine.length, 'START.path trỏ tới mục không có hoặc lặp');
+  for (const l of kit.LANGS) { kit.setLang(l); need(S[l].steps.length === S.path.length && S[l].pick.length === S.vi.pick.length && S[l].asks.length === S.vi.asks.length && !/—/.test(JSON.stringify(S[l])), `START.${l} lệch hoặc có dấu gạch dài`); for (const q of S[l].say) need(kit.find(q)[0] === S, `tìm "${q}" không ra trang Mới bắt đầu`); }
+}
 // Trang theo triệu chứng.
 if (!only) {
   const taken = new Set([...ids, ...slugs.flatMap(x => [...x]), 'sau-lop', 'tat-ca', 'trieu-chung']);
-  for (const x of [...kit.SIGNS.map(s => new Set([s.id, ...kit.LANGS.map(l => kit.signSlug(s, l))])), new Set(Object.values(kit.SIGNS_SLUG))]) for (const a of x) { need(/^[a-z0-9-]+$/.test(a) && !a.includes('-vs-') && !taken.has(a), `địa chỉ triệu chứng "${a}" trùng hoặc có ký tự lạ`); taken.add(a); }
+  for (const x of [...[kit.START, ...kit.SIGNS].map(s => new Set([s.id, ...kit.LANGS.map(l => kit.signSlug(s, l))])), new Set(Object.values(kit.SIGNS_SLUG))]) for (const a of x) { need(/^[a-z0-9-]+$/.test(a) && !a.includes('-vs-') && !taken.has(a), `địa chỉ triệu chứng "${a}" trùng hoặc có ký tự lạ`); taken.add(a); }
   for (const s of kit.SIGNS) {
     for (const l of kit.LANGS) {
       const tr = s[l]; kit.setLang(l);
@@ -54,7 +60,7 @@ if (!only) {
   }
 }
 if (process.argv.includes('--links')) {
-  const urls = [...new Set([...kit.terms(), ...kit.SIGNS].flatMap(t => t.src.map(s => s[1])))];
+  const urls = [...new Set([...kit.terms(), ...kit.SIGNS, kit.START].flatMap(t => t.src.map(s => s[1])))];
   for (let i = 0; i < urls.length; i += 12) await Promise.all(urls.slice(i, i + 12).map(async u => {
     try { const r = await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) }); if (!r.ok) errors.push(`link ${r.status} ${u}`); } catch (e) { errors.push(`link lỗi ${u} ${e.name}`); }
   }));

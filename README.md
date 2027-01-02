@@ -81,6 +81,7 @@ Vercel theo dõi `main` và tự đưa thư mục `site/` lên tại https://how
 - `site/data/*.js`: nội dung, mỗi nhóm một tệp. Sửa chữ thì sửa ở đây.
 - `site/app.js`, `style.css`: trang. `site/kit.js`, `demo.css`: tìm kiếm và bộ vẽ hình.
 - `site/signs.js`: 20 triệu chứng (trang trắng, bấm không ăn…), mỗi cái có nguyên nhân hay gặp và câu cho AI.
+- `site/start.js`: trang "Mới bắt đầu?", 21 mục có sẵn xếp theo năm chặng và đoạn chọn công cụ.
 - `site/vi/`, `site/en/`, `site/404.html`: trang chủ mỗi ngôn ngữ, trang báo sai địa chỉ và trang riêng của từng mục, ví dụ `/vi/modal/`, để Google và khung xem trước khi gửi link đọc được. Do `node tools/pages.mjs` tạo, không sửa tay.
 - `docs/DESIGN.md`: các quyết định thiết kế và lý do, đọc trước khi sửa giao diện.
 - `tools/HUONG-DAN.md`: quy cách viết một mục. `tools/KIEM-CHUNG.md`: quy trình kiểm chứng. Đưa hai tệp này cho AI khi muốn thêm mục.

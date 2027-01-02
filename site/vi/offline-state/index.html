@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/trang-thai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Trạng thái</a></p><h1 tabindex="-1">Offline state</h1><p>Khi bị mất mạng</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-offline-state"><div class="phone" style="left:70px;width:180px"><div class="row"><i class="av">L</i><b>Chị Lan</b><span class="push wf"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a14 14 0 0 1 18 0M6.5 13a9 9 0 0 1 11 0M10 17a3 3 0 0 1 4 0"/></svg><i class="cut t-show"></i></span></div><div class="t-move col" style="--dy:33px;gap:7px"><span class="bb">Còn áo cỡ M không?</span><span class="bb me">Dạ còn ạ</span><span class="st"><span class="mute small t-hide">Đã gửi</span><span class="small row t-show" style="gap:4px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Chờ mạng</span></span></div></div><div class="abs t-show" style="left:80px;right:80px;top:57px;--dy:-6px"><div class="bar2 sel">Mất mạng, sẽ gửi sau</div></div></div></div>
 <div class="pg-def"><p>Dòng báo mất kết nối, nói rõ việc nào vẫn làm được và việc nào phải chờ có mạng lại.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Những gì ứng dụng đã lưu sẵn trong máy thì vẫn xem được, còn những gì cần hỏi máy chủ thì đứng lại. Việc lưu sẵn này không tự có, phải dặn làm thêm: giữ dữ liệu cũ để xem, giữ việc bạn vừa làm rồi gửi khi có mạng. Có sóng wifi chưa chắc có internet, nên cách biết chắc hơn là xem yêu cầu gửi đi có thành công không.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Những gì ứng dụng đã lưu sẵn trong máy thì vẫn xem được, còn những gì cần hỏi server thì đứng lại. Việc lưu sẵn này không tự có, phải dặn làm thêm: giữ dữ liệu cũ để xem, giữ việc bạn vừa làm rồi gửi khi có mạng. Có sóng wifi chưa chắc có internet, nên cách biết chắc hơn là xem request gửi đi có thành công không.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Bỏ thư vào thùng khi bưu tá chưa tới. Thư vẫn nằm đó, có người đến là được gửi đi.</p></div></section>
 <section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng dùng khi di chuyển: nhắn tin, ghi chú, bán hàng, giao hàng.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Mất mạng mà im lặng. Người dùng tưởng đã lưu, đóng ứng dụng là mất hết.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/error-page/">Error page</a></b>: Error page do máy chủ trả lời. Mất mạng thì chưa tới được máy chủ. <a href="/vi/error-page-vs-offline-state/">So sánh với Offline state</a></p><p><b><a href="/vi/timeout-retry/">Timeout and retry</a></b>: Timeout là gửi đi rồi chờ quá lâu không thấy trả lời. <a href="/vi/offline-state-vs-timeout-retry/">So sánh với Offline state</a></p><p><b><a href="/vi/loading-spinner/">Loading spinner</a></b>: Loading spinner là đang chờ bình thường.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/error-page/">Error page</a></b>: Error page do server trả lời. Mất mạng thì chưa tới được server. <a href="/vi/error-page-vs-offline-state/">So sánh với Offline state</a></p><p><b><a href="/vi/timeout-retry/">Timeout and retry</a></b>: Timeout là gửi đi rồi chờ quá lâu không thấy trả lời. <a href="/vi/offline-state-vs-timeout-retry/">So sánh với Offline state</a></p><p><b><a href="/vi/loading-spinner/">Loading spinner</a></b>: Loading spinner là đang chờ bình thường.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Offline state (khi bị mất mạng).
 Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói nó nằm ở màn hình nào và đang sai gì, nên hỏi tôi trước khi làm.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/offline-ux-design-guidelines" target="_blank" rel="noopener">web.dev: Offline UX design guidelines</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Navigator/onLine" target="_blank" rel="noopener">MDN: Navigator.onLine</a></p></div></section>
@@ -78,6 +79,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

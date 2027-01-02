@@ -40,6 +40,7 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
@@ -48,7 +49,7 @@
 <div class="pg-def"><p>Danh sách những việc một hệ thống cho phép phần mềm khác nhờ làm, kèm cách hỏi và dạng câu trả lời.</p></div></div>
 <section class="pg-part"><h2>Bản chất</h2><div><p>Hai phần mềm không cần biết bên trong của nhau, chỉ cần theo đúng thoả thuận: gửi gì thì nhận lại gì. Trang của bạn gọi API của chính mình để lấy đơn hàng, hoặc gọi API của bên khác để tính phí giao, thu tiền, hỏi AI. Bên kia đổi thoả thuận hoặc ngừng chạy thì phần dựa vào nó có thể hỏng theo.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Thực đơn ở quán. Bạn gọi món có trong thực đơn, bếp làm rồi đưa ra, bạn không cần vào bếp.</p></div></section>
-<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi cần nối với dịch vụ khác, hoặc khi giao diện cần lấy dữ liệu từ máy chủ.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi cần nối với dịch vụ khác, hoặc khi giao diện cần lấy dữ liệu từ server.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để AI tự đoán tên lệnh của một API. Lệnh không có thật thì gọi sẽ lỗi, nên hãy đưa kèm trang tài liệu chính thức.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/http-request/">HTTP request</a></b>: HTTP request là một lần gọi. API là toàn bộ danh sách những lần gọi được phép. <a href="/vi/api-vs-http-request/">So sánh với API</a></p><p><b><a href="/vi/webhook/">Webhook</a></b>: Với API thì bạn hỏi mới có câu trả lời. Webhook thì bên kia tự báo cho bạn. <a href="/vi/api-vs-webhook/">So sánh với API</a></p><p><b><a href="/vi/api-key/">API key</a></b>: API key là chìa khoá để được dùng API.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về API (cửa để phần mềm gọi nhau).
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

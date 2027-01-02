@@ -1,7 +1,7 @@
 // node tools/search-eval.mjs [--miss]  — đo tìm kiếm bằng câu tả viết mù (tools/queries.json), rồi bằng câu kể chuyện hỏng (tools/queries-signs.json)
 import { readFileSync } from 'node:fs';
 const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
-const { find, terms, signs } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => { try { return read(`site/data/${g}.js`); } catch { return ''; } }).join('\n') + read('site/signs.js') + ';return {find,terms,signs}')();
+const { find, terms, signs } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => { try { return read(`site/data/${g}.js`); } catch { return ''; } }).join('\n') + read('site/signs.js') + read('site/start.js') + ';return {find,terms,signs}')();
 const have = new Set(terms().map(t => t.id)), q = JSON.parse(read('tools/queries.json'));
 for (const l of ['vi', 'en']) {
   let n = 0, top1 = 0, top4 = 0, top12 = 0;

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Leaked secret: Khoá bí mật bị lộ | HowtoVibe</title>
-<meta name="description" content="Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong mã đã đẩy lên kho công khai.">
+<meta name="description" content="Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong code đã push lên repository công khai.">
 <meta property="og:title" content="Leaked secret: Khoá bí mật bị lộ">
-<meta property="og:description" content="Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong mã đã đẩy lên kho công khai.">
+<meta property="og:description" content="Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong code đã push lên repository công khai.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,21 +40,22 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/an-toan/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Leaked secret</h1><p>Khoá bí mật bị lộ</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-leaked-secret"><span class="abs small mute" style="left:20px;top:20px">Lịch sử mã công khai</span><i class="abs spine"></i><div class="abs panel col cm" style="left:44px;top:40px"><b>Mới: xoá dòng khoá</b><span class="small mute">nhìn mã hiện tại không thấy</span></div><div class="abs panel sel col cm" style="left:44px;top:96px"><b>Cũ: thêm cấu hình</b><span class="row small"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/></svg><code>KEY-1234</code><span class="mute">vẫn đọc được</span></span></div><div class="abs panel fix t-show" style="left:20px;top:156px"><span class="good"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>Thu hồi KEY-1234, cấp khoá mới</div><i class="dot abs" style="top:54px"></i><i class="dot abs" style="top:110px"></i></div></div>
-<div class="pg-def"><p>Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong mã đã đẩy lên kho công khai.</p></div></div>
+<div class="pg-def"><p>Một chìa khoá, mật khẩu hoặc token nằm ở nơi người khác đọc được, thường là trong code đã push lên repository công khai.</p></div></div>
 <section class="pg-part"><h2>Bản chất</h2><div><p>Ai có khoá thì dùng được dịch vụ dưới tên bạn, tốn tiền của bạn hoặc đọc dữ liệu. Git giữ mọi phiên bản cũ, nên xoá dòng đó ở lần sửa sau thì khoá vẫn còn trong lịch sử. Việc đầu tiên là thu hồi khoá cũ và cấp khoá mới; khi khoá cũ đã chết thì bản nằm trong lịch sử không còn mở được gì.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Đánh rơi chìa nhà. Xoá tin nhắn có ảnh chụp chìa không giúp gì, phải thay ổ khoá.</p></div></section>
-<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi GitHub hoặc nhà cung cấp cảnh báo, hoá đơn tăng lạ, hoặc bạn thấy khoá trong mã, ảnh chụp, đoạn chat.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi GitHub hoặc nhà cung cấp cảnh báo, hoá đơn tăng lạ, hoặc bạn thấy khoá trong code, ảnh chụp, đoạn chat.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Chỉ xoá dòng rồi tưởng xong. Khoá cũ còn trong lịch sử, trong bản sao của người khác và vẫn dùng được cho đến khi bị thu hồi.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api-key/">API key</a></b>: API key là chiếc chìa. Leaked secret là sự cố chìa đã lọt ra ngoài.</p><p><b><a href="/vi/environment-variable/">Environment variable</a></b>: Biến môi trường là chỗ cất khoá ngoài mã, để phòng sự cố này.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api-key/">API key</a></b>: API key là chiếc chìa. Leaked secret là sự cố chìa đã lọt ra ngoài.</p><p><b><a href="/vi/environment-variable/">Environment variable</a></b>: Environment variable là chỗ cất khoá ngoài code, để phòng sự cố này.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa giúp tôi chuyện này: Leaked secret (khoá bí mật bị lộ).
 Mong muốn:
-- Thứ tự xử lý: thu hồi và cấp khoá mới trước, rồi mới dọn mã
-- Phòng lần sau: đưa khoá vào biến môi trường và chặn tệp .env khỏi git
+- Thứ tự xử lý: thu hồi và cấp khoá mới trước, rồi mới dọn code
+- Phòng lần sau: đưa khoá vào environment variable và chặn file .env khỏi git
 Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì và đụng tới những phần nào. Có nhiều cách thì nêu cách bạn khuyên và lý do. Chờ tôi đồng ý rồi mới làm.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository" target="_blank" rel="noopener">GitHub Docs: Removing sensitive data</a></p></div></section>
 <nav class="pg-turn"><a href="/vi/two-factor/"><small>← Mục trước</small>Two-factor authentication<span>Đăng nhập hai bước</span></a><a href="/vi/row-level-security/"><small>Mục tiếp theo →</small>Row-level security<span>Database tự lọc từng dòng</span></a></nav></article></div>
@@ -81,6 +82,7 @@ Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì 
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

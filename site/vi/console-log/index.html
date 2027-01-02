@@ -40,13 +40,14 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/lam-san-pham/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Console log</h1><p>Dòng ghi chú cho người làm</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-console-log"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="row" style="width:100%"><i class="img" style="width:40px;height:40px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></i><div class="col" style="gap:7px"><i class="ln" style="width:70px;"></i><i class="ln" style="width:46px;"></i></div><div class="row qty push"><span><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><b>2</b><span><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span></div></div></div></div><div class="abs con"><div class="row small tabs"><b>Console</b><span class="dim">Network</span></div><div class="t-show" style="--dy:8px"><div class="sel out"><div>số lượng: 2</div><div>đơn giá: 50</div><div>tổng: 52</div></div></div></div><svg class="ptr" style="left:268px;top:74px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
 <div class="pg-def"><p>Dòng chữ do code in ra ở một bảng riêng tên là Console. Người dùng bình thường không thấy trên trang.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Code chạy bên trong, mắt thường không biết nó đang cầm con số nào. Người viết chèn lệnh in ra giá trị tại một điểm, như soi đèn vào đúng chỗ đó. Với phần chạy trên trình duyệt, Console nằm trong công cụ dành cho nhà phát triển. Với phần chạy trên máy chủ, các dòng này hiện ở cửa sổ lệnh hoặc nhật ký của máy chủ.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Code chạy bên trong, mắt thường không biết nó đang cầm con số nào. Người viết chèn lệnh in ra giá trị tại một điểm, như soi đèn vào đúng chỗ đó. Với phần chạy trên trình duyệt, Console nằm trong công cụ dành cho nhà phát triển. Với phần chạy trên server, các dòng này hiện ở terminal hoặc log của server.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Thợ điện chạm bút thử vào từng đoạn dây để biết điện đi tới đâu thì mất.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Cần biết một giá trị lúc đang chạy, hoặc khi AI bảo &quot;mở Console rồi gửi tôi dòng báo lỗi&quot;.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>In cả mật khẩu hay thông tin khách ra Console. Bảng này ai dùng trình duyệt đó cũng mở được.</p></div></section>
@@ -80,6 +81,7 @@ Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đ
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

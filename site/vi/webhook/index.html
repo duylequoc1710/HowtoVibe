@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Webhook: Hệ thống khác tự báo tin | HowtoVibe</title>
-<meta name="description" content="Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới máy chủ của bạn.">
+<meta name="description" content="Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới server của bạn.">
 <meta property="og:title" content="Webhook: Hệ thống khác tự báo tin">
-<meta property="og:description" content="Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới máy chủ của bạn.">
+<meta property="og:description" content="Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới server của bạn.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/phia-sau/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Webhook</h1><p>Hệ thống khác tự báo tin</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-webhook"><div class="panel abs row bar1" style="top:12px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 10h18"/></svg><b>Cổng thanh toán</b><span class="push small t-show">Khách đã trả</span></div><i class="abs wire"></i><div class="abs t-move msg" style="--dy:32px"><div class="sel chip"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Báo tin: đơn 102 đã trả</div></div><div class="panel abs row bar1" style="top:144px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><b>Shop của bạn</b><span class="push st"><span class="pill t-hide">Chờ trả tiền</span><span class="pill dn t-show w1">Đã trả tiền</span></span></div></div></div>
-<div class="pg-def"><p>Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới máy chủ của bạn.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Bạn đưa trước cho họ một địa chỉ. Mỗi khi có việc, máy chủ của họ gọi vào địa chỉ đó kèm nội dung, nên bạn không phải hỏi đi hỏi lại. Địa chỉ này mở ra internet, ai biết cũng gửi được, nên phải kiểm tra chữ ký để chắc đúng là họ gửi.</p></div></section>
+<div class="pg-def"><p>Khi có chuyện xảy ra ở dịch vụ khác, như khách vừa trả tiền, dịch vụ đó tự gửi tin tới server của bạn.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Bạn đưa trước cho họ một địa chỉ. Mỗi khi có việc, server của họ gọi vào địa chỉ đó kèm nội dung, nên bạn không phải hỏi đi hỏi lại. Địa chỉ này mở ra internet, ai biết cũng gửi được, nên phải kiểm tra chữ ký để chắc đúng là họ gửi.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Để lại số điện thoại ở tiệm sửa xe. Xe xong họ gọi, bạn khỏi chạy qua hỏi mỗi giờ.</p></div></section>
-<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Thanh toán, vận đơn, biểu mẫu, hay bất cứ khi nào cần phản ứng với việc xảy ra ở nơi khác.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Thanh toán, vận đơn, form, hay bất cứ khi nào cần phản ứng với việc xảy ra ở nơi khác.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tin mọi tin gửi tới. Kẻ gian gửi tin giả &quot;đơn 102 đã trả tiền&quot; là bạn giao hàng miễn phí. Cùng một tin cũng có thể tới hai lần, nên phải nhận ra tin trùng.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api/">API</a></b>: API là bạn chủ động hỏi. Webhook là bên kia chủ động báo. <a href="/vi/api-vs-webhook/">So sánh với Webhook</a></p><p><b><a href="/vi/realtime/">Realtime</a></b>: Realtime đẩy tin tới màn hình. Webhook gửi tin tới máy chủ, có thể không ai nhìn thấy. <a href="/vi/realtime-vs-webhook/">So sánh với Webhook</a></p><p><b><a href="/vi/cron-job/">Cron job</a></b>: Cron job chạy theo giờ. Webhook chạy khi có việc xảy ra. <a href="/vi/webhook-vs-cron-job/">So sánh với Webhook</a></p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api/">API</a></b>: API là bạn chủ động hỏi. Webhook là bên kia chủ động báo. <a href="/vi/api-vs-webhook/">So sánh với Webhook</a></p><p><b><a href="/vi/realtime/">Realtime</a></b>: Realtime đẩy tin tới màn hình. Webhook gửi tin tới server, có thể không ai nhìn thấy. <a href="/vi/realtime-vs-webhook/">So sánh với Webhook</a></p><p><b><a href="/vi/cron-job/">Cron job</a></b>: Cron job chạy theo giờ. Webhook chạy khi có việc xảy ra. <a href="/vi/webhook-vs-cron-job/">So sánh với Webhook</a></p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Làm giúp tôi: Webhook (hệ thống khác tự báo tin).
 Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì và đụng tới những phần nào. Có nhiều cách thì nêu cách bạn khuyên và lý do. Chờ tôi đồng ý rồi mới làm.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://docs.github.com/en/webhooks/about-webhooks" target="_blank" rel="noopener">GitHub Docs: About webhooks</a><a href="https://docs.stripe.com/webhooks" target="_blank" rel="noopener">Stripe Docs: Webhooks</a></p></div></section>
@@ -78,6 +79,7 @@ Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì 
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/voi-ai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Làm việc với AI</a></p><h1 tabindex="-1">Subagent</h1><p>AI phụ làm một việc riêng</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-subagent"><span class="abs small mute" style="left:16px;top:16px">AI chính</span><div class="abs panel col smain" style="left:16px;top:36px"><i class="ln" style="width:70%;"></i><i class="ln" style="width:90%;"></i><span class="sask">Tìm chỗ tính phí</span><span class="sback t-show w1">Ở file cart.js</span></div><span class="abs small mute" style="left:196px;top:16px">AI phụ</span><div class="abs sel shelp" style="left:196px;top:38px"><i class="ln t-show s0" style="width:88px"></i><i class="ln t-show s1" style="width:70px"></i><i class="ln t-show s2" style="width:84px"></i><i class="ln t-show s3" style="width:60px"></i><i class="ln t-show s0" style="width:86px"></i><i class="ln t-show s1" style="width:76px"></i><i class="ln t-show s2" style="width:66px"></i><i class="ln t-show s3" style="width:80px"></i><span class="small mute">đọc 40 file</span></div><div class="abs mute" style="left:160px;top:78px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs mute t-show w1" style="left:160px;top:124px;--dx:10px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div></div></div>
 <div class="pg-def"><p>AI chính giao một phần việc cho một AI phụ. AI phụ làm trong khung riêng của nó rồi gửi về bản tóm tắt.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Đọc hàng loạt file hay log sẽ lấp đầy khung nhìn của cuộc trò chuyện chính. AI phụ có context window riêng và thường không thấy lịch sử trò chuyện, chỉ biết lời giao việc. Chỉ kết quả cuối quay về, nhưng lượng xử lý của nó vẫn tính vào chi phí hay hạn mức của bạn.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Đọc hàng loạt file hay log sẽ lấp đầy context window của cuộc trò chuyện chính. AI phụ có context window riêng và thường không thấy lịch sử trò chuyện, chỉ biết lời giao việc. Chỉ kết quả cuối quay về, nhưng lượng xử lý của nó vẫn tính vào chi phí hay hạn mức của bạn.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Trưởng nhóm nhờ thực tập sinh lục cả tủ hồ sơ rồi báo lại ba dòng. Bàn trưởng nhóm không bị ngập giấy.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Tìm kiếm rộng, đọc log dài, hoặc rà lại bằng một &quot;cặp mắt&quot; chưa biết bạn đã nghĩ gì.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Giao việc cụt lủn. AI phụ không biết những gì đã bàn trước đó nên dễ làm lạc đề.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/ai-agent/">AI agent</a></b>: Subagent cũng là agent, khác ở chỗ được agent chính giao việc và chỉ báo lại cho nó. <a href="/vi/ai-agent-vs-subagent/">So sánh với Subagent</a></p><p><b><a href="/vi/context-window/">Context window</a></b>: Context window là sức chứa. Subagent là cách dùng thêm một khung chứa khác.</p><p><b><a href="/vi/branch/">Branch</a></b>: Branch tách mã thành nhánh riêng. Subagent tách việc suy nghĩ ra khung riêng.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/ai-agent/">AI agent</a></b>: Subagent cũng là agent, khác ở chỗ được agent chính giao việc và chỉ báo lại cho nó. <a href="/vi/ai-agent-vs-subagent/">So sánh với Subagent</a></p><p><b><a href="/vi/context-window/">Context window</a></b>: Context window là sức chứa. Subagent là cách dùng thêm một khung chứa khác.</p><p><b><a href="/vi/branch/">Branch</a></b>: Branch tách code thành branch riêng. Subagent tách việc suy nghĩ ra khung riêng.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Từ giờ, khi làm dự án này, làm theo cách sau về Subagent (AI phụ làm một việc riêng):
 - Lời giao gồm: mục tiêu, file cần đọc và thế nào là xong
 - Trả về: tóm tắt ngắn, kèm chỗ chưa chắc
@@ -80,6 +81,7 @@ Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đ
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

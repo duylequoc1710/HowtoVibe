@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>MCP (Model Context Protocol): Ổ cắm chung cho công cụ AI | HowtoVibe</title>
-<meta name="description" content="Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, cơ sở dữ liệu.">
+<meta name="description" content="Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, database.">
 <meta property="og:title" content="MCP (Model Context Protocol): Ổ cắm chung cho công cụ AI">
-<meta property="og:description" content="Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, cơ sở dữ liệu.">
+<meta property="og:description" content="Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, database.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/voi-ai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Làm việc với AI</a></p><h1 tabindex="-1">MCP (Model Context Protocol)</h1><p>Ổ cắm chung cho công cụ AI</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-mcp"><div class="abs xapp" style="left:14px;top:62px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><b>Ứng dụng AI</b></div><i class="abs xw" style="left:94px;top:99px;width:24px"></i><div class="abs sel xhub" style="left:118px;top:30px"><b>MCP</b></div><i class="abs xw" style="left:162px;top:46px;width:48px"></i><i class="abs xpin t-show x0" style="left:162px;top:40px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:30px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 11h16M8 3v5M16 3v5"/></svg>Lịch</div><i class="abs xw" style="left:162px;top:100px;width:48px"></i><i class="abs xpin t-show x1" style="left:162px;top:94px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:84px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>File</div><i class="abs xw" style="left:162px;top:154px;width:48px"></i><i class="abs xpin t-show x2" style="left:162px;top:148px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:138px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Dữ liệu</div></div></div>
-<div class="pg-def"><p>Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, cơ sở dữ liệu.</p></div></div>
+<div class="pg-def"><p>Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, database.</p></div></div>
 <section class="pg-part"><h2>Bản chất</h2><div><p>Không có chuẩn thì mỗi ứng dụng AI phải viết riêng cách nối với từng dịch vụ. Với MCP, bên cung cấp công cụ làm một &quot;MCP server&quot; theo chuẩn, các ứng dụng AI hỗ trợ MCP có thể dùng lại. Server là một chương trình thật, có thể đọc dữ liệu và chạy lệnh, nên chỉ cài thứ bạn tin.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Cổng USB-C: một kiểu cắm cho nhiều thiết bị, khỏi mỗi máy một loại dây.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi muốn AI đọc thẳng dữ liệu hay thao tác trong công cụ bạn đang dùng.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Cài MCP server lạ thấy trên mạng cho nhanh. Server chạy trên máy bạn mà không bị giới hạn riêng thì có thể có quyền ngang với ứng dụng AI đang mở nó: đọc file, chạy lệnh.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api/">API</a></b>: API là cửa riêng của từng dịch vụ. MCP là cách chung để ứng dụng AI tìm và dùng những cửa đó.</p><p><b><a href="/vi/tool-use/">Tool use</a></b>: Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào. <a href="/vi/tool-use-vs-mcp/">So sánh với MCP (Model Context Protocol)</a></p><p><b><a href="/vi/dependency/">Dependency</a></b>: Dependency là mã người khác viết nằm trong sản phẩm của bạn. MCP server là thứ nối vào công cụ AI.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api/">API</a></b>: API là cửa riêng của từng dịch vụ. MCP là cách chung để ứng dụng AI tìm và dùng những cửa đó.</p><p><b><a href="/vi/tool-use/">Tool use</a></b>: Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào. <a href="/vi/tool-use-vs-mcp/">So sánh với MCP (Model Context Protocol)</a></p><p><b><a href="/vi/dependency/">Dependency</a></b>: Dependency là code người khác viết nằm trong sản phẩm của bạn. MCP server là thứ nối vào công cụ AI.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Làm giúp tôi: MCP (Model Context Protocol) (ổ cắm chung cho công cụ AI).
 Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì và đụng tới những phần nào. Có nhiều cách thì nêu cách bạn khuyên và lý do. Chờ tôi đồng ý rồi mới làm.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">Model Context Protocol: Introduction</a><a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" target="_blank" rel="noopener">Model Context Protocol: Security best practices</a></p></div></section>
@@ -78,6 +79,7 @@ Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì 
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

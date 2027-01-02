@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Material UI: Bộ làm sẵn theo kiểu Google | HowtoVibe</title>
-<meta name="description" content="Bộ nút, ô nhập, hộp thoại dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.">
+<meta name="description" content="Bộ nút, ô nhập, modal dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.">
 <meta property="og:title" content="Material UI: Bộ làm sẵn theo kiểu Google">
-<meta property="og:description" content="Bộ nút, ô nhập, hộp thoại dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.">
+<meta property="og:description" content="Bộ nút, ô nhập, modal dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -41,17 +41,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/bo-dung-san/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bộ giao diện dựng sẵn</a></p><h1 tabindex="-1">Material UI</h1><p>Bộ làm sẵn theo kiểu Google</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-material-ui"><div class="abs st"><div class="fm mu sel"><span class="of"><small>Tên của bạn</small>Lan</span><span class="ro"><i class="tg"></i>Nhận tin mới</span><span class="bt">ĐĂNG KÝ<i class="rp"></i></span></div></div><svg class="ptr" style="left:150px;top:142px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
-<div class="pg-def"><p>Bộ nút, ô nhập, hộp thoại dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Material Design là bản hướng dẫn thiết kế của Google, còn Material UI là bộ linh kiện làm theo bản hướng dẫn đó, do một nhóm khác viết. Nó có sẵn rất nhiều món và một chỗ chung gọi là theme để đổi màu, phông chữ cho cả bộ. Hiện nó vẫn theo Material Design đời 2, nên trông khác các ứng dụng Google mới.</p></div></section>
+<div class="pg-def"><p>Bộ nút, ô nhập, modal dành cho React, trông giống các ứng dụng của Google: nút có bóng, nhãn nằm trên viền ô nhập, bấm vào có gợn lan ra.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Material Design là bản hướng dẫn thiết kế của Google, còn Material UI là bộ linh kiện làm theo bản hướng dẫn đó, do một nhóm khác viết. Nó có sẵn rất nhiều món và một chỗ chung gọi là theme để đổi màu, font cho cả bộ. Hiện nó vẫn theo Material Design đời 2, nên trông khác các ứng dụng Google mới.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Google đăng công thức nấu ăn, còn Material UI là hộp đồ ăn nấu sẵn theo công thức đó.</p></div></section>
-<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng làm bằng React có nhiều biểu mẫu, bảng và hộp thoại, cần đủ món ngay từ đầu.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng làm bằng React có nhiều form, bảng và modal, cần đủ món ngay từ đầu.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Chỉnh đè từng nút một cho khác kiểu Google. Càng về sau càng nhiều chỗ vá, nâng bản mới dễ vỡ. Nên đổi ở theme.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/material-design/">Material Design</a></b>: Material Design là bản hướng dẫn, áp dụng được cho mọi nền tảng. Material UI là bộ mã cho React làm theo nó.</p><p><b><a href="/vi/ant-design/">Ant Design</a></b>: Ant Design cũng là bộ đầy đủ cho React, nhưng có kiểu riêng, hướng tới phần mềm doanh nghiệp. <a href="/vi/material-ui-vs-ant-design/">So sánh với Material UI</a></p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/material-design/">Material Design</a></b>: Material Design là bản hướng dẫn, áp dụng được cho mọi nền tảng. Material UI là bộ code cho React làm theo nó.</p><p><b><a href="/vi/ant-design/">Ant Design</a></b>: Ant Design cũng là bộ đầy đủ cho React, nhưng có kiểu riêng, hướng tới phần mềm doanh nghiệp. <a href="/vi/material-ui-vs-ant-design/">So sánh với Material UI</a></p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Dựng giao diện bằng Material UI (bộ làm sẵn theo kiểu Google).
 Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://mui.com/material-ui/getting-started/" target="_blank" rel="noopener">Material UI: Overview</a><a href="https://mui.com/material-ui/customization/theming/" target="_blank" rel="noopener">Material UI: Theming</a></p></div></section>
@@ -79,6 +80,7 @@ Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã c�
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

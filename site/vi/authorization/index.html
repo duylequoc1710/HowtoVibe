@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/phia-sau/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Authorization</h1><p>Kiểm tra bạn được làm gì</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-authorization"><i class="abs floor"></i><b class="abs lb" style="left:58px">Đơn hàng</b><div class="abs door open" style="left:64px"><i class="leaf"></i><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></div><b class="abs lb" style="left:201px">Bảng lương</b><div class="abs door sel shut" style="left:207px"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="small">Chỉ chủ shop</span><i class="knob"></i></div><div class="abs t-move" style="left:0;top:126px;--dx:130px"><div class="vis"><i class="av big">L</i><i class="no t-show w1"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></i></div><span class="small nm">Lan, nhân viên</span></div></div></div>
 <div class="pg-def"><p>Luật quyết định ai được xem, sửa, xoá thứ gì. Nhân viên xem được đơn hàng, còn bảng lương chỉ chủ shop mở được.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Biết bạn là ai rồi, máy chủ vẫn phải xét quyền ở từng yêu cầu: người này có được làm việc này, với đúng món dữ liệu này không. Việc xét phải nằm ở máy chủ. Ẩn nút trên màn hình không phải là phân quyền, vì người ta vẫn gửi được yêu cầu thẳng tới máy chủ mà không cần nút.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Biết bạn là ai rồi, server vẫn phải xét quyền ở từng request: người này có được làm việc này, với đúng món dữ liệu này không. Việc xét phải nằm ở server. Ẩn nút trên màn hình không phải là authorization, vì người ta vẫn gửi được request thẳng tới server mà không cần nút.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Thẻ nhân viên cho bạn qua cổng công ty, nhưng quẹt vào cửa phòng kế toán thì cửa không mở.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi có từ hai loại người dùng trở lên, hoặc mỗi khách chỉ được xem đồ của chính mình.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Bảo AI &quot;ẩn nút xoá với nhân viên&quot; rồi coi là xong. Hoặc chỉ cần đổi số 102 thành 103 trên địa chỉ là xem được đơn của người khác.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/authentication/">Authentication</a></b>: Authentication xác minh bạn là ai. Authorization xét bạn được làm gì. <a href="/vi/authentication-vs-authorization/">So sánh với Authorization</a></p><p><b><a href="/vi/permission-request/">Permission request</a></b>: Permission request là ứng dụng xin bạn cho dùng camera, vị trí. Ở đây thì ngược lại, hệ thống xét quyền của bạn. <a href="/vi/permission-request-vs-authorization/">So sánh với Authorization</a></p><p><b><a href="/vi/disabled/">Disabled</a></b>: Disabled chỉ làm nút không bấm được trên màn hình, không ngăn được yêu cầu gửi thẳng tới máy chủ.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/authentication/">Authentication</a></b>: Authentication xác minh bạn là ai. Authorization xét bạn được làm gì. <a href="/vi/authentication-vs-authorization/">So sánh với Authorization</a></p><p><b><a href="/vi/permission-request/">Permission request</a></b>: Permission request là ứng dụng xin bạn cho dùng camera, vị trí. Ở đây thì ngược lại, hệ thống xét quyền của bạn. <a href="/vi/permission-request-vs-authorization/">So sánh với Authorization</a></p><p><b><a href="/vi/disabled/">Disabled</a></b>: Disabled chỉ làm nút không bấm được trên màn hình, không ngăn được request gửi thẳng tới server.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về Authorization (kiểm tra bạn được làm gì).
 Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP: Authorization Cheat Sheet</a><a href="https://top10.owasp.org/2025/A01_2025-Broken_Access_Control" target="_blank" rel="noopener">OWASP Top 10: Broken Access Control</a></p></div></section>
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

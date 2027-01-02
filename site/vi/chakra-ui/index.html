@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Chakra UI: Chỉnh kiểu ngay trên từng món | HowtoVibe</title>
-<meta name="description" content="Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả nền sáng lẫn nền tối. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.">
+<meta name="description" content="Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả light mode và dark mode. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.">
 <meta property="og:title" content="Chakra UI: Chỉnh kiểu ngay trên từng món">
-<meta property="og:description" content="Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả nền sáng lẫn nền tối. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.">
+<meta property="og:description" content="Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả light mode và dark mode. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -41,16 +41,17 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/bo-dung-san/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bộ giao diện dựng sẵn</a></p><h1 tabindex="-1">Chakra UI</h1><p>Chỉnh kiểu ngay trên từng món</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-chakra-ui"><div class="abs cb"><span class="cd">&lt;Button</span><div class="ln2 sel"><span class="cd">size="<b>lg</b>"</span><span class="cd">colorPalette="<b>teal</b>"</span></div><span class="cd">&gt;Đặt bàn&lt;/Button&gt;</span></div><div class="abs rs"><span class="bt t-hide s1">Đặt bàn</span><span class="bt t-show s2">Đặt bàn</span></div></div></div>
-<div class="pg-def"><p>Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả nền sáng lẫn nền tối. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.</p></div></div>
+<div class="pg-def"><p>Bộ linh kiện cho React, dáng bo tròn nhẹ, có cả light mode và dark mode. Muốn đổi cỡ hay màu thì ghi thẳng vào món đó.</p></div></div>
 <section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi món nhận kiểu dáng qua các &quot;nút vặn&quot; có tên gần với lời nói, như cỡ &quot;lg&quot;, bảng màu &quot;teal&quot;. Khi dùng các tên có sẵn đó, giá trị lấy từ một bảng chung, nên dù chỉnh từng chỗ, cả trang vẫn cùng một hệ màu và khoảng cách.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Gọi trà sữa: chọn cỡ, chọn độ ngọt theo thực đơn có sẵn, quán pha đúng như vậy.</p></div></section>
-<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng React cần dựng nhanh, kiểu dáng thân thiện, và người sửa muốn đọc mã là hiểu ngay.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Làm theo hướng dẫn của bản cũ. Cách viết ở bản 3 khác nhiều so với bản 2, AI dễ trộn hai bản và mã báo lỗi. Nói rõ dự án dùng bản nào.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng React cần dựng nhanh, kiểu dáng thân thiện, và người sửa muốn đọc code là hiểu ngay.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Làm theo hướng dẫn của bản cũ. Cách viết ở bản 3 khác nhiều so với bản 2, AI dễ trộn hai bản và code báo lỗi. Nói rõ dự án dùng bản nào.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/tailwind-css/">Tailwind CSS</a></b>: Tailwind ghi kiểu dáng bằng chuỗi tên và không kèm món nào. Chakra có sẵn món, kiểu dáng ghi thành từng thuộc tính.</p><p><b><a href="/vi/material-ui/">Material UI</a></b>: Material UI mang dáng Google rõ rệt. Chakra trung tính hơn.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Dựng giao diện bằng Chakra UI (chỉnh kiểu ngay trên từng món).
 Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.</output></div></section>
@@ -79,6 +80,7 @@ Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã c�
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

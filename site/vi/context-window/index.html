@@ -40,13 +40,14 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/lam-san-pham/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cách làm ra sản phẩm</a></p><h1 tabindex="-1">Context window</h1><p>Tầm nhìn của AI</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-context-window"><div class="abs" style="left:104px;top:56px"><div class="sel view"></div></div><div class="abs t-move" style="left:112px;top:64px;--dy:-41px"><div class="msgs"><span class="m me old">Tiệm mình tên Mây</span><span class="m me">Làm trang giỏ hàng</span><span class="m me">Tên tiệm là gì?</span><span class="m t-show">Tôi không thấy tên tiệm</span></div></div><div class="abs small mute t-show lb" style="top:21px">Đã ra khỏi tầm nhìn</div><div class="abs lb" style="top:92px"><b>AI đang nhìn thấy</b></div></div></div>
 <div class="pg-def"><p>Lượng chữ tối đa AI nhìn được cùng một lúc khi trả lời: lời bạn, lời nó, file, ảnh, chỉ dẫn mà công cụ tự thêm và cả câu trả lời đang viết.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi lần trả lời, AI chỉ dựa vào phần nằm trong khung nhìn này, đo bằng token, và mỗi model có giới hạn riêng. Trò chuyện càng dài khung càng đầy. Lúc đầy, tuỳ công cụ mà tin cũ nhất bị bỏ ra, phần cũ bị tóm tắt lại, câu trả lời bị cắt ngang, hoặc báo là quá dài.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi lần trả lời, AI chỉ dựa vào phần nằm trong context window này, đo bằng token, và mỗi model có giới hạn riêng. Trò chuyện càng dài khung càng đầy. Lúc đầy, tuỳ công cụ mà tin cũ nhất bị bỏ ra, phần cũ bị tóm tắt lại, câu trả lời bị cắt ngang, hoặc báo là quá dài.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Mặt bàn làm việc có hạn: đặt thêm giấy mới thì phải cất bớt giấy cũ, mà giấy đã cất thì không nhìn thấy nữa.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Trò chuyện đã lâu, AI bắt đầu quên điều bạn dặn lúc đầu hoặc làm trái ý đã chốt.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Dán cả dự án vào cho chắc. Nhiều hơn chưa chắc tốt hơn: khi quá nhiều chữ, AI dễ bỏ sót đúng chỗ quan trọng.</p></div></section>
@@ -81,6 +82,7 @@ Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đ
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -35,7 +35,7 @@ For people who say "it is broken" and do not know a name yet. One object per sym
 - `say` 12 or more phrases an annoyed shop owner would type. Do not read `tools/queries-signs.json`.
 
 ## Voice
-Vietnamese: natural, everyday, the way a patient colleague talks; keep English terms when Vietnamese developers do (commit, deploy, token), explain them. Not a word-for-word translation of the English, and no stiff textbook phrasing. English: plain and equally natural. No em dashes, no emoji, no exclamation marks, no "không chỉ... mà còn", no hype. State numbers only if a source supports them or they are clearly a suggestion ("khoảng 0,3 giây").
+Vietnamese: natural, everyday, the way a patient colleague talks; keep English technical terms (owner's rule): server, file, icon, form, modal, branch, merge, request, database, code, font, environment variable, not máy chủ, tệp, biểu tượng, hộp thoại, nhánh. Everyday Vietnamese is for explaining: the short `title` gloss, `like`, the phrases in `say`, a symptom's `name` and `def`, or a gloss in brackets where a word first matters. Not a word-for-word translation of the English, and no stiff textbook phrasing. English: plain and equally natural. No em dashes, no emoji, no exclamation marks, no "không chỉ... mà còn", no hype. State numbers only if a source supports them or they are clearly a suggestion ("khoảng 0,3 giây").
 
 ## Drawing (`demo`)
 A 320x200 canvas showing a believable miniature interface, monochrome. The blue selection frame is the only colour and marks exactly the thing the term names: add class `sel` to that element (not on an element with overflow hidden; wrap it). One or two `.sel` per drawing, all parts of a frame inside the canvas (it extends 5px outwards).

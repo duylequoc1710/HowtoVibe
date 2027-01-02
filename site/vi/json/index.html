@@ -40,16 +40,17 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/phia-sau/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">JSON</h1><p>Dữ liệu viết thành chữ</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-json"><div class="abs sel code" style="left:18px;top:44px"><span>{</span><span class="in">"ten": <b>"Áo len"</b>,</span><span class="in">"gia": <b>199000</b>,</span><span class="in">"con": <b>3</b></span><span>}</span></div><div class="abs mute" style="left:182px;top:92px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel col" style="left:210px;top:28px;width:92px;height:144px"><div class="img" style="height:54px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b class="t-show">Áo len</b><span class="t-show w1">199.000đ</span><span class="small mute t-show w2">Còn 3 cái</span></div></div></div>
 <div class="pg-def"><p>Đoạn chữ có ngoặc nhọn, ghi dữ liệu theo từng cặp tên và giá trị, ví dụ &quot;gia&quot;: 199000.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Các phần mềm viết bằng ngôn ngữ khác nhau cần một cách ghi chung để đưa dữ liệu qua lại. JSON chỉ là chữ thuần nên gửi qua mạng hay lưu thành tệp đều được, bên nhận đọc rồi vẽ thành giao diện. Đổi lại, cú pháp rất chặt: tên phải nằm trong ngoặc kép, dư một dấu phẩy là máy không đọc được.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Các phần mềm viết bằng ngôn ngữ khác nhau cần một cách ghi chung để đưa dữ liệu qua lại. JSON chỉ là chữ thuần nên gửi qua mạng hay lưu thành file đều được, bên nhận đọc rồi vẽ thành giao diện. Đổi lại, cú pháp rất chặt: tên phải nằm trong ngoặc kép, dư một dấu phẩy là máy không đọc được.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Phiếu nhập kho in sẵn từng ô: tên, giá, số lượng. Ai cầm phiếu cũng hiểu giống nhau.</p></div></section>
-<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi xem dữ liệu máy chủ trả về, tệp cài đặt, hoặc khi nhờ AI xuất kết quả cho phần mềm khác đọc.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Đổi tên một mục ở máy chủ mà quên giao diện. Trang đi tìm tên cũ, không thấy nên bỏ trống hoặc hiện &quot;undefined&quot;.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi xem dữ liệu server trả về, file cài đặt, hoặc khi nhờ AI xuất kết quả cho phần mềm khác đọc.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Đổi tên một mục ở server mà quên giao diện. Trang đi tìm tên cũ, không thấy nên bỏ trống hoặc hiện &quot;undefined&quot;.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/database/">Database</a></b>: Database là nơi cất dữ liệu lâu dài. JSON là cách viết dữ liệu ra để gửi đi.</p><p><b><a href="/vi/api/">API</a></b>: API là cửa để hỏi. JSON thường là dạng của câu trả lời.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Từ giờ, khi làm dự án này, làm theo cách sau về JSON (dữ liệu viết thành chữ):
 - Mục không có dữ liệu: ghi null và vẫn giữ tên mục
@@ -80,6 +81,7 @@ Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đ
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

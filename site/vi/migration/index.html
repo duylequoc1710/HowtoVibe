@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Database migration: Sổ ghi thay đổi database | HowtoVibe</title>
-<meta name="description" content="Một tệp ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các tệp này chạy lần lượt theo thứ tự.">
+<meta name="description" content="Một file ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các file này chạy lần lượt theo thứ tự.">
 <meta property="og:title" content="Database migration: Sổ ghi thay đổi database">
-<meta property="og:description" content="Một tệp ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các tệp này chạy lần lượt theo thứ tự.">
+<meta property="og:description" content="Một file ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các file này chạy lần lượt theo thứ tự.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/an-toan/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Database migration</h1><p>Sổ ghi thay đổi database</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-migration"><span class="abs small mute" style="left:20px;top:20px">Bảng đơn hàng</span><div class="abs tbl" style="left:20px;top:38px"><b>Mã</b><b>Khách</b><b class="t-show w1 nc">Ghi chú</b><span>101</span><span>An</span><span class="t-show w1 nc">gói quà</span><span>102</span><span>Bình</span><span class="t-show w1 nc"></span></div><div class="abs panel sel col logb" style="left:20px;top:122px"><div class="row"><span class="pill">001</span>Tạo bảng đơn hàng<span class="push"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="row t-show"><span class="pill">002</span>Thêm cột ghi chú<span class="push"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div></div></div></div>
-<div class="pg-def"><p>Một tệp ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các tệp này chạy lần lượt theo thứ tự.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Database ở máy thử và database thật phải có cùng cấu trúc. Nếu sửa tay trên bảng thật, không ai nhớ đã đổi gì và mã mới dễ gặp cột không tồn tại. Ghi mỗi thay đổi thành tệp thì nơi nào cũng chạy lại được đúng từng bước, và hệ thống nhớ bước nào đã chạy.</p></div></section>
+<div class="pg-def"><p>Một file ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các file này chạy lần lượt theo thứ tự.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Database ở máy thử và database thật phải có cùng cấu trúc. Nếu sửa tay trên bảng thật, không ai nhớ đã đổi gì và code mới dễ gặp cột không tồn tại. Ghi mỗi thay đổi thành file thì nơi nào cũng chạy lại được đúng từng bước, và hệ thống nhớ bước nào đã chạy.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Sổ ghi từng lần sửa nhà. Đội khác cầm sổ làm theo đúng thứ tự thì ra căn nhà giống hệt, ít nhất là phần khung.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Mỗi khi thêm tính năng cần lưu thêm thông tin, ví dụ thêm ghi chú cho đơn hàng.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để AI xoá hoặc đổi tên cột trên database thật mà chưa sao lưu. Có công cụ đổi tên bằng cách xoá cột cũ rồi tạo cột mới trống, nên dữ liệu có thể mất hẳn, và quay mã về bản cũ không lấy lại được.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/backup/">Backup</a></b>: Backup chép lại dữ liệu. Migration ghi lại cách đổi cấu trúc, không phải bản sao. <a href="/vi/backup-vs-migration/">So sánh với Database migration</a></p><p><b><a href="/vi/commit/">Commit</a></b>: Commit lưu thay đổi của mã. Migration phải được chạy thì database mới đổi.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để AI xoá hoặc đổi tên cột trên database thật mà chưa backup. Có công cụ đổi tên bằng cách xoá cột cũ rồi tạo cột mới trống, nên dữ liệu có thể mất hẳn, và quay code về bản cũ không lấy lại được.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/backup/">Backup</a></b>: Backup chép lại dữ liệu. Migration ghi lại cách đổi cấu trúc, không phải bản sao. <a href="/vi/backup-vs-migration/">So sánh với Database migration</a></p><p><b><a href="/vi/commit/">Commit</a></b>: Commit lưu thay đổi của code. Migration phải được chạy thì database mới đổi.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về Database migration (sổ ghi thay đổi database).
 Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://supabase.com/docs/guides/deployment/database-migrations" target="_blank" rel="noopener">Supabase Docs: Database migrations</a><a href="https://www.prisma.io/docs/orm/v7/prisma-migrate/understanding-prisma-migrate/mental-model" target="_blank" rel="noopener">Prisma Docs: Prisma Migrate mental model</a></p></div></section>
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

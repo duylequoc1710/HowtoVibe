@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Tailwind CSS: Ghép kiểu dáng từ nhiều tên ngắn | HowtoVibe</title>
-<meta name="description" content="Cách viết kiểu dáng ngay trong mã của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn mã thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.">
+<meta name="description" content="Cách viết kiểu dáng ngay trong code của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn code thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.">
 <meta property="og:title" content="Tailwind CSS: Ghép kiểu dáng từ nhiều tên ngắn">
-<meta property="og:description" content="Cách viết kiểu dáng ngay trong mã của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn mã thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.">
+<meta property="og:description" content="Cách viết kiểu dáng ngay trong code của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn code thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,13 +40,14 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/bo-dung-san/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bộ giao diện dựng sẵn</a></p><h1 tabindex="-1">Tailwind CSS</h1><p>Ghép kiểu dáng từ nhiều tên ngắn</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-tailwind-css"><div class="abs ls sel"><div><span class="cd">bg-black</span><small>nền đen</small></div><div><span class="cd">text-white</span><small>chữ trắng</small></div><div><span class="cd">px-4</span><small>đệm hai bên</small></div><div><span class="cd">rounded-lg</span><small>bo góc</small></div></div><div class="abs rs"><span class="bx v1">Mua</span><span class="bx v2">Mua</span><span class="bx v3">Mua</span><span class="bx v4">Mua</span></div></div></div>
-<div class="pg-def"><p>Cách viết kiểu dáng ngay trong mã của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn mã thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi tên chỉ làm một việc nhỏ: một tên cho màu nền, một tên cho góc bo, một tên cho khoảng đệm. Ghép vài tên lại thì thành cái nút, nên sửa ở đâu chỉ đổi ở đó. Công cụ quét mã, thấy tên nào được dùng thì mới tạo kiểu dáng cho tên đó, nhờ vậy tệp tải về gọn.</p></div></section>
+<div class="pg-def"><p>Cách viết kiểu dáng ngay trong code của trang bằng một chuỗi tên ngắn, như &quot;bg-blue-600 rounded-lg px-4&quot;. Nhìn code thấy rất dài, còn trang thì không có kiểu riêng nào để nhận ra.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi tên chỉ làm một việc nhỏ: một tên cho màu nền, một tên cho góc bo, một tên cho khoảng đệm. Ghép vài tên lại thì thành cái nút, nên sửa ở đâu chỉ đổi ở đó. Công cụ quét code, thấy tên nào được dùng thì mới tạo kiểu dáng cho tên đó, nhờ vậy file tải về gọn.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Pha màu từ các tuýp cơ bản: không có bức tranh sẵn, nhưng muốn màu gì cũng pha được.</p></div></section>
 <section class="pg-part"><h2>Dùng khi</h2><div><p>Dự án mới do AI viết, khi bạn muốn giao diện riêng mà không theo khuôn của bộ nào.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tưởng cài Tailwind là có sẵn nút đẹp. Nó không kèm nút hay bảng nào. Nếu không gom thành component dùng chung, mỗi trang sẽ có một nút hơi khác nhau.</p></div></section>
@@ -78,6 +79,7 @@ Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã c�
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>
