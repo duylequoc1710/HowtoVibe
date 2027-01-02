@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Thêm bốn dạng màn hình mẫu
 - 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
 - 02/01/2027: Thêm chủ đề Phong cách giao diện
 - 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
@@ -18,6 +19,20 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Thêm bốn dạng màn hình mẫu
+
+- **Yêu cầu:** trang Phong cách giao diện có 6 dạng màn hình × 10 phong cách, cả hai ngôn ngữ, máy tính và điện thoại.
+- **Đã làm:** thêm giới thiệu sản phẩm (học ngoại ngữ), chat với AI, bài viết (tạp chí du lịch), ứng dụng cá nhân (sức khoẻ). Thanh chọn dạng làm lại cho sáu lựa chọn, có biểu tượng.
+- **Quyết định:**
+  - Tên trang này thu còn 36px để thanh chọn nằm cùng hàng, màn hình mẫu lên cao hơn.
+  - Trên điện thoại, sáu dạng xếp lưới 3 × 2 thay vì cuộn ngang: thấy đủ ngay, và khác hẳn hàng tên phong cách.
+  - Tên phong cách ở khổ vừa vẫn xuống hai hàng: cuộn ngang thì người dùng chuột khó tới các tên cuối.
+- **Kiểm tra:** 240 tổ hợp (6 dạng, 10 phong cách, 2 ngôn ngữ, 2 khổ) đo bằng máy, không chữ nào tràn khung. Xem bằng mắt trên Chrome và nhân Safari: 1280, 1210, 900, 390px, sáng và tối. Một AI khác soi ảnh như người dùng khó tính, 19 ý, sửa các ý đúng. `check.mjs` đạt 205 mục, tìm kiếm giữ 97% và 97%.
+- **Còn yếu:** Neumorphism tương phản thấp, nút chính và nút phụ gần giống nhau; đó là nhược điểm thật của phong cách này.
+- **Chưa kiểm:** iPhone thật.
+- **Việc còn lại:** chủ đề "Bộ giao diện dựng sẵn"; Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console.
+- **Đo:** không đo.
 
 ## 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
 
