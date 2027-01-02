@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
 - 02/01/2027: Thêm bốn dạng màn hình mẫu
 - 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
@@ -20,6 +21,21 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
+
+- **Yêu cầu:** chủ dự án bảo bàn giao và mở phiên mới. PR 8 và PR 9 đã merge, trang thật đã khớp: 215 mục, 13 chủ đề. Không có việc dở.
+- **Việc cho phiên mới:** viết câu thi tìm kiếm cho 20 mục của hai chủ đề Phong cách giao diện và Bộ giao diện dựng sẵn. Hiện `search-eval.mjs` mới đo 195 mục, nên chưa biết người xem tả mấy thứ này có tìm ra không.
+- **Chủ dự án tự làm:** bật Secret scanning và Push protection trên GitHub; gửi `sitemap.xml` cho Google Search Console (nếu Google đưa mã xác minh thì gắn vào trang giúp); thử trang trên iPhone thật, nhất là Liquid Glass.
+- **Ý để sau, chưa chốt, hỏi chủ dự án trước khi làm:** trang riêng cho 13 chủ đề và các cặp so sánh; ảnh xem trước riêng cho từng mục; tên miền riêng.
+- **Đo:** khởi động ~82k · đỉnh ~470k · compact 0 · cache 97.7% · chi phí quy đổi 2364k · ghi lại cache 0 lần (0 sau nghỉ, 0k) · subagent 13 lần (426k) · effort medium:58 · làm 37 phút · Giao việc: Sonnet 0, Haiku 0.
+- **Lưu ý cho AI tiếp theo:**
+  - The exam must stay blind. Whoever writes the 20 new queries gets only names and a one-line neutral description, and must not open `site/data/*`. Whoever improves `say` must not copy a query into it: add natural phrases, then rerun the eval.
+  - The old 195 entries must stay at 97% and 97% (top 4). Report the 20 new ones as their own number first, then the total.
+  - If a new query fails, decide whether the query is unfair (a real person would never say it) or the entry lacks words. Do not tune `find()` for one query.
+  - Kit facts age fast: recheck `bootstrap` when version 6 is stable, `material-ui` when it leaves Material Design 2, `shadcn-ui` and `radix-ui` if the default base changes again.
+  - Headless Chrome paints blur edges mirrored (pink smudges on Liquid Glass). That is the capture, not the page: WebKit draws it clean.
+  - `.pg-rest` on the home page relies on the topic count leaving remainder 1 at 4, 3 and 2 columns. A 14th topic breaks it.
 
 ## 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
 
