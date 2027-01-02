@@ -20,7 +20,7 @@
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
 | Một mục | `/vi/id/`, `/en/id/` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
 | Sai địa chỉ | `404.html` | Nói không có trang, một nút về trang chủ, và tên của chính thứ đang thấy (Error page). Biết ngôn ngữ từ địa chỉ hoặc lựa chọn cũ thì hiện một tiếng, không biết thì hiện cả hai. Không tải từ điển nên mở nhanh |
-| So sánh | `/vi/id-vs-id/` hoặc `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Dễ nhầm với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
+| So sánh | `/vi/id-vs-id/` hoặc `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Phân biệt với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
 
 - Mỗi mục có địa chỉ thật vì máy chủ và Google không thấy phần sau dấu `#`. Địa chỉ cũ `#id` tự đổi sang địa chỉ thật. Link nói rõ ngôn ngữ thì mở đúng ngôn ngữ đó, không ghi đè lựa chọn người xem đã bấm.
 - Chủ đề có trang riêng; `slug` trong tệp dữ liệu là địa chỉ đã chia sẻ, không đổi. Tiếng Việt không khai báo thì lấy `id` bỏ `g-`.
@@ -32,6 +32,7 @@
 - Phần "Nói với AI" cho sẵn câu dùng được ngay. Hai ô "Ở màn hình nào?" và "Hiện đang thế nào?" nằm ngay trên câu, vì thiếu hai điều đó thì AI phải đoán; chưa điền thì câu tự bảo AI hỏi lại. Các lựa chọn khác nằm sau "Chọn thêm yêu cầu" để người mới không gặp biểu mẫu dài.
 - Không chọn sẵn yêu cầu nào: người ta chép ngay mà không đọc, AI sẽ sửa cả thứ đang ổn. Ngoại lệ: "Dặn AI" (nội dung chính là các lựa chọn) và khoá bí mật bị lộ (phải thu hồi trước).
 - Mỗi mục có vài kiểu câu, kiểu đầu hiện sẵn: món trên màn hình thì sửa hoặc thêm; chuyện hỏng thì sửa giúp; thứ của dự án thì kiểm tra hoặc làm giúp; cách làm việc thì dặn AI. Khái niệm nào cũng có "Giải thích". Xếp loại ở `WAYS` trong `kit.js`. Câu cho khái niệm luôn bảo AI nói trước, chờ đồng ý rồi mới sửa.
+- Hàng "Liên quan" gần cuối trang một mục chỉ có tên để bấm, tối đa 6, triệu chứng đứng trước. Lấy từ liên kết đã có (`related` trong `kit.js`), không soạn tay: danh sách dài và lỏng lẻo làm người mới ngợp. Không có liên kết thì không hiện hàng.
 - Hình đại diện của mỗi chủ đề khai báo ở `COVER` trong `app.js`.
 
 ## Chữ

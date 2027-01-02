@@ -7,7 +7,7 @@ const UI = {
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
     signs: 'Nó đang hỏng, không biết gọi là gì?', signsNote: 'Chọn chuyện bạn đang gặp. Mỗi trang có cách tự xem trước, nguyên nhân hay gặp, và câu để AI tìm nguyên nhân trước khi sửa.', first: 'Làm ngay', look: 'Tự xem trước', why: 'Có thể do đâu', nowSign: 'Bạn vừa làm gì, và thấy gì?', nowSignEg: 'Bấm Lưu thì trang đứng yên', huntJump: 'Lấy câu để AI tìm nguyên nhân',
     kinds: 'Dạng màn hình', looks: 'Xem cả màn hình qua 10 phong cách', looksNote: 'Đang tìm kiểu giao diện để tham khảo? Chọn một trong 6 dạng màn hình rồi bấm từng tên, cả màn hình đổi theo.', full: 'Nhìn trên cả màn hình', others: 'Đổi sang phong cách khác', know: 'Tìm hiểu', read: 'Đọc kỹ từng phong cách',
-    root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
+    root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Phân biệt với', rel: 'Liên quan', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', ways: { fix: 'Sửa cái đang có', add: 'Thêm mới', mend: 'Sửa giúp tôi', check: 'Kiểm tra dự án', do: 'Làm giúp tôi', rule: 'Dặn AI', explain: 'Giải thích' }, where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
     none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', light: 'Nền sáng', dark: 'Nền tối', all: 'Tất cả chủ đề',
@@ -21,7 +21,7 @@ const UI = {
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
     signs: 'It is broken and you do not know the word?', signsNote: 'Pick what is happening to you. Each page has things to check yourself, likely causes, and a sentence that makes your AI find the cause before it changes anything.', first: 'Do this now', look: 'Check this first', why: 'What may cause it', nowSign: 'What did you do, and what did you see?', nowSignEg: 'I press Save and nothing changes', huntJump: 'Get a sentence to find the cause',
     kinds: 'Kind of screen', looks: 'See a full screen in 10 styles', looksNote: 'Looking for a design direction? Pick one of 6 kinds of screen, then click a name and the whole screen changes.', full: 'On a full screen', others: 'Try another style', know: 'About', read: 'Read about each style',
-    root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
+    root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'How it differs from', rel: 'Related', srcs: 'Check the original sources',
     ask: 'How to ask your AI', ways: { fix: 'Fix what is there', add: 'Add a new one', mend: 'Fix it for me', check: 'Check my project', do: 'Do it for me', rule: 'Tell AI how to work', explain: 'Explain it' }, where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
     none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', light: 'Light mode', dark: 'Dark mode', all: 'All topics',
@@ -218,6 +218,7 @@ function renderTerm() {
   <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form">
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
+  ${related(t).length ? part(u('rel'), `<p class="pg-names">${related(t).map(x => `<a href="${addr(x.id)}">${x.name}</a>`).join('')}</p>`) : ''}
   ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
   ${turn(all[i - 1], all[i + 1], x => `${x.name}<span>${x[LANG].title}</span>`, ['prev', 'next'])}</article>`;
   if (isStyle(t)) look = t.id;

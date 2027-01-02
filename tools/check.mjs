@@ -7,7 +7,7 @@ const plan = JSON.parse(read('tools/plan.json'));
 const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
 const groups = Object.keys(plan).filter(g => (!only || g === only) && existsSync(new URL(`../site/data/${g}.js`, import.meta.url)));
 assert.ok(groups.length === (only ? 1 : Object.keys(plan).length), `Thiếu tệp nhóm, mới có: ${groups.join(', ') || 'không có'}`);
-const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/start.js') + ';return {START,find,SIGNS,signSlug,SIGNS_SLUG,GROUPS,LANGS,terms,buildRequest,waysOf,WAYS,isConcept,firstPicks,setLang:l=>LANG=l,slugOf}')();
+const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/start.js') + ';return {START,find,SIGNS,signSlug,SIGNS_SLUG,GROUPS,LANGS,terms,buildRequest,related,waysOf,WAYS,isConcept,firstPicks,setLang:l=>LANG=l,slugOf}')();
 const ids = new Set(Object.values(plan).flat()), errors = [];
 const need = (ok, msg) => ok || errors.push(msg);
 groups.forEach((g, i) => assert.deepEqual(kit.GROUPS[i].terms.map(t => t.id), plan[g], `${g}: thiếu hoặc sai thứ tự mục`));
@@ -33,6 +33,7 @@ for (const t of kit.terms()) {
   }
   need(JSON.stringify(t.vi.knobs.map(k => k[1].length)) === JSON.stringify(t.en.knobs.map(k => k[1].length)), `${t.id}.knobs hai tiếng lệch nhau`);
   need(Object.keys(t.vi.not).join() === Object.keys(t.en.not).join(), `${t.id}.not hai tiếng lệch nhau`);
+  const rel = kit.related(t).map(x => x.id); need(rel.length <= 6 && new Set(rel).size === rel.length && !rel.includes(t.id) && !rel.some(x => t.vi.not[x]), `${t.id}: hàng Liên quan lặp hoặc quá dài`);
   need(t.src.length >= 1 && t.src.every(([n, u]) => n && u.startsWith('https://')), `${t.id}.src`);
   for (const name of (t.frames || '').matchAll(/@keyframes\s+([\w-]+)/g)) need(name[1].startsWith(t.id), `${t.id}: keyframes "${name[1]}" phải bắt đầu bằng id`);
   need(!/#[0-9a-f]{3,8}\b/i.test((t.css || '').replace(/#fff\b/g, '')) || t.rawColor, `${t.id}: css có màu cứng, dùng biến --d-* (hoặc đặt rawColor:true nếu mục nói về màu)`);
