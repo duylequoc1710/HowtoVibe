@@ -2,9 +2,10 @@
 const UI = {
   vi: {
     title: 'Từ điển trực quan về giao diện, web và ứng dụng', h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
-    seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'sửa rồi mà vẫn thấy bản cũ'],
-    told: [['Đơn hàng', 'bấm ra ngoài mà bảng không đóng'], ['Tạo đơn', 'điền đủ rồi mà nút vẫn mờ'], ['Báo cáo', 'ô xám hiện mãi, không ra số liệu'], ['', 'đổi giá rồi mà khách vẫn thấy giá cũ']],
+    seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'chữ nhỏ hiện ra khi rê chuột'],
+    told: [['Đơn hàng', 'bấm ra ngoài mà bảng không đóng'], ['Tạo đơn', 'điền đủ rồi mà nút vẫn mờ'], ['Báo cáo', 'ô xám hiện mãi, không ra số liệu'], ['Báo cáo', 'chữ bị che mất một nửa']],
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
+    signs: 'Nó đang hỏng, không biết gọi là gì?', signsNote: 'Chọn chuyện bạn đang gặp. Mỗi trang có cách tự xem trước, nguyên nhân hay gặp, và câu để AI tìm nguyên nhân trước khi sửa.', first: 'Làm ngay', look: 'Tự xem trước', why: 'Có thể do đâu', nowSign: 'Bạn vừa làm gì, và thấy gì?', nowSignEg: 'Bấm Lưu thì trang đứng yên', huntJump: 'Lấy câu để AI tìm nguyên nhân',
     kinds: 'Dạng màn hình', looks: 'Xem cả màn hình qua 10 phong cách', looksNote: 'Đang tìm kiểu giao diện để tham khảo? Chọn một trong 6 dạng màn hình rồi bấm từng tên, cả màn hình đổi theo.', full: 'Nhìn trên cả màn hình', others: 'Đổi sang phong cách khác', know: 'Tìm hiểu', read: 'Đọc kỹ từng phong cách',
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', ways: { fix: 'Sửa cái đang có', add: 'Thêm mới', mend: 'Sửa giúp tôi', check: 'Kiểm tra dự án', do: 'Làm giúp tôi', rule: 'Dặn AI', explain: 'Giải thích' }, where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
@@ -15,9 +16,10 @@ const UI = {
   },
   en: {
     title: 'A visual dictionary of UI, web and app terms', h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
-    seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'still seeing the old version'],
-    told: [['Orders', 'clicking outside does not close it'], ['New order', 'everything is filled in but the button stays grey'], ['Reports', 'the grey blocks never turn into numbers'], ['', 'I changed a price and customers still see the old one']],
+    seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'small text when I hover'],
+    told: [['Orders', 'clicking outside does not close it'], ['New order', 'everything is filled in but the button stays grey'], ['Reports', 'the grey blocks never turn into numbers'], ['Reports', 'half of the text is cut off']],
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
+    signs: 'It is broken and you do not know the word?', signsNote: 'Pick what is happening to you. Each page has things to check yourself, likely causes, and a sentence that makes your AI find the cause before it changes anything.', first: 'Do this now', look: 'Check this first', why: 'What may cause it', nowSign: 'What did you do, and what did you see?', nowSignEg: 'I press Save and nothing changes', huntJump: 'Get a sentence to find the cause',
     kinds: 'Kind of screen', looks: 'See a full screen in 10 styles', looksNote: 'Looking for a design direction? Pick one of 6 kinds of screen, then click a name and the whole screen changes.', full: 'On a full screen', others: 'Try another style', know: 'About', read: 'Read about each style',
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
     ask: 'How to ask your AI', ways: { fix: 'Fix what is there', add: 'Add a new one', mend: 'Fix it for me', check: 'Check my project', do: 'Do it for me', rule: 'Tell AI how to work', explain: 'Explain it' }, where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
@@ -55,11 +57,12 @@ const VS = '-vs-', HOME = 'tat-ca';
 const ROOT = location.protocol.startsWith('http') && !window.claude && document.currentScript?.src ? new URL('.', document.currentScript.src).pathname : '';
 // Cặp có trang riêng luôn xếp theo thứ tự trong từ điển, để mỗi cặp chỉ có một địa chỉ.
 const pair = id => { const [a, b] = id.split(VS).map(x => byId[x]); return !a || !b || a === b ? null : isTwin(a, b) && all.indexOf(a) > all.indexOf(b) ? [b, a] : [a, b]; };
-const pageOf = id => { const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
+const signOf = id => signs().find(s => s.id === id);
+const pageOf = id => { const s = signOf(id); if (s) return signSlug(s, LANG); if (id === SIGNS_PAGE) return SIGNS_SLUG[LANG]; const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
 const addr = id => !ROOT ? `#${id || HOME}` : pageOf(id) ? `${ROOT}${LANG}/${pageOf(id)}/` : id ? `${ROOT}#${id}` : `${ROOT}${LANG}/`;
-const viewOf = id => byId[id] ? 'term' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
+const viewOf = id => byId[id] ? 'term' : signOf(id) ? 'sign' : id === SIGNS_PAGE ? 'signs' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
 const inPath = () => ROOT && location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length).split('/') : [];
-const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
+const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : Object.values(SIGNS_SLUG).includes(own) ? SIGNS_PAGE : signs().find(s => LANGS.some(x => signSlug(s, x) === own))?.id || GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
 
 document.head.append(Object.assign(document.createElement('style'), { textContent: all.map(t => (t.css ? `.d-${t.id}{${t.css}}` : '') + (t.frames || '')).join('\n') }));
 const fit = new ResizeObserver(list => { for (const e of list) { const w = e.contentRect.width; if (e.target.classList.contains('sx')) { const narrow = w < 600 && !e.target.closest('.pic'); e.target.classList.toggle('narrow', narrow); e.target.style.setProperty('--z', w / (narrow ? 390 : 1040)); continue; } e.target.style.setProperty('--z', e.target.classList.contains('fit') ? Math.min(w / (w <= 600 ? 380 : 760), 1.35) : w / 320); } });
@@ -67,7 +70,6 @@ const refit = () => document.querySelectorAll('.pic,.fit,.sx').forEach(e => fit.
 
 const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>`;
 const cell = t => `<a class="pg-cell pg-mini" href="${addr(t.id)}">${pic(t)}<h2>${t.name}</h2><p>${t[LANG].title}</p></a>`;
-const row = (t, title, text, to = t.id, more = '') => `<a class="pg-row pg-mini" href="${addr(to)}">${pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p>${more && `<p class="pg-more">${more} →</p>`}</div></a>`;
 const turn = (prev, next, name, words) => `<nav class="pg-turn">${prev ? `<a href="${addr(prev.id)}"><small>← ${u(words[0])}</small>${name(prev)}</a>` : '<span></span>'}${next ? `<a href="${addr(next.id)}"><small>${u(words[1])} →</small>${name(next)}</a>` : ''}</nav>`;
 
 function screen() {
@@ -80,11 +82,15 @@ function screen() {
   <div class="pgs"><span>1</span><span>2</span><span>3</span></div></div><div class="toast">${ic('check')}${_('Đã lưu đơn', 'Order saved')}</div></div>`;
 }
 
-// Phần thân trang chủ. tools/pages.mjs chạy lại đúng đoạn này để tạo /vi/ và /en/, nên trong đây không đụng tới trang đang mở.
-/* trang chủ */
+// Trang chủ và trang triệu chứng. tools/pages.mjs chạy lại đúng đoạn này để tạo bản đọc khi tắt script, nên trong đây không đụng tới trang đang mở.
+/* dùng chung */
 // Hình đại diện cho mỗi chủ đề ở trang chủ.
 const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch', 'g-ai-cung-dung': 'touch-target', 'g-dien-thoai': 'push-notification', 'g-an-toan': 'two-factor', 'g-voi-ai': 'ai-agent', 'g-tim-thay': 'open-graph' };
-const LENS = 'sau-lop';
+const LENS = 'sau-lop', SIGNS_PAGE = 'trieu-chung';
+// Hình chung cho mọi triệu chứng: một màn hình có chỗ không ổn.
+const broken = `<div class="pic" aria-hidden="true"><svg viewBox="0 0 320 200" fill="none" stroke="var(--edge)" stroke-width="3" stroke-linecap="round"><rect x="70" y="38" width="180" height="124" rx="10" fill="var(--bg)"/><path d="M70 64h180M84 51h.01M95 51h.01M106 51h.01"/><path d="M160 88v28M160 134h.01" stroke="var(--ink)" stroke-width="7"/></svg></div>`;
+const row = (t, title, text, to = t.id, more = '') => `<a class="pg-row pg-mini" href="${addr(to)}">${isSign(t) ? broken : pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p>${more && `<p class="pg-more">${more} →</p>`}</div></a>`;
+const part = (title, body, id = '') => `<section class="pg-part"${id && ` id="${id}"`}><h2>${title}</h2><div>${body}</div></section>`;
 const STYLES = 'g-phong-cach';
 const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
 // Ví dụ sống: chạy thật qua ô tìm và bộ tạo câu, nên luôn khớp với thứ người xem sẽ nhận được.
@@ -97,9 +103,19 @@ const live = (e, n) => {
 };
 const homeHtml = () => `<section id="live">${u('tries').map(live).join('')}</section>
   <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>
+  <a class="pg-row pg-peel pg-mini" href="${addr(SIGNS_PAGE)}">${broken}<div><h3>${u('signs')}</h3><p>${u('signsNote')}</p></div></a>
   <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
   <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>`;
-/* hết trang chủ */
+// Trang theo triệu chứng: việc cần làm ngay, cách tự xem, nguyên nhân hay gặp, câu cho AI.
+const signsHtml = () => `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p><h1 tabindex="-1">${u('signs')}</h1><p class="pg-note">${u('signsNote')}</p>
+  <div class="pg-signs">${signs().map(s => `<a href="${addr(s.id)}"><h2>${s.name}</h2><p>${s[LANG].def}</p></a>`).join('')}</div>`;
+const signHtml = s => { const tr = s[LANG]; return `<article><div class="pg-head"><p class="pg-crumb"><a href="${addr(SIGNS_PAGE)}">${ic('back', 16)}${u('signs')}</a></p><h1 tabindex="-1">${s.name}</h1><p>${tr.def}</p><button class="pg-key" id="jump">${u('huntJump')}</button></div>
+  ${tr.now ? part(u('first'), `<p><b>${tr.now}</b></p>`) : ''}
+  ${part(u('look'), `<ol class="pg-steps">${tr.look.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`)}
+  ${part(u('why'), Object.entries(tr.why).map(([id, why]) => row(byId[id], '', why)).join(''))}
+  ${part(u('ask'), `<div class="pg-form pg-tell"><div><label for="now">${u('nowSign')}</label><input id="now" autocomplete="off" placeholder="${u('nowSignEg')}"></div></div><output id="out">${esc(buildRequest(s))}</output><button class="pg-key" id="copy">${u('copy')}</button>`, 'ask')}
+  ${part(u('srcs'), `<p class="pg-srcs">${s.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}</article>`; };
+/* hết dùng chung */
 const renderHome = () => { $('home').innerHTML = homeHtml(); };
 const STEP = 9000;
 setInterval(() => {
@@ -169,21 +185,20 @@ $('layers').addEventListener('click', e => {
 });
 setInterval(() => { if (touring && !calm.matches && !root.classList.contains('still') && !$('layers').hidden) point(spot + 1); }, 2200);
 
-const show = view => { for (const v of ['home', 'results', 'topic', 'layers', 'term', 'pair']) $(v).hidden = v !== view; $('intro').hidden = view !== 'home'; root.dataset.view = view; refit(); };
+const show = view => { for (const v of ['home', 'results', 'topic', 'signs', 'sign', 'layers', 'term', 'pair']) $(v).hidden = v !== view; $('intro').hidden = view !== 'home'; root.dataset.view = view; refit(); };
 const tries = () => `<div class="pg-tries"><span>${u('eg')}</span>${u('tries').map(e => `<button data-try>${e}</button>`).join('')}</div>`;
 document.addEventListener('click', e => { const b = e.target.closest('[data-try]'); if (b) { $('q').value = b.textContent; seek(); $('q').focus(); } });
 function seek() {
   state.q = $('q').value;
   if (!state.q.trim()) return show(at);
   const list = find(state.q).slice(0, 12);
-  $('results').innerHTML = list.length ? list.map((t, n) => (n < 2 ? `<h2 class="pg-label">${u(n ? 'near2' : 'best')}</h2>` : '') + row(t, t[LANG].title, t[LANG].def)).join('') : `<p class="pg-none">${u('none')}</p>${tries()}${backHome()}`;
+  $('results').innerHTML = list.length ? list.map((t, n) => (n < 2 ? `<h2 class="pg-label">${u(n ? 'near2' : 'best')}</h2>` : '') + row(t, t[LANG].title || '', t[LANG].def)).join('') : `<p class="pg-none">${u('none')}</p>${tries()}${backHome()}`;
   show('results'); scrollTo(0, 0);
 }
 $('q').addEventListener('input', seek);
 $('q').addEventListener('keydown', e => { if (e.key === 'Enter') $('results').querySelector('a')?.click(); });
 addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input')) { e.preventDefault(); $('q').focus(); } });
 
-const part = (title, body, id = '') => `<section class="pg-part"${id && ` id="${id}"`}><h2>${title}</h2><div>${body}</div></section>`;
 function renderTerm() {
   const t = byId[state.id], g = groupOf[t.id], tr = t[LANG], i = all.indexOf(t);
   $('term').innerHTML = `<article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="${addr(g.id)}">${ic('back', 16)}${g[LANG].name}</a></p><h1 tabindex="-1">${t.name}</h1><p>${tr.title}</p></div>${pic(t)}
@@ -216,17 +231,19 @@ function renderPair(a, b) {
   <div class="pg-two pg-opens">${two.map(t => `<div><a class="pg-open" href="${addr(t.id)}">${u('open')} ${t.name}</a></div>`).join('')}</div>
   ${more.length ? `<section class="pg-vs"><h2>${u('more')}</h2><p class="pg-names">${more.map(([x, y]) => `<a href="${addr(x.id + VS + y.id)}">${x.name} ${u('or')} ${y.name}</a>`).join('')}</p></section>` : ''}`;
 }
-const act = () => wayOf(byId[state.id], state.act);
-const request = () => buildRequest(byId[state.id], state);
+const item = () => byId[state.id] || signOf(state.id);
+const act = () => wayOf(item(), state.act);
+const request = () => buildRequest(item(), state);
 function sync() {
+  $('out').textContent = request(); $('copy').textContent = u('copy');
+  if (!byId[state.id]) return; // trang triệu chứng chỉ có một ô
   document.querySelectorAll('.pg-opts button').forEach(b => b.setAttribute('aria-pressed', state.picks[b.dataset.k] === +b.dataset.n));
   document.querySelectorAll('.pg-acts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.act === act()));
   const fields = fieldsOf(byId[state.id], act()); for (const f of ['where', 'now']) $(f + '-row').hidden = !fields.includes(f);
   $('term').querySelector('.pg-tell').hidden = !fields.length; $('tune').hidden = act() === 'explain';
-  $('out').textContent = request(); $('copy').textContent = u('copy');
 }
-$('term').addEventListener('input', e => { state[e.target.id] = e.target.value; sync(); });
-$('term').addEventListener('click', async e => {
+for (const v of ['term', 'sign']) $(v).addEventListener('input', e => { state[e.target.id] = e.target.value; sync(); });
+for (const v of ['term', 'sign']) $(v).addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.k) { state.picks[b.dataset.k] = state.picks[b.dataset.k] === +b.dataset.n ? null : +b.dataset.n; sync(); }
   if (b.dataset.act) { state.act = b.dataset.act; sync(); }
@@ -238,7 +255,7 @@ $('term').addEventListener('click', async e => {
 });
 
 // Vào sâu thì lên đầu trang; quay ra thì về đúng chỗ vừa rời.
-const DEPTH = { home: 0, topic: 1, layers: 1, term: 2, pair: 3 };
+const DEPTH = { home: 0, topic: 1, signs: 1, layers: 1, term: 2, sign: 2, pair: 3 };
 let from = '';
 function route() {
   const id = here(), g = GROUPS.find(x => x.id === id), [a, b] = pair(id) || [], was = at;
@@ -248,16 +265,18 @@ function route() {
   // Địa chỉ cũ (/#modal) và địa chỉ của ngôn ngữ kia đổi thành địa chỉ đúng, để sao chép từ thanh địa chỉ là dùng được.
   if (ROOT && location.pathname + location.hash !== addr(from)) history.replaceState(null, '', addr(from));
   const canon = document.querySelector('link[rel=canonical]'); if (canon) canon.href = new URL(addr(from), canon.href); // điện thoại lấy thẻ này khi bấm chia sẻ
-  if (at === 'term') {
-    if (id !== state.id) state = { ...state, id, picks: firstPicks(byId[id]), act: '', now: '' };
-    renderTerm();
+  if (at === 'term' || at === 'sign') {
+    if (id !== state.id) state = { ...state, id, picks: byId[id] ? firstPicks(byId[id]) : [], act: '', now: '' };
+    $(at === 'term' ? 'sign' : 'term').innerHTML = ''; // hai trang dùng chung tên ô nhập
+    if (at === 'term') renderTerm(); else { $('sign').innerHTML = signHtml(signOf(id)); $('now').value = state.now; sync(); }
   }
+  if (at === 'signs') $('signs').innerHTML = signsHtml();
   if (at === 'topic') renderTopic(g);
   if (at === 'pair') renderPair(a, b);
   state.q = $('q').value = ''; show(at);
   if (at === 'layers') setLayer(layer);
   if ($(at).querySelector('.pg-see')) drawLook(); // cần trang đã hiện ra để đo bề rộng
-  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : `${u('title')} | HowtoVibe`;
+  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'signs' ? `${u('signs')} | HowtoVibe` : at === 'sign' ? `${signOf(id).name} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : `${u('title')} | HowtoVibe`;
   if (was) $(at).querySelector('h1')?.focus({ preventScroll: true });
   scrollTo(0, was && DEPTH[at] < DEPTH[was] ? scrolled[from] || 0 : 0);
 }
@@ -300,7 +319,7 @@ function start(saved) {
   let lang; try { lang = localStorage.getItem('lang'); } catch {}
   const [asked] = inPath();
   if (LANGS.includes(asked)) { if (!lang) keepLang(asked); lang = asked; }
-  if (byId[saved?.id]) state = { ...state, ...saved };
+  if (byId[saved?.id] || signOf(saved?.id)) state = { ...state, ...saved };
   setLang(LANGS.includes(lang) ? lang : 'vi');
   const q = saved?.q || $('q').value; route(); // mạng chậm: người xem có thể đã gõ trước khi từ điển tải xong
   if (q) { $('q').value = q; seek(); }

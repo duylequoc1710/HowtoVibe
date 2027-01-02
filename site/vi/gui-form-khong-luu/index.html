@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="sign">
+<head>
+<meta charset="utf-8">
+<title>Gửi form mà không lưu | HowtoVibe</title>
+<meta name="description" content="Điền xong, bấm gửi, trang có vẻ bình thường nhưng mở lại thì không thấy dữ liệu đâu.">
+<meta property="og:title" content="Gửi form mà không lưu">
+<meta property="og:description" content="Điền xong, bấm gửi, trang có vẻ bình thường nhưng mở lại thì không thấy dữ liệu đâu.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/gui-form-khong-luu/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/gui-form-khong-luu/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/gui-form-khong-luu/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/form-not-saving/">
+<style>.pg-lang a{padding:0 8px}#sign .pic{--z:.35}@media(min-width:701px){#sign .pic{--z:.41}}.d-validation-error{.fm{left:48px;top:26px;width:224px;padding:16px;display:grid;gap:10px}.ho{display:grid;gap:6px;margin-bottom:6px}.fld{position:relative;height:32px}.er{position:absolute;inset:-1px;border:2px solid var(--d-bad);border-radius:7px}.msg{color:var(--d-bad);font-size:11px;gap:5px;white-space:nowrap}.fm .btn{height:30px}}.d-backend{.st{display:grid;place-items:center}.st>*{grid-area:1/1}.ok{display:flex;align-items:center;gap:4px;font-weight:600;color:var(--d-good);white-space:nowrap}.tick{width:17px;height:17px;border-radius:50%;display:grid;place-items:center;background:var(--d-key);color:var(--d-onkey)}.w1,.w2,.w3{animation-delay:.25s;animation-fill-mode:backwards}.w2{animation-delay:.5s}.w3{animation-delay:.75s}}.d-row-level-security{.who{width:58px;display:grid;justify-items:center;gap:3px;padding:7px 2px}.tb{width:188px;gap:3px;padding:7px}.mine{background:var(--d-fill);font-weight:600}.no{color:var(--d-mute)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/gui-form-khong-luu/">VI</a> <a lang="en" href="/en/form-not-saving/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Tả thứ bạn đang thấy" aria-label="Tả thứ bạn đang thấy" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+    <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign"><article><div class="pg-head"><p class="pg-crumb"><a href="/vi/dang-hong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Nó đang hỏng, không biết gọi là gì?</a></p><h1 tabindex="-1">Gửi form mà không lưu</h1><p>Điền xong, bấm gửi, trang có vẻ bình thường nhưng mở lại thì không thấy dữ liệu đâu.</p><button class="pg-key" id="jump">Lấy câu để AI tìm nguyên nhân</button></div>
+  
+  <section class="pg-part"><h2>Tự xem trước</h2><div><ol class="pg-steps"><li>Kéo lại từ đầu form, xem có ô nào báo lỗi nằm ngoài màn hình không.</li><li>Nếu form không liên quan đến thanh toán, gửi lại với nội dung thử ngắn, đơn giản. Lần này lưu được thì nhiều khả năng lỗi nằm ở nội dung của một ô nào đó.</li><li>Mở database xem có dòng mới không. Có thì lỗi ở chỗ hiện ra, không phải ở chỗ lưu.</li></ol></div></section>
+  <section class="pg-part"><h2>Có thể do đâu</h2><div><a class="pg-row pg-mini" href="/vi/validation-error/"><div class="pic" aria-hidden="true"><div class="d d-validation-error"><div class="panel abs fm"><b>Số điện thoại</b><div class="ho sel"><div class="fld">0900 123<i class="er t-show"></i></div><div class="msg row t-show" style="--dy:-5px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v5M12 17.5h.01"/></svg>Cần đủ 10 số, đang thiếu 3 số</div></div><span class="btn">Đặt hàng</span></div><svg class="ptr" style="left:196px;top:156px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div><div><h3>Validation error</h3><p>Một ô sai định dạng nên form bị chặn, nhưng lời báo không hiện ra hoặc nằm ngoài tầm nhìn.</p></div></a><a class="pg-row pg-mini" href="/vi/row-level-security/"><div class="pic" aria-hidden="true"><div class="d d-row-level-security"><div class="abs panel who" style="left:16px;top:82px"><span class="av">An</span><span class="small">đang hỏi</span></div><div class="abs mute" style="left:80px;top:92px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><span class="abs small mute" style="left:114px;top:20px">Bảng đơn hàng</span><div class="abs panel sel col tb" style="left:112px;top:44px"><div class="item mine">Đơn 101<span class="push">An</span><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="item no">Đơn 102<span class="push">Bình</span><span class="t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div><div class="item mine">Đơn 103<span class="push">An</span><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="item no">Đơn 104<span class="push">Chi</span><span class="t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div></div><span class="abs small mute" style="left:114px;top:176px">Luật: chỉ dòng của mình</span></div></div><div><h3>Row-level security</h3><p>Quy tắc quyền của database từ chối lưu, mà trang không báo lại.</p></div></a><a class="pg-row pg-mini" href="/vi/backend/"><div class="pic" aria-hidden="true"><div class="d d-backend"><div class="panel abs col" style="left:18px;top:50px;width:96px;align-items:center"><div class="img" style="width:100%;height:36px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="st"><span class="btn t-hide">Mua 1 áo</span><span class="ok t-show w3"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Đã nhận</span></div></div><div class="abs mute" style="left:119px;top:92px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel col" style="left:144px;top:28px;width:158px;padding:13px;gap:13px"><div class="row"><span class="mute"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg></span><b>Máy chủ</b></div><div class="row">Kho còn áo<i class="tick push t-show w0"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i></div><div class="row">Giá đúng 199k<i class="tick push t-show w1"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i></div><div class="row">Ghi vào sổ đơn<i class="tick push t-show w2"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i></div></div></div></div><div><h3>Backend</h3><p>Form mới có hình, chưa nối với máy chủ. Hoặc máy chủ báo thất bại nhưng giao diện không kiểm tra, nên vẫn hiện là đã xong.</p></div></a></div></section>
+  <section class="pg-part" id="ask"><h2>Nói với AI thế nào</h2><div><div class="pg-form pg-tell"><div><label for="now">Bạn vừa làm gì, và thấy gì?</label><input id="now" autocomplete="off" placeholder="Bấm Lưu thì trang đứng yên"></div></div><output id="out">Dự án của tôi đang gặp chuyện này: gửi form mà không lưu.
+Tìm nguyên nhân trước, chưa sửa gì. Xem giúp tôi: máy chủ trả lời gì khi tôi bấm gửi, database có từ chối vì quyền không, và vì sao trang không báo lỗi cho tôi thấy. Đừng tắt quy tắc quyền của database để cho lưu được.
+Nói lại bằng lời thường: nguyên nhân là gì, bạn thấy bằng chứng ở đâu. Đề xuất cách sửa ít đụng chạm nhất, rồi chờ tôi đồng ý. Tôi chưa kể mình đã làm gì và thấy gì, nên hỏi tôi trước khi bắt đầu.</output><button class="pg-key" id="copy">Sao chép</button></div></section>
+  <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation" target="_blank" rel="noopener">MDN: Client-side form validation</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" target="_blank" rel="noopener">MDN: Using the Fetch API</a></p></div></section></article></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Trang theo triệu chứng
 - 02/01/2027: Sửa câu mẫu để nhờ AI
 - 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
 - 02/01/2027: Bàn giao, rà soát trang thật
@@ -28,6 +29,15 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Trang theo triệu chứng
+
+- **Yêu cầu:** chủ dự án bảo làm đợt 2. Người không biết lập trình hay nói "nó đang hỏng" hơn là hỏi tên một món, và tìm kiếm trượt ở loại câu này.
+- **Đã làm:** 20 triệu chứng ở `site/signs.js`, mỗi cái có trang riêng hai tiếng; trang liệt kê `/vi/dang-hong/`, `/en/something-broke/`; lối vào thứ hai ở trang chủ; kết quả tìm gồm cả triệu chứng. Ví dụ thứ tư ở trang chủ đổi sang Tooltip, vì câu cũ nay ra triệu chứng. Cách viết ở `tools/HUONG-DAN.md`, lý do giao diện ở `docs/DESIGN.md`.
+- **Kiểm chứng:** hai phiên khác người viết đọc đủ 20 mục và 40 nguồn, nêu 45 điểm, đã sửa hết. Nặng nhất: khôi phục bản sao lưu ghi đè dữ liệu hiện tại; cách thử lộ dữ liệu khiến người đọc mở đơn khách thật; thu hồi khoá mà không nói tính năng AI sẽ ngừng; lẫn noindex với robots.txt.
+- **Tìm kiếm:** thêm `tools/queries-signs.json`, 80 câu do người không xem nội dung viết. Lần đầu đúng ngay đầu 50%; thêm cách nói thường ngày vào `say`, chỉ biết mục nào trượt chứ không đọc câu, nay 80% (vi) và 90% (en). Bài thi cũ trong 4 kết quả đầu: 99% và 97%, trên mốc; đúng ngay đầu tiếng Việt từ 92 xuống 89%. Lấy 80% làm mốc cho bài thi mới.
+- **Việc còn lại:** chưa ghi mốc 80% vào `CLAUDE.md` vì chế độ tự động chặn sửa tệp đó. Chưa có câu thật từ người dùng. Chuyển khoản sai nội dung hoặc sai số tiền chưa có trong mục trả tiền, vì chưa có nguồn. Đợt 3 ("Mới bắt đầu?") chưa được bảo làm.
+- **Đo:** không đo. Giao việc: Sonnet 1 (viết câu thi), Opus kiểm chứng 2.
 
 ## 02/01/2027: Sửa câu mẫu để nhờ AI
 

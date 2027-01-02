@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/page-speed/">VI</a> <a lang="en" href="/en/page-speed/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/en/getting-found/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Getting found and measuring</a></p><h1 tabindex="-1">Page speed</h1><p>How fast the page feels</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-page-speed"><div class="phone" style="left:20px"><div class="st"><div class="img sk"></div><div class="img t-show"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><i class="ln" style="width:90%;"></i><i class="ln" style="width:70%;"></i><span class="btn" style="margin-top:18px">Order</span></div><div class="panel abs sel col" style="left:162px;top:28px;width:142px;gap:10px"><div class="row"><i class="dot t-show q0"><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="small">Content shows</b><br><span class="small mute">LCP ≤ 2.5 s</span></div></div><div class="row"><i class="dot t-show q1"><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="small">Tap responds</b><br><span class="small mute">INP ≤ 200 ms</span></div></div><div class="row"><i class="dot t-show q2"><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></i><div><b class="small">No jumping</b><br><span class="small mute">CLS ≤ 0.1</span></div></div></div></div></div>
@@ -75,6 +77,7 @@ Tell me in plain words how it works now, what is not right, and what to do first
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

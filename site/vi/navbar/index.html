@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/navbar/">VI</a> <a lang="en" href="/en/navbar/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/dieu-huong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Điều hướng</a></p><h1 tabindex="-1">Navbar</h1><p>Thanh menu đầu trang</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-navbar"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="nv sel"><b>Nắng</b><div class="lk"><i>Áo</i><i>Quần</i><i>Giày</i><i class="un t-move" style="--dx:46px"></i></div><span class="push row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/></svg></span></div>
@@ -76,6 +78,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

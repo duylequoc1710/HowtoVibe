@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/dashboard/">VI</a> <a lang="en" href="/en/dashboard/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/luong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Luồng thường gặp</a></p><h1 tabindex="-1">Dashboard</h1><p>Trang tổng quan số liệu</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-dashboard"><div class="abs dash sel"><div class="panel st"><span class="small mute">Doanh thu</span><b class="v">12,4tr</b></div><div class="panel st"><span class="small mute">Đơn mới</span><b class="v">38</b></div><div class="panel st"><span class="small mute">Đơn trễ</span><b class="v"><span class="t-hide">0</span><span class="late t-show">5 <svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v5M12 17.5h.01"/></svg></span></b></div><div class="panel wide"><svg width="100%" height="62" viewBox="0 0 160 62" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 50 28 38 54 44 80 24 106 30 132 12 158 18"/></svg><div class="row small mute"><span>T2</span><span class="push">CN</span></div></div><div class="panel top3"><div><i class="ln" style="width:48px;"></i></div><div><i class="ln" style="width:33.6px;"></i></div><div><i class="ln" style="width:20.4px;"></i></div></div></div></div></div>
@@ -75,6 +77,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

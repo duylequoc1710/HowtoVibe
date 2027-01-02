@@ -1,0 +1,202 @@
+{
+ "blank-page": {
+  "vi": [
+   "mở web shop lên trắng bóc, không thấy gì",
+   "khách bảo vào trang chỉ thấy màn hình trắng"
+  ],
+  "en": [
+   "my shop site is just a white screen",
+   "nothing shows up when customers visit"
+  ]
+ },
+ "button-does-nothing": {
+  "vi": [
+   "bấm nút đặt hàng mà chẳng thấy gì xảy ra",
+   "nút mua bấm hoài không ăn"
+  ],
+  "en": [
+   "I click checkout and nothing happens",
+   "this stupid add to cart button is dead"
+  ]
+ },
+ "lost-data": {
+  "vi": [
+   "đơn hàng hôm qua tự nhiên biến mất hết",
+   "danh sach khach hang cu dau mat roi"
+  ],
+  "en": [
+   "all my old orders just vanished",
+   "where did my customer list go"
+  ]
+ },
+ "cannot-log-in": {
+  "vi": [
+   "đúng mật khẩu mà không cho vào",
+   "cứ đăng nhập xong lại bị văng ra"
+  ],
+  "en": [
+   "password is right but it won't let me in",
+   "keeps kicking me out after signing in"
+  ]
+ },
+ "missing-images": {
+  "vi": [
+   "ảnh sản phẩm không hiện, chỉ thấy ô vỡ",
+   "hình trên web mất tiêu hết rồi"
+  ],
+  "en": [
+   "product photos aren't showing up",
+   "just little broken icons instead of my pictures"
+  ]
+ },
+ "works-on-my-machine": {
+  "vi": [
+   "máy tôi chạy ngon, đưa lên mạng thì hỏng",
+   "o nha chay duoc ma khach vao thi loi"
+  ],
+  "en": [
+   "works on my laptop but not online",
+   "fine here, broke the moment I published it"
+  ]
+ },
+ "old-version-showing": {
+  "vi": [
+   "sửa giá rồi mà web vẫn hiện giá cũ",
+   "đổi xong mà trang y như cũ"
+  ],
+  "en": [
+   "I changed the price but it still shows old",
+   "my updates aren't showing on the site"
+  ]
+ },
+ "form-not-saving": {
+  "vi": [
+   "khách điền phiếu gửi xong không thấy đâu",
+   "bấm lưu mà thông tin không được ghi lại"
+  ],
+  "en": [
+   "customers fill in the form, I get nothing",
+   "hit save and nothing was kept"
+  ]
+ },
+ "loading-forever": {
+  "vi": [
+   "cái vòng tròn cứ xoay mãi không xong",
+   "trang quay quay hoai khong vao duoc"
+  ],
+  "en": [
+   "it just keeps spinning and never finishes",
+   "stuck on loading forever"
+  ]
+ },
+ "broken-on-phone": {
+  "vi": [
+   "xem trên điện thoại chữ đè lên nhau hết",
+   "máy tính đẹp mà điện thoại thì lệch tùm lum"
+  ],
+  "en": [
+   "looks a mess on my phone",
+   "customers say buttons are off screen on mobile"
+  ]
+ },
+ "slow-site": {
+  "vi": [
+   "web shop chậm rì, khách bỏ đi hết",
+   "bấm gì cũng phải đợi lâu kinh khủng"
+  ],
+  "en": [
+   "my store takes ages to do anything",
+   "why is everything so painfully slow"
+  ]
+ },
+ "fix-breaks-other": {
+  "vi": [
+   "AI sửa chỗ này lại hư chỗ kia",
+   "sua xong cai nay thi cai khac chet"
+  ],
+  "en": [
+   "it fixed one thing and broke another",
+   "every time the AI repairs something, something else dies"
+  ]
+ },
+ "ai-says-done": {
+  "vi": [
+   "AI bảo xong rồi mà vẫn lỗi y nguyên",
+   "nó nói đã sửa nhưng có sửa gì đâu"
+  ],
+  "en": [
+   "AI says it's fixed but it isn't",
+   "keeps telling me done when nothing works"
+  ]
+ },
+ "email-not-arriving": {
+  "vi": [
+   "khách đặt hàng không nhận được thư xác nhận",
+   "gửi email mà chẳng tới ai cả"
+  ],
+  "en": [
+   "customers never get the confirmation email",
+   "my emails aren't reaching anyone"
+  ]
+ },
+ "saved-twice": {
+  "vi": [
+   "bấm một lần mà ra hai đơn hàng",
+   "khach bi tru tien hai lan"
+  ],
+  "en": [
+   "one order showed up twice",
+   "customer got charged two times for one purchase"
+  ]
+ },
+ "others-see-data": {
+  "vi": [
+   "khách này xem được đơn của khách khác",
+   "sao người lạ thấy được thông tin của tôi"
+  ],
+  "en": [
+   "a customer can see someone else's orders",
+   "people are seeing other people's private info"
+  ]
+ },
+ "paid-not-marked": {
+  "vi": [
+   "khách trả tiền rồi mà đơn vẫn báo chờ",
+   "nhận được tiền nhưng đơn không đổi trạng thái"
+  ],
+  "en": [
+   "customer paid but order still says pending",
+   "money came in, shop thinks they haven't paid"
+  ]
+ },
+ "ai-bill-jump": {
+  "vi": [
+   "tiền AI tháng này tăng vọt không hiểu sao",
+   "hoa don AI tu nhien cao gap may lan"
+  ],
+  "en": [
+   "my AI bill suddenly shot up",
+   "why am I paying so much for AI now"
+  ]
+ },
+ "not-on-google": {
+  "vi": [
+   "tìm tên shop trên google không ra",
+   "web làm xong mà tìm hoài chẳng thấy"
+  ],
+  "en": [
+   "my shop doesn't show up when I google it",
+   "nobody can find my website by searching"
+  ]
+ },
+ "site-not-opening": {
+  "vi": [
+   "gõ địa chỉ web thì báo lỗi không vào được",
+   "vào tên miền mà trình duyệt báo lỗi"
+  ],
+  "en": [
+   "typing my web address just gives an error",
+   "customers say the site can't be reached"
+  ]
+ }
+}

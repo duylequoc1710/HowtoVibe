@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/luong/">VI</a> <a lang="en" href="/en/common-flows/">EN</a></div></div></header>
@@ -55,6 +55,8 @@
 <a class="pg-cell pg-mini" href="/vi/paywall/"><div class="pic" aria-hidden="true"><div class="d d-paywall"><div class="abs art"><b class="hl">Mở quán cà phê với 200 triệu</b><i class="ln" style="width:100%;"></i><i class="ln" style="width:94%;"></i><div class="rest"><i class="ln" style="width:98%;"></i><i class="ln" style="width:88%;"></i><i class="ln" style="width:96%;"></i><i class="ln" style="width:60%;"></i><i class="fog t-show"></i></div></div><div class="abs pw t-show" style="--dy:16px"><div class="panel sel"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg><div><b>Đọc tiếp cả bài</b><span class="small mute">49.000 mỗi tháng</span></div><span class="btn push">Mua gói</span></div></div></div></div><h2>Paywall</h2><p>Chỗ chặn để mời trả tiền</p></a>
 <a class="pg-cell pg-mini" href="/vi/settings-page/"><div class="pic" aria-hidden="true"><div class="d d-settings-page"><div class="abs panel st sel"><div class="nv"><div class="item"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>Hồ sơ</div><div class="item hot"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Thông báo</div><div class="item"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 6 6 12 0 18M12 3c-6 6-6 12 0 18"/></svg>Ngôn ngữ</div><div class="item"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 10h18"/></svg>Trả phí</div></div><div class="op"><div class="row"><b>Thông báo</b><span class="push small mute sv"><span class="t-show"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Đã lưu</span></span></div><div class="row">Có đơn mới<span class="push swb"><i class="sw "></i></span></div><div class="row">Sắp hết hàng<span class="push swb"><i class="sw offs"></i><i class="sw onn"></i></span></div><div class="row">Khuyến mãi<span class="push swb"><i class="sw offs"></i></span></div></div></div><svg class="ptr" style="left:272px;top:116px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div><h2>Settings page</h2><p>Trang cài đặt</p></a></div>
 <nav class="pg-turn"><a href="/vi/ai-cung-dung/"><small>← Chủ đề trước</small>Ai cũng dùng được</a><a href="/vi/dien-thoai/"><small>Chủ đề tiếp theo →</small>Ứng dụng điện thoại</a></nav></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term" hidden></div>
   <div id="pair" hidden></div>
@@ -79,6 +81,7 @@
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

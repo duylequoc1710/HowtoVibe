@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/ve-ngoai/">VI</a> <a lang="en" href="/en/look/">EN</a></div></div></header>
@@ -72,6 +72,8 @@
         <div class="abs item1 t-show"><b style="font-size:20px">Rain jacket</b><b style="font-size:15px">$35.00</b><span class="mute small">Nylon, hood, 3 colors</span><div class="row foot2"><span class="btn">Buy now</span><span class="mute small">Compare</span></div></div>
         <i class="abs n t-late" style="top:43px">1</i><i class="abs n t-late" style="top:76px">2</i><i class="abs n t-late" style="top:139px">3</i></div></div><h2>Visual hierarchy</h2><p>The order the eye follows</p></a></div>
 <nav class="pg-turn"><a href="/en/layout/"><small>← Previous topic</small>Layout</a><a href="/en/interface-styles/"><small>Next topic →</small>Interface styles</a></nav></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term" hidden></div>
   <div id="pair" hidden></div>
@@ -96,6 +98,7 @@
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/password-hashing/">VI</a> <a lang="en" href="/en/password-hashing/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/an-toan/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Password hashing</h1><p>Lưu mật khẩu dạng băm</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-password-hashing"><span class="abs small mute" style="left:20px;top:24px">Hai khách gõ</span><span class="abs small mute" style="left:182px;top:24px">Database chỉ giữ</span><div class="abs panel pwd" style="left:20px;top:50px"><span>An</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:58px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel pwd" style="left:20px;top:92px"><span>Bình</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:100px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel col vault" style="left:180px;top:50px"><div class="row t-show w0"><b class="mono">Qe7f…c1</b></div><div class="row t-show w1"><b class="mono">m02K…9a</b></div></div><div class="abs panel back" style="left:62px;top:146px"><span class="bad"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Không giải ngược được</div></div></div>
@@ -75,6 +77,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

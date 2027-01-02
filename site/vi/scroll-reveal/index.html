@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/scroll-reveal/">VI</a> <a lang="en" href="/en/scroll-reveal/">EN</a></div></div></header>
@@ -42,6 +42,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/chuyen-dong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Chuyển động và cử chỉ</a></p><h1 tabindex="-1">Scroll reveal</h1><p>Cuộn tới đâu hiện tới đó</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-scroll-reveal"><div class="abs glassy"></div><div class="abs clip"><div class="roll"><div class="slot" style="top:6px"><div class="was"><div class="panel row "><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng đôi</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:70px"><div class="was"><div class="panel row "><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng gia đình</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:134px"><div class="now"><div class="panel row sel"><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng nhìn ra biển</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:198px"><span class="mute small">Chưa tới, vẫn đang ẩn</span></div></div></div><i class="abs edge"></i><span class="abs small mute" style="left:238px;top:104px;width:76px">Mép dưới màn hình</span></div></div>
@@ -77,6 +79,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -7,6 +7,9 @@ const GROUPS = [];
 const G = group => GROUPS.push(group);
 // Địa chỉ trang chủ đề: khai báo slug, không có thì lấy id bỏ "g-". Là link đã chia sẻ, đừng đổi.
 const slugOf = (g, l) => g[l].slug || g.id.slice(2);
+// Địa chỉ trang triệu chứng và trang liệt kê chúng. Cũng là link đã chia sẻ.
+const signSlug = (s, l) => s[l].slug || s.id;
+const SIGNS_SLUG = { vi: 'dang-hong', en: 'something-broke' };
 // Chỉ cặp mà cả hai mục cùng nhắc nhau ở "dễ nhầm với" mới có trang so sánh riêng (tools/pages.mjs).
 const isTwin = (a, b) => !!(a[LANGS[0]].not[b.id] && b[LANGS[0]].not[a.id]);
 
@@ -49,8 +52,10 @@ const SKIP = new Set(words('cái bị là của khi một nó có thì và mà �
 const SKIP_BARE = new Set([...SKIP].map(bare));
 let INDEX;
 const terms = () => GROUPS.flatMap(g => g.terms);
+const signs = () => typeof SIGNS === 'undefined' ? [] : SIGNS; // site/signs.js
+const isSign = t => !!t[LANGS[0]].why;
 function buildIndex() {
-  const rows = terms().map(t => ({ t, fields: LANGS.flatMap(l => [[t.name + ' ' + t[l].title, 4], [t[l].say.join(' , '), 3], [t[l].def, 1], [t[l].root, .5]]).map(([s, weight]) => {
+  const rows = [...terms(), ...signs()].map(t => ({ t, fields: LANGS.flatMap(l => [[t[l].name || t.name + ' ' + t[l].title, 4], [t[l].say.join(' , '), 3], [t[l].def, 1], [t[l].root || '', .5]]).map(([s, weight]) => {
     const raw = words(s); return { raw, plain: raw.map(bare), weight };
   }) }));
   const seen = {};
@@ -80,6 +85,7 @@ function find(query) {
 
 const ASK = {
   vi: { fix: 'Sửa X', add: 'Thêm X', mend: 'Sửa giúp tôi chuyện này: X', check: 'Kiểm tra dự án của tôi về X', find: 'Kiểm tra dự án của tôi xem có bị X không', do: 'Làm giúp tôi: X', rule: 'Từ giờ, khi làm dự án này, làm theo cách sau về X', explain: 'Giải thích cho tôi X bằng lời thường, tôi không biết lập trình', style: 'Đổi giao diện sang kiểu X', kit: 'Dựng giao diện bằng X',
+    hunt: ['Dự án của tôi đang gặp chuyện này: X.', 'Tìm nguyên nhân trước, chưa sửa gì. Xem giúp tôi: X.', 'Nói lại bằng lời thường: nguyên nhân là gì, bạn thấy bằng chứng ở đâu. Đề xuất cách sửa ít đụng chạm nhất, rồi chờ tôi đồng ý.', 'Tôi chưa kể mình đã làm gì và thấy gì, nên hỏi tôi trước khi bắt đầu.'],
     at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn', and: ' và ', lack: { place: 'đặt ở màn hình nào', where: 'nó nằm ở màn hình nào', now: 'đang sai gì' }, unsaid: 'Tôi chưa nói X, nên hỏi tôi trước khi làm.', unsure: 'Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.',
     end: {
       fix: 'Chỉ sửa đúng phần này, giữ nguyên các phần khác.',
@@ -92,6 +98,7 @@ const ASK = {
       style: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.',
       kit: 'Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' } },
   en: { fix: 'Fix the X', add: 'Add this: X', mend: 'Fix this for me: X', check: 'Check how my project handles X', find: 'Check whether my project has this problem: X', do: 'Do this for me: X', rule: 'From now on in this project, work this way on X', explain: 'Explain X to me in plain words, because I do not code', style: 'Restyle the interface as X', kit: 'Build the interface with X',
+    hunt: ['My project has this problem: X.', 'Find the cause first and do not change anything yet. Check this for me: X.', 'Tell me in plain words what the cause is and where you see the evidence. Suggest the smallest fix, then wait for my OK.', 'I have not told you what I did and what I saw, so ask me before you start.'],
     at: 'on the screen', now: 'Right now', want: 'What I want', and: ' and ', lack: { place: 'which screen it goes on', where: 'which screen it is on', now: 'what is wrong' }, unsaid: 'I have not said X, so ask me before you start.', unsure: 'If anything is unclear, ask me before you start.',
     end: {
       fix: 'Change only this part and leave everything else as it is.',
@@ -116,10 +123,10 @@ const WAYS = {
   rule: ['frontend', 'json', 'component', 'commit', 'branch', 'pull-request', 'framework', 'dependency', 'version-number', 'console-log', 'debugging', 'mock-data', 'mvp', 'acceptance-criteria', 'prompt', 'context-window', 'token', 'vibe-coding', 'ai-model', 'ai-agent', 'tool-use', 'plan-mode', 'subagent', 'hallucination', 'knowledge-cutoff'],
   do: ['native-app', 'pwa', 'cross-platform', 'webview', 'app-review', 'realtime', 'webhook', 'debounce', 'cron-job', 'domain-hosting', 'two-factor', 'repository', 'build', 'deploy', 'staging-production', 'rollback', 'automated-test', 'refactor', 'mcp', 'rules-file', 'rag', 'sitemap', 'redirect', 'open-graph', 'favicon', 'analytics', 'ab-test'],
 };
-const waysOf = t => isStyle(t) ? ['style'] : isKit(t) ? ['kit'] : !isConcept(t) ? ['fix', 'add'] : WAYS.mend.includes(t.id) ? ['mend', 'check', 'explain'] : WAYS.rule.includes(t.id) ? ['rule', 'explain'] : WAYS.do.includes(t.id) ? ['do', 'check', 'explain'] : ['check', 'do', 'explain'];
+const waysOf = t => isSign(t) ? ['hunt'] : isStyle(t) ? ['style'] : isKit(t) ? ['kit'] : !isConcept(t) ? ['fix', 'add'] : WAYS.mend.includes(t.id) ? ['mend', 'check', 'explain'] : WAYS.rule.includes(t.id) ? ['rule', 'explain'] : WAYS.do.includes(t.id) ? ['do', 'check', 'explain'] : ['check', 'do', 'explain'];
 const wayOf = (t, act) => waysOf(t).includes(act) ? act : waysOf(t)[0];
 // Ô nào hỏi được cho kiểu câu nào.
-const FIELDS = { fix: ['where', 'now'], add: ['where'], mend: ['now'], check: ['now'], do: ['now'], rule: [], explain: [], style: ['where'], kit: [] };
+const FIELDS = { fix: ['where', 'now'], add: ['where'], mend: ['now'], check: ['now'], do: ['now'], rule: [], explain: [], hunt: ['now'], style: ['where'], kit: [] };
 const ON_SCREEN = ['overflow', 'layout-shift', 'color-only', 'bug', 'regression']; // chuyện nhìn thấy được thì hỏi thêm ở màn hình nào
 const fieldsOf = (t, act) => act === 'mend' && ON_SCREEN.includes(t.id) ? ['where', 'now'] : FIELDS[act];
 // Khoá bị lộ thì phải thu hồi ngay, không đợi tìm nguyên nhân: thứ tự xử lý được chọn sẵn và câu kết khác.
@@ -128,9 +135,10 @@ const isUrgent = t => t.id === 'leaked-secret';
 const firstPicks = t => waysOf(t)[0] === 'rule' || isUrgent(t) ? t[LANG].knobs.map(() => 0) : [];
 function buildRequest(t, { act, where = '', now = '', picks = [] } = {}) {
   act = wayOf(t, act);
-  const a = ASK[LANG], tr = t[LANG], said = { where: where.trim(), now: now.trim() }, fields = fieldsOf(t, act), asks = f => fields.includes(f);
-  // Chữ viết tắt như AI, CSS thì giữ nguyên chữ hoa.
-  const title = /^\p{Lu}{2}/u.test(tr.title) ? tr.title : tr.title[0].toLowerCase() + tr.title.slice(1);
+  const a = ASK[LANG], tr = t[LANG], low = s => /^\p{Lu}{2}/u.test(s) ? s : s[0].toLowerCase() + s.slice(1); // chữ viết tắt như AI, CSS thì giữ nguyên chữ hoa
+  if (act === 'hunt') return [a.hunt[0].replace(/\bX\b/, () => low(tr.name)), now.trim() && `${a.now}: ${now.trim()}`, a.hunt[1].replace(/\bX\b/, () => tr.ask), a.hunt[2] + (now.trim() ? '' : ` ${a.hunt[3]}`)].filter(Boolean).join('\n');
+  const said = { where: where.trim(), now: now.trim() }, fields = fieldsOf(t, act), asks = f => fields.includes(f);
+  const title = low(tr.title);
   const wants = act === 'explain' ? [] : tr.knobs.flatMap(([label, options], i) => options[picks[i]] ? [`- ${label}: ${options[picks[i]]}`] : []);
   const lacks = ['fix', 'add', 'mend'].includes(act) && !isUrgent(t) ? fields.filter(f => !said[f]).map(f => a.lack[act === 'add' ? 'place' : f]) : [];
   const open = a[act === 'check' && WAYS.mend.includes(t.id) ? 'find' : act].replace('X', () => `${t.name} (${title})`);

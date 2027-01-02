@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/accent-color/">VI</a> <a lang="en" href="/en/accent-color/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/en/look/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Look</a></p><h1 tabindex="-1">Accent color</h1><p>The one color that stands out</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-accent-color"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="stack"><div class="t-hide col"><div class="row"><i class="av ac"></i><b class="tint" style="font-size:15px">Order 102</b></div><i class="ln ac" style="width:200px"></i><i class="ln ac" style="width:160px"></i><i class="ln" style="width:184px"></i><div class="row" style="margin-top:12px"><span class="btn ac">Print</span><span class="btn ac">Send</span><span class="btn ac">Accept order</span></div></div><div class="t-show col"><div class="row"><i class="av "></i><b class="" style="font-size:15px">Order 102</b></div><i class="ln " style="width:200px"></i><i class="ln " style="width:160px"></i><i class="ln" style="width:184px"></i><div class="row" style="margin-top:12px"><span class="btn ghost">Print</span><span class="btn ghost">Send</span><span class="sel"><span class="btn ac">Accept order</span></span></div></div></div></div></div></div></div>
@@ -75,6 +77,7 @@ Change only this part and leave everything else as it is. I have not said which 
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>
