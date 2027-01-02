@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>shadcn/ui: Chép mã component về làm của mình | HowtoVibe</title>
+<meta name="description" content="Bộ nút, hộp thoại, bảng có vẻ ngoài gọn, trắng đen, viền mảnh, hay gặp ở các trang do AI dựng. Mã của từng món nằm ngay trong dự án của bạn.">
+<meta property="og:title" content="shadcn/ui: Chép mã component về làm của mình">
+<meta property="og:description" content="Bộ nút, hộp thoại, bảng có vẻ ngoài gọn, trắng đen, viền mảnh, hay gặp ở các trang do AI dựng. Mã của từng món nằm ngay trong dự án của bạn.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/shadcn-ui/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/shadcn-ui/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/shadcn-ui/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/shadcn-ui/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-shadcn-ui{.cd{font:500 10.5px/1.4 ui-monospace,Menlo,monospace;white-space:nowrap}.cd u{text-decoration:none;font-weight:700}.f{display:flex;align-items:center;gap:6px;height:24px;font-size:11.5px;white-space:nowrap}.kho{left:18px;top:30px;width:104px;padding:11px 12px;border:1px dashed var(--d-mute);border-radius:9px}.kho b,.pj b{display:flex;font-size:11.5px;margin-bottom:4px;white-space:nowrap}.pj{left:146px;top:20px;width:156px;height:160px;padding:11px 12px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:9px}.pj b{gap:6px}.in{padding-left:10px;color:var(--d-mute)}.own{margin:5px 0 0 18px;width:108px;padding:1px 7px 6px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:6px}.ed{padding-top:3px;border-top:1px solid var(--d-line)}.bt2{display:inline-grid;place-items:center;margin:11px 0 0 18px;height:26px;padding:0 17px;border-radius:13px;background:var(--d-key);color:var(--d-onkey);font-size:11.5px;font-weight:600}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/shadcn-ui/">VI</a> <a lang="en" href="/en/shadcn-ui/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-bo-dung-san"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bộ giao diện dựng sẵn</a></p><h1 tabindex="-1">shadcn/ui</h1><p>Chép mã component về làm của mình</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-shadcn-ui"><div class="abs kho"><b>shadcn/ui</b><span class="f"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>button</span><span class="f"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>dialog</span><span class="f"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>table</span></div><div class="abs pj"><b class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>Dự án của bạn</b><span class="f in"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>components/ui</span><div class="sel t-show own" style="--dx:-150px;--dy:-24px"><span class="f"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>button</span><div class="ed"><span class="cd">bo góc: <u>8 → 20</u></span></div></div><span class="bt2 t-late">Mua</span></div></div></div>
+<div class="pg-def"><p>Bộ nút, hộp thoại, bảng có vẻ ngoài gọn, trắng đen, viền mảnh, hay gặp ở các trang do AI dựng. Mã của từng món nằm ngay trong dự án của bạn.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Với thư viện thường, bạn cài một gói và không đụng vào ruột. Ở đây, một lệnh chép mã của món bạn cần vào thư mục dự án, từ đó nó là của bạn, muốn sửa gì cứ sửa thẳng. AI đọc được mã đó nên sửa theo lời bạn cũng dễ hơn.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Xin công thức về chép vào sổ nhà mình: thêm bớt gia vị tuỳ ý, nhưng người cho có cải tiến thì bạn phải tự cập nhật.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng React mới làm cùng AI, khi muốn có nền đẹp sẵn mà vẫn chỉnh được sâu.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để nguyên kiểu mặc định rồi thấy trang mình giống nhiều trang AI khác. Nhờ AI đổi màu, phông chữ và độ bo góc ở phần biến chung trước, rồi mới sửa từng món.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/component-library/">Component library</a></b>: Thư viện thường cài như một gói rồi dùng. shadcn/ui chép mã vào dự án để bạn sở hữu và sửa.</p><p><b><a href="/vi/radix-ui/">Radix UI</a></b>: Radix lo phần hành vi, không có vẻ ngoài. shadcn/ui là món đã có cả vẻ ngoài, phần hành vi bên trong lấy từ Base UI (mặc định cho dự án mới từ tháng 7/2026), Radix hoặc React Aria.</p><p><b><a href="/vi/tailwind-css/">Tailwind CSS</a></b>: Tailwind là cách viết kiểu dáng. shadcn/ui dùng Tailwind để tạo vẻ ngoài cho component.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Dựng giao diện bằng shadcn/ui (chép mã component về làm của mình).
+Mong muốn:
+- Chỉnh cho khác đi: đổi màu, phông chữ, độ bo góc trong các biến chung
+- Lấy về: chỉ những món màn hình này cần
+Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://ui.shadcn.com/docs" target="_blank" rel="noopener">shadcn/ui: Introduction</a><a href="https://ui.shadcn.com/docs/theming" target="_blank" rel="noopener">shadcn/ui: Theming</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/ant-design/"><small>← Mục trước</small>Ant Design<span>Bộ làm sẵn cho phần mềm doanh nghiệp</span></a><a href="/vi/radix-ui/"><small>Mục tiếp theo →</small>Radix UI<span>Phần hành vi, chưa có vẻ ngoài</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

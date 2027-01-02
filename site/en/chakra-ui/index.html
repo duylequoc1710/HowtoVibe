@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Chakra UI: Styled right on each piece | HowtoVibe</title>
+<meta name="description" content="A set of parts for React with soft corners and both light and dark mode. To change a size or color, you write it on the piece itself.">
+<meta property="og:title" content="Chakra UI: Styled right on each piece">
+<meta property="og:description" content="A set of parts for React with soft corners and both light and dark mode. To change a size or color, you write it on the piece itself.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/chakra-ui/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/chakra-ui/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/chakra-ui/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/chakra-ui/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-chakra-ui{.cd{display:block;font:500 10.5px/1.5 ui-monospace,Menlo,monospace;white-space:nowrap}.fm{width:170px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:11.5px}.fi{width:100%;height:27px;padding:0 9px;display:flex;align-items:center}.ro{display:flex;align-items:center;gap:7px;margin:3px 0}.tg{width:28px;height:16px;border-radius:8px;position:relative;flex:none}.tg::before{content:"";position:absolute;right:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff}.bt{display:grid;place-items:center;height:28px;padding:0 13px;font-weight:600}
+.raw{gap:4px;color:var(--d-ink);font-family:"Times New Roman",serif;font-size:13px}.raw .fi{width:110px;height:20px;padding:0 3px;border:1px solid var(--d-mute)}.raw .tg{width:12px;height:12px;border-radius:1px;border:1px solid var(--d-mute)}.raw .tg::before{content:none}.raw .bt{height:20px;padding:0 6px;border:1px solid var(--d-mute);border-radius:2px;background:var(--d-fill);font-weight:400}.cb{left:20px;top:28px;width:166px;height:144px;padding:15px 14px;display:flex;flex-direction:column;justify-content:space-between;background:var(--d-bg);border:1px solid var(--d-line);border-radius:10px}.cb .cd{font-size:11px}.ln2{display:grid;gap:5px;margin-left:10px;padding:3px 1px;width:128px}.cb b{font-weight:700;color:light-dark(#0b7a70,#2dd4bf)}.rs{left:198px;top:28px;width:108px;height:144px;display:grid;place-items:center}.rs>*{grid-area:1/1}.bt{border-radius:6px;color:#fff;white-space:nowrap}.s1{background:#52525b;height:26px;font-size:11px;padding:0 10px}.s2{background:#0d9488;height:40px;font-size:14.5px;padding:0 19px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/chakra-ui/">VI</a> <a lang="en" href="/en/chakra-ui/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-bo-dung-san"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Ready-made interface kits</a></p><h1 tabindex="-1">Chakra UI</h1><p>Styled right on each piece</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-chakra-ui"><div class="abs cb"><span class="cd">&lt;Button</span><div class="ln2 sel"><span class="cd">size="<b>lg</b>"</span><span class="cd">colorPalette="<b>teal</b>"</span></div><span class="cd">&gt;Book&lt;/Button&gt;</span></div><div class="abs rs"><span class="bt t-hide s1">Book</span><span class="bt t-show s2">Book</span></div></div></div>
+<div class="pg-def"><p>A set of parts for React with soft corners and both light and dark mode. To change a size or color, you write it on the piece itself.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Each piece takes its style through &quot;knobs&quot; with names close to speech, such as size &quot;lg&quot; or color palette &quot;teal&quot;. As long as you use those ready names, the values come from one shared table, so even when you adjust single spots, the whole page keeps the same colors and spacing.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Ordering bubble tea. You pick a size and a sweetness from the menu and the shop makes exactly that.</p></div></section>
+<section class="pg-part"><h2>Use it when</h2><div><p>React apps that need to come together fast with a friendly look, and code that is easy to read.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Following instructions for an old version. Version 3 is written quite differently from version 2, AI easily mixes the two, and the code fails. Say which version the project uses.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/tailwind-css/">Tailwind CSS</a></b>: Tailwind writes styles as a string of names and brings no pieces. Chakra has the pieces, and styles are written as separate properties.</p><p><b><a href="/en/material-ui/">Material UI</a></b>: Material UI clearly has the Google look. Chakra is more neutral.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Build the interface with Chakra UI (styled right on each piece).
+What I want:
+- Version: the one this project uses, following the docs for that version
+- Color: one main palette for the brand, defined in one place
+- Dark mode: support both light and dark
+First check which interface kit this project already uses. If there is a different one, stop and ask me, and do not mix the two. Follow the official docs for the exact version. Show me one screen first, before doing the rest.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://chakra-ui.com/docs/get-started/migration" target="_blank" rel="noopener">Chakra UI: Migration to v3</a><a href="https://chakra-ui.com/docs/components/button" target="_blank" rel="noopener">Chakra UI: Button</a></p></div></section>
+<nav class="pg-turn"><a href="/en/radix-ui/"><small>← Previous</small>Radix UI<span>Behavior without a look</span></a><a href="/en/fluent-ui/"><small>Next →</small>Fluent UI<span>Ready-made set in the Microsoft style</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
