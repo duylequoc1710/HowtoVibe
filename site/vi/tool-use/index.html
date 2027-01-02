@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Tool use: AI nhờ chương trình làm hộ | HowtoVibe</title>
+<meta name="description" content="Giữa câu trả lời, AI đưa ra một yêu cầu như &quot;tra tồn kho áo len&quot;, chương trình chạy việc đó và đưa kết quả lại cho nó.">
+<meta property="og:title" content="Tool use: AI nhờ chương trình làm hộ">
+<meta property="og:description" content="Giữa câu trả lời, AI đưa ra một yêu cầu như &quot;tra tồn kho áo len&quot;, chương trình chạy việc đó và đưa kết quả lại cho nó.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/tool-use/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/tool-use/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/tool-use/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/tool-use/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-tool-use{.uq,.uans{height:28px;padding:0 11px;display:flex;align-items:center;border-radius:10px;white-space:nowrap}.uq{background:var(--d-fill)}.uans{border:1px solid var(--d-line)}.ubox{width:92px;height:74px;border:1px solid var(--d-line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;white-space:nowrap}.uslip{width:88px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:var(--d-key);color:var(--d-onkey);font-size:10.5px;font-weight:600;white-space:nowrap}.uback{background:var(--d-bg);color:var(--d-ink);border:1px solid var(--d-mute)}.w1{animation-delay:.4s;animation-fill-mode:backwards}.w2{animation-delay:.8s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/tool-use/">VI</a> <a lang="en" href="/en/tool-use/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-voi-ai"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Làm việc với AI</a></p><h1 tabindex="-1">Tool use</h1><p>AI nhờ chương trình làm hộ</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-tool-use"><div class="abs uq" style="left:14px;top:14px">Còn áo len không?</div><div class="abs ubox" style="left:14px;top:60px"><b>AI</b><span class="small mute">chỉ viết chữ</span></div><div class="abs ubox" style="left:214px;top:60px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><span class="small mute">Chương trình</span></div><div class="abs uslip sel t-show" style="left:116px;top:58px;--dx:-40px">Tra kho: áo len</div><div class="abs uslip uback t-show w1" style="left:116px;top:100px;--dx:40px">Còn 3 cái</div><div class="abs uans t-show w2" style="left:14px;top:150px">Dạ còn 3 cái ạ.</div></div></div>
+<div class="pg-def"><p>Giữa câu trả lời, AI đưa ra một yêu cầu như &quot;tra tồn kho áo len&quot;, chương trình chạy việc đó và đưa kết quả lại cho nó.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Bản thân model chỉ tạo ra chữ. Bạn hoặc công cụ khai trước những việc được phép nhờ, model trả về tên việc kèm dữ liệu cần dùng, chương trình mới thật sự chạy rồi gửi kết quả vào cuộc trò chuyện. Có việc chạy ở máy chủ của nhà cung cấp AI, có việc chạy ở ứng dụng của bạn, nên quyền hạn nằm ở chỗ chương trình.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Quản lý ngồi văn phòng viết phiếu &quot;kiểm kho giúp&quot;, thủ kho đi kiểm rồi báo số.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi muốn chatbot trả lời bằng số liệu thật, đặt lịch, gửi thư hay tìm trên web.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tin rằng AI &quot;đã làm&quot; chỉ vì nó nói vậy. Xem lại công cụ có thật sự được gọi và trả về thành công không.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/mcp/">MCP (Model Context Protocol)</a></b>: Tool use là việc nhờ và nhận kết quả. MCP là một chuẩn chung để cắm công cụ vào ứng dụng AI.</p><p><b><a href="/vi/api/">API</a></b>: API là cửa của một hệ thống. Công cụ của AI thường là lớp bọc gọi vào API đó.</p><p><b><a href="/vi/ai-agent/">AI agent</a></b>: Một lần dùng công cụ là một bước. Agent lặp nhiều bước như vậy.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Tool use (aI nhờ chương trình làm hộ).
+Mong muốn:
+- Công cụ được phép: chỉ đọc dữ liệu
+- Khi công cụ lỗi: nói thật là không lấy được, không đoán số
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" target="_blank" rel="noopener">Claude Docs: Tool use</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/ai-agent/"><small>← Mục trước</small>AI agent<span>AI tự làm nhiều bước</span></a><a href="/vi/mcp/"><small>Mục tiếp theo →</small>MCP (Model Context Protocol)<span>Ổ cắm chung cho công cụ AI</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

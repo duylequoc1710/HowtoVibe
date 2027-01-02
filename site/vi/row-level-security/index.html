@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Row-level security: Database tự lọc từng dòng | HowtoVibe</title>
+<meta name="description" content="Luật đặt ngay trong database quyết định mỗi người được đọc và sửa những dòng nào trong một bảng.">
+<meta property="og:title" content="Row-level security: Database tự lọc từng dòng">
+<meta property="og:description" content="Luật đặt ngay trong database quyết định mỗi người được đọc và sửa những dòng nào trong một bảng.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/row-level-security/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/row-level-security/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/row-level-security/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/row-level-security/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-row-level-security{.who{width:58px;display:grid;justify-items:center;gap:3px;padding:7px 2px}.tb{width:188px;gap:3px;padding:7px}.mine{background:var(--d-fill);font-weight:600}.no{color:var(--d-mute)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/row-level-security/">VI</a> <a lang="en" href="/en/row-level-security/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-an-toan"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Row-level security</h1><p>Database tự lọc từng dòng</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-row-level-security"><div class="abs panel who" style="left:16px;top:82px"><span class="av">An</span><span class="small">đang hỏi</span></div><div class="abs mute" style="left:80px;top:92px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><span class="abs small mute" style="left:114px;top:20px">Bảng đơn hàng</span><div class="abs panel sel col tb" style="left:112px;top:44px"><div class="item mine">Đơn 101<span class="push">An</span><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="item no">Đơn 102<span class="push">Bình</span><span class="t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div><div class="item mine">Đơn 103<span class="push">An</span><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="item no">Đơn 104<span class="push">Chi</span><span class="t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div></div><span class="abs small mute" style="left:114px;top:176px">Luật: chỉ dòng của mình</span></div></div>
+<div class="pg-def"><p>Luật đặt ngay trong database quyết định mỗi người được đọc và sửa những dòng nào trong một bảng.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Khi trang cho trình duyệt gọi thẳng database, như kiểu thường gặp với Supabase, thì ẩn nút trên màn hình không cản được ai. Với row-level security, database kiểm người hỏi ở từng truy vấn và chỉ trả dòng được phép. Đã bật mà chưa viết luật thì người dùng thường không thấy gì; chủ bảng, quản trị và khoá bí mật của máy chủ (như service_role của Supabase) thường vẫn đi qua được.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Tủ thư chung cư. Ai cũng vào được sảnh, nhưng chìa của bạn chỉ mở đúng ngăn của bạn.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Bảng nào trình duyệt truy cập được thì cần bật, nhất là đơn hàng, hồ sơ, tin nhắn. Với Supabase, để tắt thì người lạ có thể đọc và sửa bảng đó bằng khoá công khai nằm sẵn trong trang.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Bật rồi viết luật cho phép tất cả để hết lỗi. Lúc đó người lạ đọc được toàn bộ bảng mà trang vẫn chạy bình thường.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/authorization/">Authorization</a></b>: Authorization là câu hỏi ai được làm gì, ở bất kỳ tầng nào. RLS là một cách thực hiện nó ngay trong database.</p><p><b><a href="/vi/authentication/">Authentication</a></b>: Authentication xác định bạn là ai. RLS dùng kết quả đó để lọc dòng.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Row-level security (database tự lọc từng dòng).
+Mong muốn:
+- Mặc định: không ai thấy gì, rồi mở từng quyền cần thiết
+- Kiểm thử: đăng nhập hai tài khoản, thử đọc và sửa dữ liệu của nhau
+- Khoá bí mật: chỉ nằm ở máy chủ, không bao giờ trong trình duyệt
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.postgresql.org/docs/current/ddl-rowsecurity.html" target="_blank" rel="noopener">PostgreSQL: Row Security Policies</a><a href="https://supabase.com/docs/guides/database/postgres/row-level-security" target="_blank" rel="noopener">Supabase Docs: Row Level Security</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/leaked-secret/"><small>← Mục trước</small>Leaked secret<span>Khoá bí mật bị lộ</span></a><a href="/vi/input-validation/"><small>Mục tiếp theo →</small>Server-side input validation<span>Máy chủ kiểm dữ liệu gửi lên</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

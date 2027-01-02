@@ -29,21 +29,27 @@ With the right name, the AI understands you. HowtoVibe takes you from a descript
 
 Not sure which of two similar things you mean? Put them side by side, for example [Modal or Popover](https://howtovibe.vercel.app/#modal-vs-popover).
 
-## 205 entries in 12 topics
+## 275 entries in 18 topics
 | Topic | Entries | Examples |
 |---|---|---|
 | Layout | 17 | Grid, Padding, Sticky |
 | Look | 19 | Font weight, Contrast, Dark mode |
 | Interface styles | 10 | Flat design, Glassmorphism, Bento grid |
+| Ready-made interface kits | 10 | Bootstrap, Tailwind CSS, shadcn/ui |
 | Content blocks | 16 | Card, Table, Badge |
 | Buttons and inputs | 20 | Button, Toggle switch, Date picker |
 | Navigation | 14 | Navbar, Tabs, Breadcrumb |
 | Things that pop up | 12 | Modal, Tooltip, Toast |
 | States | 14 | Hover, Disabled, Skeleton |
 | Motion and gestures | 18 | Fade, Easing, Swipe |
+| Usable by everyone | 12 | Alt text, Screen reader, Touch target |
 | Common flows | 14 | Onboarding, Checkout, Paywall |
+| Phone apps | 12 | Push notification, Deep link, Safe area |
 | Behind the screen | 24 | API, Database, Cache |
+| Safety and data | 12 | Backup, HTTPS, Leaked secret |
 | How products get made | 27 | Commit, Deploy, Bug |
+| Working with AI | 12 | AI agent, MCP, Hallucination |
+| Getting found and measuring | 12 | SEO, Sitemap, Analytics |
 
 ## Free and private
 - Free to use, no account, no ads.

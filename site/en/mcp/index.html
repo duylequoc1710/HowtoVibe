@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>MCP (Model Context Protocol): One socket for AI tools | HowtoVibe</title>
+<meta name="description" content="An open standard for connecting AI applications to outside data and tools, such as calendars, files and databases.">
+<meta property="og:title" content="MCP (Model Context Protocol): One socket for AI tools">
+<meta property="og:description" content="An open standard for connecting AI applications to outside data and tools, such as calendars, files and databases.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/mcp/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/mcp/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/mcp/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/mcp/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-mcp{.xapp{width:80px;height:76px;border:1px solid var(--d-line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;white-space:nowrap;font-size:11px}.xhub{width:44px;height:140px;border-radius:10px;background:var(--d-fill);display:grid;place-items:center}.xw{border-top:1.5px solid var(--d-mute)}.xtool{width:94px;height:32px;border:1px solid var(--d-line);border-radius:8px;display:flex;align-items:center;gap:7px;padding:0 9px;white-space:nowrap}.xpin{width:10px;height:13px;border-radius:3px;background:var(--d-key)}.x1{animation-delay:.3s;animation-fill-mode:backwards}.x2{animation-delay:.6s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/mcp/">VI</a> <a lang="en" href="/en/mcp/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-voi-ai"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Working with AI</a></p><h1 tabindex="-1">MCP (Model Context Protocol)</h1><p>One socket for AI tools</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-mcp"><div class="abs xapp" style="left:14px;top:62px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><b>AI app</b></div><i class="abs xw" style="left:94px;top:99px;width:24px"></i><div class="abs sel xhub" style="left:118px;top:30px"><b>MCP</b></div><i class="abs xw" style="left:162px;top:46px;width:48px"></i><i class="abs xpin t-show x0" style="left:162px;top:40px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:30px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 11h16M8 3v5M16 3v5"/></svg>Calendar</div><i class="abs xw" style="left:162px;top:100px;width:48px"></i><i class="abs xpin t-show x1" style="left:162px;top:94px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:84px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>Files</div><i class="abs xw" style="left:162px;top:154px;width:48px"></i><i class="abs xpin t-show x2" style="left:162px;top:148px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:138px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Data</div></div></div>
+<div class="pg-def"><p>An open standard for connecting AI applications to outside data and tools, such as calendars, files and databases.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Without a standard, each AI app has to write its own connection to each service. With MCP, whoever offers a tool builds an &quot;MCP server&quot; once, and AI apps that support MCP can reuse it. A server is a real program that may read data and run commands, so install only ones you trust.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A USB-C port: one kind of plug for many devices instead of a different cable for each.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You want the AI to read data or act directly inside a tool you already use.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Installing an unknown MCP server from the web to save time. A server running on your computer without its own restrictions may have the same reach as the AI app that starts it: reading files, running commands.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/api/">API</a></b>: An API is one service's own door. MCP is a common way for AI apps to find and use such doors.</p><p><b><a href="/en/tool-use/">Tool use</a></b>: Tool use is the AI asking for an action. MCP is one route for bringing tools in.</p><p><b><a href="/en/dependency/">Dependency</a></b>: A dependency is other people's code inside your product. An MCP server plugs into the AI tool.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about MCP (Model Context Protocol) (one socket for AI tools).
+What I want:
+- Rights: read only, just the data needed
+- Server source: only the official one from that service
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">Model Context Protocol: Introduction</a><a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" target="_blank" rel="noopener">Model Context Protocol: Security best practices</a></p></div></section>
+<nav class="pg-turn"><a href="/en/tool-use/"><small>← Previous</small>Tool use<span>AI asks a program to act</span></a><a href="/en/rules-file/"><small>Next →</small>Rules file (CLAUDE.md, AGENTS.md)<span>Standing notes for the AI</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

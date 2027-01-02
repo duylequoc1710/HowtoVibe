@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Rules file (CLAUDE.md, AGENTS.md): Standing notes for the AI | HowtoVibe</title>
+<meta name="description" content="A text file in the project, such as CLAUDE.md or AGENTS.md, holding conventions the AI reads whenever a session starts.">
+<meta property="og:title" content="Rules file (CLAUDE.md, AGENTS.md): Standing notes for the AI">
+<meta property="og:description" content="A text file in the project, such as CLAUDE.md or AGENTS.md, holding conventions the AI reads whenever a session starts.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/rules-file/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/rules-file/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/rules-file/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/rules-file/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-rules-file{.fsheet{width:128px;height:128px;padding:11px;display:flex;flex-direction:column;gap:9px;background:var(--d-bg);border:1px solid var(--d-mute);border-radius:6px;font-size:10.5px;white-space:nowrap}.fchat{width:126px;height:140px}.fme,.fai{padding:5px 8px;border-radius:8px;white-space:nowrap;font-size:11px}.fme{background:var(--d-fill);align-self:flex-end}.fai{border:1px solid var(--d-line)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/rules-file/">VI</a> <a lang="en" href="/en/rules-file/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-voi-ai"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Working with AI</a></p><h1 tabindex="-1">Rules file (CLAUDE.md, AGENTS.md)</h1><p>Standing notes for the AI</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-rules-file"><div class="abs sel fsheet" style="left:18px;top:34px"><b class="row" style="gap:5px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>AGENTS.md</b><span>• Reply in English</span><span>• Prices in USD</span><span>• Do not edit .env</span></div><div class="abs mute t-show" style="left:153px;top:88px;--dx:-8px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel col fchat" style="left:178px;top:30px"><span class="small mute">New session</span><span class="fme">Add shipping fee</span><span class="fai t-show">Read the notes.<br>Shipping: $3</span></div></div></div>
+<div class="pg-def"><p>A text file in the project, such as CLAUDE.md or AGENTS.md, holding conventions the AI reads whenever a session starts.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>A new session usually starts without the memory of earlier chats, so anything lasting has to live in a file. The tool loads it into what the AI reads. Each tool looks for certain file names, so a file with the wrong name may not be read. It is guidance and not a lock: the AI can still miss it, so anything truly forbidden has to be blocked by permissions or an automatic check.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A house rules sheet by the counter for a new hire to read on the first shift. People still forget, so the cash drawer keeps its lock.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You keep repeating the same thing: reply language, how to test, what not to touch.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Putting everything in to be safe. A longer file takes more room and the important lines get missed more often.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/prompt/">Prompt</a></b>: A prompt is for this one time. A rules file is read again in every session.</p><p><b><a href="/en/environment-variable/">Environment variable</a></b>: An environment variable configures a running program, not the AI.</p><p><b><a href="/en/acceptance-criteria/">Acceptance criteria</a></b>: Acceptance criteria say when one task is done. A rules file says how to do all of them.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Rules file (CLAUDE.md, AGENTS.md) (standing notes for the AI).
+What I want:
+- Contents: only everyday conventions, short and specific
+- Forbidden actions: written in the file and also blocked by tool permissions
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener">Claude Code Docs: How Claude remembers your project</a><a href="https://agents.md/" target="_blank" rel="noopener">AGENTS.md</a></p></div></section>
+<nav class="pg-turn"><a href="/en/mcp/"><small>← Previous</small>MCP (Model Context Protocol)<span>One socket for AI tools</span></a><a href="/en/plan-mode/"><small>Next →</small>Plan mode<span>See the plan before changes</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Password hashing: Storing passwords as hashes | HowtoVibe</title>
+<meta name="description" content="The site does not keep the password, only a string computed from it. At login it computes the string again and compares.">
+<meta property="og:title" content="Password hashing: Storing passwords as hashes">
+<meta property="og:description" content="The site does not keep the password, only a string computed from it. At login it computes the string again and compares.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/password-hashing/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/password-hashing/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/password-hashing/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/password-hashing/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-password-hashing{.pwd{width:112px;height:34px;display:flex;align-items:center;padding:0 10px}.vault{width:118px;height:76px;justify-content:center;gap:22px;padding:8px 14px}.mono{font-family:ui-monospace,monospace}.back{display:flex;align-items:center;gap:7px;padding:8px 14px;white-space:nowrap}.bad{color:var(--d-bad)}.w1{animation-delay:.4s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/password-hashing/">VI</a> <a lang="en" href="/en/password-hashing/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-an-toan"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Safety and data</a></p><h1 tabindex="-1">Password hashing</h1><p>Storing passwords as hashes</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-password-hashing"><span class="abs small mute" style="left:20px;top:24px">Two people type</span><span class="abs small mute" style="left:182px;top:24px">Database keeps only</span><div class="abs panel pwd" style="left:20px;top:50px"><span>An</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:58px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel pwd" style="left:20px;top:92px"><span>Ben</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:100px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel col vault" style="left:180px;top:50px"><div class="row t-show w0"><b class="mono">Qe7f…c1</b></div><div class="row t-show w1"><b class="mono">m02K…9a</b></div></div><div class="abs panel back" style="left:62px;top:146px"><span class="bad"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>No way back</div></div></div>
+<div class="pg-def"><p>The site does not keep the password, only a string computed from it. At login it computes the string again and compares.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>Hashing goes one way: you cannot reverse the stored string back into the password, unlike encryption, which a key can open. Each person also gets their own random extra, called a salt, so two identical passwords give different strings. The method is deliberately slow, so someone who steals the database cannot try guesses in bulk.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>A fingerprint. It confirms the right person, but you cannot rebuild the person from the print.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>Whenever your site has password login. A ready-made login service usually handles this part.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Writing your own scheme, or using a fast hash such as MD5 or SHA-256. If the database leaks, weak passwords are guessed very quickly, and people reuse them elsewhere.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/encryption/">Encryption</a></b>: Encryption can be undone with a key. Hashing cannot.</p><p><b><a href="/en/authentication/">Authentication</a></b>: Authentication is confirming who you are. Hashing is how the password is stored for that.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Password hashing (storing passwords as hashes).
+What I want:
+- Who handles it: a ready-made login service or library
+- Forgotten password: send a reset link that expires and works once
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP: Password Storage</a></p></div></section>
+<nav class="pg-turn"><a href="/en/https/"><small>← Previous</small>HTTPS<span>A locked line to the website</span></a><a href="/en/two-factor/"><small>Next →</small>Two-factor authentication<span>Two-step login</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

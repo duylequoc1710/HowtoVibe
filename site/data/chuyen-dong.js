@@ -547,7 +547,7 @@ G({
         like: 'A pull-cord bell: you have to pull far enough before it rings.',
         when: 'Inboxes, feeds and order lists on phones, where the newest item sits on top.',
         trap: 'Finishing without saying whether anything is new, so people keep pulling. On the web it also clashes with the browser\'s own version, which reloads the whole page.',
-        say: ['pull down to update', 'swipe down at the top of the list', 'spinner appears when I pull and let go', 'reload a list on my phone', 'pull but nothing new shows', 'refresh by hand', 'whole page reloads when I pull down'],
+        say: ['pull down to update', 'swipe down at the top of the list', 'spinner appears when I pull and let go', 'reload a list on my phone', 'pull but nothing new shows', 'refresh by hand', 'whole page reloads when I pull down', 'drag the list down to get new posts'],
         not: { 'infinite-scroll': 'Infinite scroll loads older items at the end. Pull to refresh gets the newest at the top.', 'loading-spinner': 'The spinner is the turning circle that says busy. Here the pull made it appear.', realtime: 'Realtime content updates by itself, no pulling needed.' },
         knobs: [['When it finishes', ['add new items on top and say how many', 'only replace the list']], ['Another way', ['add a Refresh button', 'update by itself every minute']]],
       },

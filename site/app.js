@@ -40,7 +40,7 @@ const LAYERS = [
     spots: [['.tbl', 'api'], ['.r2', 'database'], ['.me', 'authentication'], ['.fld', 'debounce'], ['.bellwrap', 'realtime'], ['.r4 .cash', 'cache']] },
 ];
 // Hình đại diện cho mỗi chủ đề ở trang chủ.
-const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
+const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch', 'g-ai-cung-dung': 'touch-target', 'g-dien-thoai': 'push-notification', 'g-an-toan': 'two-factor', 'g-voi-ai': 'ai-agent', 'g-tim-thay': 'open-graph' };
 const LENS = 'sau-lop';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
