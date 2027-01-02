@@ -45,7 +45,7 @@ for (const t of kit.terms()) for (const c of new Set([...t.demo().matchAll(/clas
 // Trang riêng của từng mục phải khớp dữ liệu hiện tại.
 if (!only) {
   const made = pages(), at = f => new URL('../site/' + f, import.meta.url), stale = Object.keys(made).filter(f => !existsSync(at(f)) || read('site/' + f) !== made[f]);
-  for (const l of kit.LANGS) if (existsSync(at(l))) stale.push(...readdirSync(at(l)).filter(d => d[0] !== '.' && !made[`${l}/${d}/index.html`]));
+  for (const l of kit.LANGS) if (existsSync(at(l))) stale.push(...readdirSync(at(l)).filter(d => d[0] !== '.' && d !== 'index.html' && !made[`${l}/${d}/index.html`]));
   need(!stale.length, `${stale.length} trang riêng đã cũ (${stale.slice(0, 3).join(', ')}…), chạy: node tools/pages.mjs`);
 }
 errors.forEach(e => console.log('✗', e));

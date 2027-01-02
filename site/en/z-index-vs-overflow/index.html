@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/en/z-index-vs-overflow/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/z-index-vs-overflow/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/z-index-vs-overflow/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-z-index{.menu{width:138px;padding:4px}.photo{left:33px;right:33px;top:122px;bottom:0;border-radius:6px 6px 0 0;border:1px solid var(--d-line)}.photo .ic{transform:translateX(66px)}.photo .pill{position:absolute;right:8px;top:8px;background:var(--d-bg);color:var(--d-ink)}.item .pill{background:var(--d-key);color:var(--d-onkey)}}.d-overflow{.cap{top:22px;width:110px;text-align:center}.boxx{top:44px;width:110px;height:76px;border:1.5px solid var(--d-ink);border-radius:6px;background:var(--d-bg)}.cut{overflow:hidden}.li{height:24px;line-height:24px;padding:0 10px;white-space:nowrap}.spill.sel::after{inset:2px -5px -5px}.spill{width:108px;color:var(--d-bad)}.thumb{position:absolute;right:4px;top:5px;width:4px;height:36px;border-radius:2px;background:var(--d-mute)}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/z-index-vs-overflow/">VI</a> <a lang="en" href="/en/z-index-vs-overflow/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/z-index-vs-overflow/">VI</a> <a lang="en" href="/en/z-index-vs-overflow/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
 <div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

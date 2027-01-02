@@ -10,17 +10,20 @@
 ## Màn hình
 | Màn hình | Địa chỉ | Cách bày |
 |---|---|---|
-| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi hai lối vào xếp chồng, sau đó là 18 ô chủ đề. "Mọi màn hình đều xếp từ sáu lớp" đứng đầu vì đó là điều người làm cần nắm trước tiên. "Xem cả màn hình qua 10 phong cách" đứng sau, cho người đến để tham khảo thiết kế. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
+| Trang chủ | `/vi/`, `/en/` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi hai lối vào xếp chồng, sau đó là 18 ô chủ đề. "Mọi màn hình đều xếp từ sáu lớp" đứng đầu vì đó là điều người làm cần nắm trước tiên. "Xem cả màn hình qua 10 phong cách" đứng sau, cho người đến để tham khảo thiết kế. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `/vi/bo-cuc/`, `/en/layout/` | Tên, một đoạn dẫn, lưới 3 cột |
 | Phong cách giao diện | `/vi/phong-cach/` | Một màn hình lớn đổi theo phong cách được chọn, sáu dạng mỗi dạng một ngành: bán hàng, quản lý (quán cà phê), giới thiệu sản phẩm (học ngoại ngữ), chat với AI, bài viết (tạp chí du lịch), ứng dụng cá nhân (sức khoẻ). Dừng ở sáu, nhiều hơn người xem bị ngợp. Hai hàng nút phải trông khác hẳn nhau: dạng màn hình là một thanh viền bo tròn có biểu tượng, tên phong cách là hàng chữ trơn. Thanh dạng nằm cạnh tên trang, dưới 1160px thành hàng riêng, trên điện thoại thành lưới 3 × 2 để thấy đủ sáu. Tên trang này nhỏ hơn trang khác (36px) để màn hình mẫu lên cao. Nhìn trước, đọc sau: lời dẫn và lưới 10 mục nằm bên dưới. Lý do: người tìm kiểu thiết kế cần thấy tổng thể, không cần tra chữ. Mỗi mục phong cách cũng có màn hình này, nên link của mục là link để gửi cho người khác |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
 | Một mục | `/vi/id/`, `/en/id/` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
+| Sai địa chỉ | `404.html` | Nói không có trang, một nút về trang chủ, và tên của chính thứ đang thấy (Error page). Biết ngôn ngữ từ địa chỉ hoặc lựa chọn cũ thì hiện một tiếng, không biết thì hiện cả hai. Không tải từ điển nên mở nhanh |
 | So sánh | `/vi/id-vs-id/` hoặc `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Dễ nhầm với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
 
 - Mỗi mục có địa chỉ thật vì máy chủ và Google không thấy phần sau dấu `#`. Địa chỉ cũ `#id` tự đổi sang địa chỉ thật. Link nói rõ ngôn ngữ thì mở đúng ngôn ngữ đó, không ghi đè lựa chọn người xem đã bấm.
 - Chủ đề có trang riêng; `slug` trong tệp dữ liệu là địa chỉ đã chia sẻ, không đổi. Tiếng Việt không khai báo thì lấy `id` bỏ `g-`.
 - Cặp so sánh chỉ có trang riêng khi cả hai mục cùng nhắc nhau ở `not` (185 trên 511 cặp), xếp theo thứ tự trong từ điển nên đảo chiều vẫn về một địa chỉ. Các cặp khác và sáu lớp dùng `#`: chữ ở đó chỉ ghép lại, tạo cả nghìn trang giống nhau thì không giúp người tìm. Bỏ một chiều `not` là mất trang của cặp đó.
+- `/` vẫn mở được, rồi đổi sang `/vi/` hoặc `/en/` theo lựa chọn đã nhớ, chưa có thì tiếng Việt. `/#modal`, `/#tat-ca` vẫn chạy như cũ.
+- Trang chủ chỉ có một nơi vẽ: đoạn giữa hai dấu `/* trang chủ */` trong `app.js`, `tools/pages.mjs` chạy lại đúng đoạn đó.
 - Chữ trang một mục, chủ đề và so sánh có hai nơi vẽ: `renderTerm`, `renderTopic`, `renderPair` trong `app.js` và `tools/pages.mjs` (bản đọc khi tắt script). Đổi phần nào thì xem cả hai.
 - Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
 - Phần "Nói với AI" cho sẵn câu dùng được ngay; các ô điền nằm sau "Chỉnh câu cho đúng ý bạn", vì mở trang ra gặp biểu mẫu dài làm người mới ngại. Nút chỉnh đứng trên câu để trên điện thoại, chọn xong lướt xuống là thấy câu đã đổi.

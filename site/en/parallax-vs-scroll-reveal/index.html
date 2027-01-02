@@ -18,13 +18,14 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/en/parallax-vs-scroll-reveal/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/parallax-vs-scroll-reveal/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/parallax-vs-scroll-reveal/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-parallax{.scene{left:16px;top:14px;width:196px;height:172px}.view{position:absolute;inset:0;overflow:hidden;border:1px solid var(--d-line);border-radius:8px;background:var(--d-fill)}.ly{position:absolute;left:0;top:0;transform:translateY(var(--y));animation-name:parallax-scroll;animation-timing-function:ease-in-out}.words{top:186px;left:14px;display:flex;flex-direction:column;gap:8px}
         .far3{left:226px;top:30px;height:100px;display:flex;align-items:end;gap:6px}.far3 div{width:25px;display:grid;justify-items:center;gap:4px}}@keyframes parallax-scroll{0%,22%{transform:none}50%,80%{transform:translateY(var(--y))}98%,to{transform:none}}.d-scroll-reveal{.glassy{left:16px;top:12px;width:210px;height:128px;border:1.5px solid var(--d-mute);border-radius:9px;background:var(--d-bg)}.clip{left:18px;top:14px;width:206px;height:186px;overflow:hidden}.roll{transform:translateY(-68px);animation-name:scroll-reveal-roll;animation-timing-function:ease-in-out}
         .slot{position:absolute;left:12px;width:182px;height:50px;border:1.5px dashed var(--d-mute);border-radius:9px;display:grid;place-items:center}.slot .was,.slot .now{position:absolute;inset:-1.5px}.slot .panel{height:100%;padding:0 9px;box-shadow:none}.slot .img{width:34px;height:34px}.slot .ln{margin-top:5px}
         .edge{left:16px;right:8px;top:139px;border-top:1.5px dashed var(--d-mute)}.now{animation-name:scroll-reveal-in}}@keyframes scroll-reveal-roll{0%,20%{transform:none}40%,86%{transform:translateY(-68px)}97%,to{transform:none}}@keyframes scroll-reveal-in{0%,37%{opacity:0;transform:translateY(22px)}50%,84%{opacity:1;transform:none}90%,to{opacity:0;transform:none}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -32,13 +33,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/parallax-vs-scroll-reveal/">VI</a> <a lang="en" href="/en/parallax-vs-scroll-reveal/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/parallax-vs-scroll-reveal/">VI</a> <a lang="en" href="/en/parallax-vs-scroll-reveal/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
 <div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>
