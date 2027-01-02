@@ -46,5 +46,5 @@ Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
 - `id` trong trang không được trùng `id` của mục (đã gặp với `hero` và `tabs`), nếu không trình duyệt tự cuộn tới đó.
 - Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 205 mục phải chia đôi.
 - Hình thu nhỏ bằng `transform: scale`, không bằng `zoom`: Safari không vẽ chữ dưới `zoom` nhỏ hơn 9px, nên chữ trong hình nhỏ phình ra và bị cắt.
-- Hai màn hình mẫu: HTML ở `site/screens.js`, mười bộ áo ở `site/screens.css`. Bố cục dùng chung, mỗi phong cách đổi biến `--x-*` và thêm vài nét riêng. Thêm phong cách thì thêm một khối `.s-<id>`, xem đủ hai mẫu ở khổ 1040 và 390. `drawLook` phải chạy sau khi trang đã hiện ra, vì cần đo bề rộng.
+- Hai màn hình mẫu: HTML ở `site/screens.js`, mười bộ áo ở `site/screens.css`. Bố cục dùng chung, mỗi phong cách đổi biến `--x-*` và thêm vài nét riêng. Thêm phong cách thì thêm một khối `.s-<id>`, chụp đủ các mẫu bằng `tools/screens.sh`, cả khổ máy tính và điện thoại. `drawLook` phải chạy sau khi trang đã hiện ra, vì cần đo bề rộng.
 - Hình của chủ đề Phong cách giao diện được dùng màu riêng, vì màu là một phần của phong cách. Ô đại diện ở trang chủ vẫn phải gần đơn sắc.
