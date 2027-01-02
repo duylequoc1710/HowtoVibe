@@ -49,7 +49,7 @@ ${part(u.srcs, `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url
       [/<title>.*<\/title>/, `<title>${title} | HowtoVibe</title>`],
       [/<meta name="claude:search".*\n/, ''],
       [/<meta name="description"[^]*?<link rel="canonical".*/, head],
-      ['href="style.css"', 'href="/style.css"'], ['href="demo.css"', 'href="/demo.css"'],
+      ['href="style.css"', 'href="/style.css"'], ['href="demo.css"', 'href="/demo.css"'], ['href="screens.css"', 'href="/screens.css"'],
       ['href="#tat-ca"', 'href="/"'],
       ['id="lang"></div>', `id="lang">${LANGS.map(x => `<a lang="${x}" href="${path(x, t)}">${x.toUpperCase()}</a>`).join(' ')}</div>`],
       ['id="intro"', 'id="intro" hidden'], ['<div id="home">', '<div id="home" hidden>'],

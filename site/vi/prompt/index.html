@@ -27,6 +27,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 </head>
 <body>
@@ -46,7 +47,7 @@
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Mỗi lần nhờ AI viết, sửa hay giải thích.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Chỉ viết &quot;sửa cho đẹp hơn&quot;. AI phải đoán nghĩa của &quot;đẹp&quot;, thường đổi luôn những chỗ bạn không muốn đổi.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/context-window/">Context window</a></b>: Prompt là lời bạn gửi. Context window là tất cả những gì AI nhìn được cùng lúc, gồm cả prompt.</p><p><b><a href="/vi/acceptance-criteria/">Acceptance criteria</a></b>: Acceptance criteria là phần &quot;thế nào là xong&quot;, nên có trong prompt.</p><p><b><a href="/vi/token/">Token</a></b>: Token là đơn vị đo prompt dài hay ngắn.</p></div></section>
-<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Prompt (lời yêu cầu gửi cho ai).
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Prompt (lời yêu cầu gửi cho AI).
 Mong muốn:
 - Nội dung: ở đâu, hiện tại thế nào, muốn thành thế nào
 - Giới hạn: chỉ sửa phần này, giữ nguyên phần khác
@@ -60,6 +61,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào 
 <script src="/kit.js"></script>
 <script src="/data/bo-cuc.js"></script>
 <script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
 <script src="/data/noi-dung.js"></script>
 <script src="/data/nhap.js"></script>
 <script src="/data/dieu-huong.js"></script>
@@ -69,6 +71,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào 
 <script src="/data/luong.js"></script>
 <script src="/data/phia-sau.js"></script>
 <script src="/data/lam-san-pham.js"></script>
+<script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>
 </html>

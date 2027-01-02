@@ -32,11 +32,12 @@ Gọi đúng tên thì AI hiểu đúng ý. HowtoVibe giúp bạn đi từ lời
 
 [![Trang so sánh Modal và Popover đặt cạnh nhau](docs/images/so-sanh.png)](https://howtovibe.vercel.app/#modal-vs-popover)
 
-## 195 mục trong 11 chủ đề
+## 205 mục trong 12 chủ đề
 | Chủ đề | Số mục | Ví dụ |
 |---|---|---|
 | Bố cục | 17 | Grid, Padding, Sticky |
 | Vẻ ngoài | 19 | Font weight, Contrast, Dark mode |
+| Phong cách giao diện | 10 | Flat design, Glassmorphism, Bento grid |
 | Khối nội dung | 16 | Card, Table, Badge |
 | Bấm và nhập | 20 | Button, Toggle switch, Date picker |
 | Điều hướng | 14 | Navbar, Tabs, Breadcrumb |
