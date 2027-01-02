@@ -20,7 +20,7 @@ export function pages() {
   const home = `const all=terms(), byId=Object.fromEntries(all.map(t=>[t.id,t])), u=k=>UI[LANG][k];
     const pic=t=>'<div class="pic" aria-hidden="true"><div class="d d-'+t.id+'">'+t.demo()+'</div></div>';
     const addr=id=>{ const g=GROUPS.find(g=>g.id===id); return byId[id]||g ? '/'+LANG+'/'+(g?slugOf(g,LANG):id)+'/' : '/#'+id; };` + app.match(/\/\* trang chủ \*\/([^]*?)\/\* hết trang chủ \*\//)[1];
-  const { homeHtml, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/screens.js') + ui + home + ';return {homeHtml,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,ic,esc,UI,setLang:l=>LANG=l}')();
+  const { homeHtml, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, firstPicks, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/screens.js') + ui + home + ';return {homeHtml,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,firstPicks,ic,esc,UI,setLang:l=>LANG=l}')();
   const all = terms(), byId = Object.fromEntries(all.map(t => [t.id, t])), shell = read('site/index.html'), out = {};
   const swap = (html, pairs) => pairs.reduce((h, [a, b]) => { if (typeof a === 'string' ? !h.includes(a) : !a.test(h)) throw Error(`site/index.html không còn đoạn ${a}`); return h.replace(a, () => b); }, html);
 
@@ -103,7 +103,7 @@ ${pic(t)}
 <div class="pg-def"><p>${def}</p></div></div>
 ${['root', 'like', 'when', 'trap'].map(k => part(u[k === 'when' && isConcept(t) ? 'meet' : k], `<p>${esc(tr[k])}</p>`)).join('\n')}
 ${part(u.near, Object.entries(tr.not).map(near).join(''))}
-${part(u.ask, `<output>${esc(buildRequest(t, { act: isConcept(t) ? 'about' : 'fix', picks: tr.knobs.map(() => 0) }))}</output>`)}
+${part(u.ask, `<output>${esc(buildRequest(t, { picks: firstPicks(t) }))}</output>`)}
 ${part(u.srcs, `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
 ${turn(side(all[i - 1], '← ' + u.prev), side(all[i + 1], u.next + ' →'))}</article>` });
     }

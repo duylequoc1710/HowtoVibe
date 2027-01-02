@@ -3,25 +3,27 @@ const UI = {
   vi: {
     title: 'Từ điển trực quan về giao diện, web và ứng dụng', h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
     seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'sửa rồi mà vẫn thấy bản cũ'],
+    told: [['Đơn hàng', 'bấm ra ngoài mà bảng không đóng'], ['Tạo đơn', 'điền đủ rồi mà nút vẫn mờ'], ['Báo cáo', 'ô xám hiện mãi, không ra số liệu'], ['', 'đổi giá rồi mà khách vẫn thấy giá cũ']],
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
     kinds: 'Dạng màn hình', looks: 'Xem cả màn hình qua 10 phong cách', looksNote: 'Đang tìm kiểu giao diện để tham khảo? Chọn một trong 6 dạng màn hình rồi bấm từng tên, cả màn hình đổi theo.', full: 'Nhìn trên cả màn hình', others: 'Đổi sang phong cách khác', know: 'Tìm hiểu', read: 'Đọc kỹ từng phong cách',
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
-    ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
+    ask: 'Nói với AI thế nào', ways: { fix: 'Sửa cái đang có', add: 'Thêm mới', mend: 'Sửa giúp tôi', check: 'Kiểm tra dự án', do: 'Làm giúp tôi', rule: 'Dặn AI', explain: 'Giải thích' }, where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
     none: 'Chưa có mục nào khớp. Thử tả hình dáng, vị trí hoặc điều xảy ra khi bấm, ví dụ “trượt từ dưới lên”.', still: 'Dừng hình động', play: 'Chạy hình động', light: 'Nền sáng', dark: 'Nền tối', all: 'Tất cả chủ đề',
-    topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', or: 'hay', side: 'So sánh với', what: 'Là gì', open: 'Xem mục', more: 'So sánh tiếp', steps: ['Bạn tả', 'Bạn có tên đúng', 'Bạn đưa câu này cho AI'], eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chỉnh câu cho đúng ý bạn', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
+    topics: (n, g) => `Hoặc xem ${n} mục theo ${g} chủ đề`, items: 'mục', or: 'hay', side: 'So sánh với', what: 'Là gì', open: 'Xem mục', more: 'So sánh tiếp', steps: ['Bạn tả', 'Bạn có tên đúng', 'Bạn đưa câu này cho AI'], eg: 'Ví dụ', jump: 'Lấy câu để nhờ AI', tune: 'Chọn thêm yêu cầu', best: 'Khớp nhất', near2: 'Cũng có thể là', pick: 'Bấm vào một tên để xem nó là gì', prev: 'Mục trước', next: 'Mục tiếp theo', prevT: 'Chủ đề trước', nextT: 'Chủ đề tiếp theo',
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
     title: 'A visual dictionary of UI, web and app terms', h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
     seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'still seeing the old version'],
+    told: [['Orders', 'clicking outside does not close it'], ['New order', 'everything is filled in but the button stays grey'], ['Reports', 'the grey blocks never turn into numbers'], ['', 'I changed a price and customers still see the old one']],
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
     kinds: 'Kind of screen', looks: 'See a full screen in 10 styles', looksNote: 'Looking for a design direction? Pick one of 6 kinds of screen, then click a name and the whole screen changes.', full: 'On a full screen', others: 'Try another style', know: 'About', read: 'Read about each style',
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
-    ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
+    ask: 'How to ask your AI', ways: { fix: 'Fix what is there', add: 'Add a new one', mend: 'Fix it for me', check: 'Check my project', do: 'Do it for me', rule: 'Tell AI how to work', explain: 'Explain it' }, where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
     none: 'No match yet. Try its shape, its position, or what happens when you click, such as “slides up from the bottom”.', still: 'Stop motion', play: 'Play motion', light: 'Light mode', dark: 'Dark mode', all: 'All topics',
-    topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', or: 'or', side: 'Compare with', what: 'What it is', open: 'Open', more: 'Compare more', steps: ['You describe it', 'You get the right name', 'You give this to your AI'], eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Adjust the sentence', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
+    topics: (n, g) => `Or browse ${n} entries in ${g} topics`, items: 'entries', or: 'or', side: 'Compare with', what: 'What it is', open: 'Open', more: 'Compare more', steps: ['You describe it', 'You get the right name', 'You give this to your AI'], eg: 'For example', jump: 'Get a sentence for your AI', tune: 'Add more choices', best: 'Best match', near2: 'It could also be', pick: 'Click a name to see what it is', prev: 'Previous', next: 'Next', prevT: 'Previous topic', nextT: 'Next topic',
     foot: 'Free for everyone. Every entry links to its sources so you can check it yourself.',
   },
 };
@@ -45,7 +47,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const all = terms();
 const byId = Object.fromEntries(all.map(t => [t.id, t]));
 const groupOf = Object.fromEntries(GROUPS.flatMap(g => g.terms.map(t => [t.id, g])));
-let state = { id: '', act: 'fix', picks: [], where: '', now: '', q: '', open: false }, at = null, layer = 2, touring = true, spot = 0;
+let state = { id: '', act: '', picks: [], where: '', now: '', q: '', open: false }, at = null, layer = 2, touring = true, spot = 0;
 const scrolled = {};
 const u = key => UI[LANG][key];
 const VS = '-vs-', HOME = 'tat-ca';
@@ -88,10 +90,10 @@ const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mu
 // Ví dụ sống: chạy thật qua ô tìm và bộ tạo câu, nên luôn khớp với thứ người xem sẽ nhận được.
 let shown = 0;
 const live = (e, n) => {
-  const t = find(e)[0], step = k => `<p class="pg-label">${k + 1}. ${u('steps')[k]}</p>`;
+  const t = find(e)[0], [where, now] = u('told')[n], step = k => `<p class="pg-label">${k + 1}. ${u('steps')[k]}</p>`;
   return `<div class="pg-live${n === shown ? ' on' : ''}"><div>${step(0)}<button data-try aria-label="${e}">${[...e].map((c, i) => `<span style="animation-delay:${200 + i * 45}ms">${c}</span>`).join('')}</button></div>
   <div>${step(1)}<a href="${addr(t.id)}">${pic(t)}<h3>${t.name}</h3><p>${t[LANG].title}</p></a></div>
-  <div>${step(2)}<p class="pg-say"><span>${buildRequest(t, { act: isConcept(t) ? 'about' : 'fix', picks: [0, 0, 0] })}</span></p></div></div>`;
+  <div>${step(2)}<p class="pg-say"><span>${buildRequest(t, { where, now, picks: firstPicks(t) })}</span></p></div></div>`;
 };
 const homeHtml = () => `<section id="live">${u('tries').map(live).join('')}</section>
   <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>
@@ -189,8 +191,9 @@ function renderTerm() {
   ${isStyle(t) ? `<section class="pg-full"><h2>${u('full')}</h2>${kinds()}<div class="pg-see"></div><a class="pg-open" href="${addr(STYLES)}">${u('others')}</a></section>` : ''}
   ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
   ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why, t.id + VS + id, `${u('side')} ${t.name}`)).join(''))}
-  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) || isStyle(t) || isKit(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
-  <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
+  ${part(u('ask'), `<div class="pg-acts" ${waysOf(t).length < 2 ? 'hidden' : ''}>${waysOf(t).map(w => `<button data-act="${w}">${u('ways')[w]}</button>`).join('')}</div>
+  <div class="pg-form pg-tell">${['where', 'now'].map(f => `<div id="${f}-row"><label for="${f}">${u(f)}</label><input id="${f}" autocomplete="off" placeholder="${u(f + 'Eg')}"></div>`).join('')}</div>
+  <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form">
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
   ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
@@ -213,12 +216,13 @@ function renderPair(a, b) {
   <div class="pg-two pg-opens">${two.map(t => `<div><a class="pg-open" href="${addr(t.id)}">${u('open')} ${t.name}</a></div>`).join('')}</div>
   ${more.length ? `<section class="pg-vs"><h2>${u('more')}</h2><p class="pg-names">${more.map(([x, y]) => `<a href="${addr(x.id + VS + y.id)}">${x.name} ${u('or')} ${y.name}</a>`).join('')}</p></section>` : ''}`;
 }
-const act = () => isConcept(byId[state.id]) ? 'about' : state.act;
-const request = () => buildRequest(byId[state.id], { ...state, act: act(), now: act() === 'add' ? '' : state.now });
+const act = () => wayOf(byId[state.id], state.act);
+const request = () => buildRequest(byId[state.id], state);
 function sync() {
   document.querySelectorAll('.pg-opts button').forEach(b => b.setAttribute('aria-pressed', state.picks[b.dataset.k] === +b.dataset.n));
-  document.querySelectorAll('.pg-acts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.act === state.act));
-  $('now-row').hidden = act() === 'add';
+  document.querySelectorAll('.pg-acts button').forEach(b => b.setAttribute('aria-pressed', b.dataset.act === act()));
+  const fields = fieldsOf(byId[state.id], act()); for (const f of ['where', 'now']) $(f + '-row').hidden = !fields.includes(f);
+  $('term').querySelector('.pg-tell').hidden = !fields.length; $('tune').hidden = act() === 'explain';
   $('out').textContent = request(); $('copy').textContent = u('copy');
 }
 $('term').addEventListener('input', e => { state[e.target.id] = e.target.value; sync(); });
@@ -245,7 +249,7 @@ function route() {
   if (ROOT && location.pathname + location.hash !== addr(from)) history.replaceState(null, '', addr(from));
   const canon = document.querySelector('link[rel=canonical]'); if (canon) canon.href = new URL(addr(from), canon.href); // điện thoại lấy thẻ này khi bấm chia sẻ
   if (at === 'term') {
-    if (id !== state.id) state = { ...state, id, picks: byId[id][LANG].knobs.map(() => 0), now: '' };
+    if (id !== state.id) state = { ...state, id, picks: firstPicks(byId[id]), act: '', now: '' };
     renderTerm();
   }
   if (at === 'topic') renderTopic(g);

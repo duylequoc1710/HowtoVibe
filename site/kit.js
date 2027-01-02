@@ -79,16 +79,30 @@ function find(query) {
 }
 
 const ASK = {
-  vi: { fix: 'Sửa', add: 'Thêm', about: 'Việc này liên quan đến', style: 'Đổi giao diện sang kiểu', kit: 'Dựng giao diện bằng', at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn',
-    fixEnd: 'Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.',
-    addEnd: 'Làm theo kiểu dáng sẵn có của trang, không đổi các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.',
-    styleEnd: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.',
-    kitEnd: 'Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' },
-  en: { fix: 'Fix the', add: 'Add this:', about: 'This is about', style: 'Restyle the interface as', kit: 'Build the interface with', at: 'on the screen', now: 'Right now', want: 'What I want',
-    fixEnd: 'Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.',
-    addEnd: 'Match the existing look of the product and leave everything else as it is. If anything is unclear, ask me before you start.',
-    styleEnd: 'Change only the look and keep the content and behavior as they are. Text and buttons must stay easy to read and see. Show me one screen first, before doing the rest.',
-    kitEnd: 'First check which interface kit this project already uses. If there is a different one, stop and ask me, and do not mix the two. Follow the official docs for the exact version. Show me one screen first, before doing the rest.' },
+  vi: { fix: 'Sửa X', add: 'Thêm X', mend: 'Sửa giúp tôi chuyện này: X', check: 'Kiểm tra dự án của tôi về X', find: 'Kiểm tra dự án của tôi xem có bị X không', do: 'Làm giúp tôi: X', rule: 'Từ giờ, khi làm dự án này, làm theo cách sau về X', explain: 'Giải thích cho tôi X bằng lời thường, tôi không biết lập trình', style: 'Đổi giao diện sang kiểu X', kit: 'Dựng giao diện bằng X',
+    at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn', and: ' và ', lack: { place: 'đặt ở màn hình nào', where: 'nó nằm ở màn hình nào', now: 'đang sai gì' }, unsaid: 'Tôi chưa nói X, nên hỏi tôi trước khi làm.', unsure: 'Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.',
+    end: {
+      fix: 'Chỉ sửa đúng phần này, giữ nguyên các phần khác.',
+      add: 'Làm theo kiểu dáng sẵn có của trang, không đổi các phần khác.',
+      mend: 'Tìm ra nguyên nhân gốc trước và nói lại cho tôi bằng lời thường, rồi mới sửa. Chỉ sửa đúng chỗ gây lỗi.',
+      check: 'Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.',
+      do: 'Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì và đụng tới những phần nào. Có nhiều cách thì nêu cách bạn khuyên và lý do. Chờ tôi đồng ý rồi mới làm.',
+      rule: 'Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đó, để lần sau vẫn nhớ.',
+      explain: 'Lấy một ví dụ ngay trong dự án này, và cho tôi biết khi nào tôi cần để ý tới nó. Chỉ giải thích, chưa sửa gì.',
+      style: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.',
+      kit: 'Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' } },
+  en: { fix: 'Fix the X', add: 'Add this: X', mend: 'Fix this for me: X', check: 'Check how my project handles X', find: 'Check whether my project has this problem: X', do: 'Do this for me: X', rule: 'From now on in this project, work this way on X', explain: 'Explain X to me in plain words, because I do not code', style: 'Restyle the interface as X', kit: 'Build the interface with X',
+    at: 'on the screen', now: 'Right now', want: 'What I want', and: ' and ', lack: { place: 'which screen it goes on', where: 'which screen it is on', now: 'what is wrong' }, unsaid: 'I have not said X, so ask me before you start.', unsure: 'If anything is unclear, ask me before you start.',
+    end: {
+      fix: 'Change only this part and leave everything else as it is.',
+      add: 'Match the existing look of the product and leave everything else as it is.',
+      mend: 'Find the root cause first and tell me in plain words, then fix it. Change only what causes the problem.',
+      check: 'Tell me in plain words how it works now, what is not right, and what to do first. Do not change anything until I agree.',
+      do: 'Before you start, tell me briefly in plain words what you will do and which parts it touches. If there are several ways, say which one you recommend and why. Wait for my OK.',
+      rule: 'If the project has an instructions file for AI, write these down there so they are remembered next time.',
+      explain: 'Use an example from this project, and tell me when I need to care about it. Only explain, do not change anything.',
+      style: 'Change only the look and keep the content and behavior as they are. Text and buttons must stay easy to read and see. Show me one screen first, before doing the rest.',
+      kit: 'First check which interface kit this project already uses. If there is a different one, stop and ask me, and do not mix the two. Follow the official docs for the exact version. Show me one screen first, before doing the rest.' } },
 };
 // Khái niệm hoặc sự cố thì không "thêm mới" được, nên câu yêu cầu mở đầu khác.
 const isConcept = t => ['layout-shift', 'overflow', 'accessibility', 'semantic-html', 'screen-reader', 'color-only', 'native-app', 'pwa', 'cross-platform', 'webview', 'app-review'].includes(t.id) || GROUPS.some(g => ['g-phia-sau', 'g-lam-san-pham', 'g-an-toan', 'g-voi-ai', 'g-tim-thay'].includes(g.id) && g.terms.includes(t));
@@ -96,14 +110,34 @@ const isConcept = t => ['layout-shift', 'overflow', 'accessibility', 'semantic-h
 const isStyle = t => GROUPS.some(g => g.id === 'g-phong-cach' && g.terms.includes(t));
 // Bộ dựng sẵn là lựa chọn cho cả dự án, chọn trước khi làm.
 const isKit = t => GROUPS.some(g => g.id === 'g-bo-dung-san' && g.terms.includes(t));
-function buildRequest(t, { act = 'fix', where = '', now = '', picks = [] } = {}) {
-  const a = ASK[LANG], tr = t[LANG];
-  if (isStyle(t)) act = 'style'; else if (isKit(t)) act = 'kit';
-  const wants = tr.knobs.flatMap(([label, options], i) => options[picks[i]] ? [`- ${label}: ${options[picks[i]]}`] : []);
+// Nhờ AI bằng kiểu câu nào. Kiểu đầu là kiểu hiện sẵn. Khái niệm không nằm trong ba danh sách dưới thì là thứ để kiểm tra rồi mới làm.
+const WAYS = {
+  mend: ['overflow', 'layout-shift', 'color-only', 'race-condition', 'merge-conflict', 'bug', 'regression', 'leaked-secret', 'injection', 'prompt-injection', 'technical-debt', 'hard-code'],
+  rule: ['frontend', 'json', 'component', 'commit', 'branch', 'pull-request', 'framework', 'dependency', 'version-number', 'console-log', 'debugging', 'mock-data', 'mvp', 'acceptance-criteria', 'prompt', 'context-window', 'token', 'vibe-coding', 'ai-model', 'ai-agent', 'tool-use', 'plan-mode', 'subagent', 'hallucination', 'knowledge-cutoff'],
+  do: ['native-app', 'pwa', 'cross-platform', 'webview', 'app-review', 'realtime', 'webhook', 'debounce', 'cron-job', 'domain-hosting', 'two-factor', 'repository', 'build', 'deploy', 'staging-production', 'rollback', 'automated-test', 'refactor', 'mcp', 'rules-file', 'rag', 'sitemap', 'redirect', 'open-graph', 'favicon', 'analytics', 'ab-test'],
+};
+const waysOf = t => isStyle(t) ? ['style'] : isKit(t) ? ['kit'] : !isConcept(t) ? ['fix', 'add'] : WAYS.mend.includes(t.id) ? ['mend', 'check', 'explain'] : WAYS.rule.includes(t.id) ? ['rule', 'explain'] : WAYS.do.includes(t.id) ? ['do', 'check', 'explain'] : ['check', 'do', 'explain'];
+const wayOf = (t, act) => waysOf(t).includes(act) ? act : waysOf(t)[0];
+// Ô nào hỏi được cho kiểu câu nào.
+const FIELDS = { fix: ['where', 'now'], add: ['where'], mend: ['now'], check: ['now'], do: ['now'], rule: [], explain: [], style: ['where'], kit: [] };
+const ON_SCREEN = ['overflow', 'layout-shift', 'color-only', 'bug', 'regression']; // chuyện nhìn thấy được thì hỏi thêm ở màn hình nào
+const fieldsOf = (t, act) => act === 'mend' && ON_SCREEN.includes(t.id) ? ['where', 'now'] : FIELDS[act];
+// Khoá bị lộ thì phải thu hồi ngay, không đợi tìm nguyên nhân: thứ tự xử lý được chọn sẵn và câu kết khác.
+const isUrgent = t => t.id === 'leaked-secret';
+// Ngoài ra chỉ lời dặn cách làm việc mới chọn sẵn, vì nội dung của nó chính là các lựa chọn. Kiểu khác mà chọn sẵn thì AI sẽ sửa cả thứ người ta không nhờ.
+const firstPicks = t => waysOf(t)[0] === 'rule' || isUrgent(t) ? t[LANG].knobs.map(() => 0) : [];
+function buildRequest(t, { act, where = '', now = '', picks = [] } = {}) {
+  act = wayOf(t, act);
+  const a = ASK[LANG], tr = t[LANG], said = { where: where.trim(), now: now.trim() }, fields = fieldsOf(t, act), asks = f => fields.includes(f);
+  // Chữ viết tắt như AI, CSS thì giữ nguyên chữ hoa.
+  const title = /^\p{Lu}{2}/u.test(tr.title) ? tr.title : tr.title[0].toLowerCase() + tr.title.slice(1);
+  const wants = act === 'explain' ? [] : tr.knobs.flatMap(([label, options], i) => options[picks[i]] ? [`- ${label}: ${options[picks[i]]}`] : []);
+  const lacks = ['fix', 'add', 'mend'].includes(act) && !isUrgent(t) ? fields.filter(f => !said[f]).map(f => a.lack[act === 'add' ? 'place' : f]) : [];
+  const open = a[act === 'check' && WAYS.mend.includes(t.id) ? 'find' : act].replace('X', () => `${t.name} (${title})`);
   return [
-    `${a[act]} ${t.name} (${tr.title[0].toLowerCase() + tr.title.slice(1)})${where.trim() ? ` ${a.at} ${where.trim()}` : ''}.`,
-    now.trim() && `${a.now}: ${now.trim()}`,
-    wants.length && `${a.want}:\n${wants.join('\n')}`,
-    a[act + 'End'] || a.fixEnd,
+    `${open}${asks('where') && said.where ? ` ${a.at} ${said.where}` : ''}${act === 'rule' && wants.length ? ':' : '.'}`,
+    asks('now') && said.now && `${a.now}: ${said.now}`,
+    wants.length && (act === 'rule' ? '' : `${a.want}:\n`) + wants.join('\n'),
+    a.end[act === 'mend' && isUrgent(t) ? 'do' : act] + (lacks.length ? ` ${a.unsaid.replace('X', () => lacks.join(a.and))}` : ['fix', 'add', 'mend'].includes(act) && !isUrgent(t) ? ` ${a.unsure}` : ''),
   ].filter(Boolean).join('\n');
 }

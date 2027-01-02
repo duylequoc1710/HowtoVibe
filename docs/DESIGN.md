@@ -26,7 +26,9 @@
 - Trang chủ chỉ có một nơi vẽ: đoạn giữa hai dấu `/* trang chủ */` trong `app.js`, `tools/pages.mjs` chạy lại đúng đoạn đó.
 - Chữ trang một mục, chủ đề và so sánh có hai nơi vẽ: `renderTerm`, `renderTopic`, `renderPair` trong `app.js` và `tools/pages.mjs` (bản đọc khi tắt script). Đổi phần nào thì xem cả hai.
 - Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
-- Phần "Nói với AI" cho sẵn câu dùng được ngay; các ô điền nằm sau "Chỉnh câu cho đúng ý bạn", vì mở trang ra gặp biểu mẫu dài làm người mới ngại. Nút chỉnh đứng trên câu để trên điện thoại, chọn xong lướt xuống là thấy câu đã đổi.
+- Phần "Nói với AI" cho sẵn câu dùng được ngay. Hai ô "Ở màn hình nào?" và "Hiện đang thế nào?" nằm ngay trên câu, vì thiếu hai điều đó thì AI phải đoán; chưa điền thì câu tự bảo AI hỏi lại. Các lựa chọn khác nằm sau "Chọn thêm yêu cầu" để người mới không gặp biểu mẫu dài.
+- Không chọn sẵn yêu cầu nào: người ta chép ngay mà không đọc, AI sẽ sửa cả thứ đang ổn. Ngoại lệ: "Dặn AI" (nội dung chính là các lựa chọn) và khoá bí mật bị lộ (phải thu hồi trước).
+- Mỗi mục có vài kiểu câu, kiểu đầu hiện sẵn: món trên màn hình thì sửa hoặc thêm; chuyện hỏng thì sửa giúp; thứ của dự án thì kiểm tra hoặc làm giúp; cách làm việc thì dặn AI. Khái niệm nào cũng có "Giải thích". Xếp loại ở `WAYS` trong `kit.js`. Câu cho khái niệm luôn bảo AI nói trước, chờ đồng ý rồi mới sửa.
 - Hình đại diện của mỗi chủ đề khai báo ở `COVER` trong `app.js`.
 
 ## Chữ

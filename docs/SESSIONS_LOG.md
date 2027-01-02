@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Sửa câu mẫu để nhờ AI
 - 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
 - 02/01/2027: Bàn giao, rà soát trang thật
 - 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
@@ -27,6 +28,18 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Sửa câu mẫu để nhờ AI
+
+- **Yêu cầu:** chủ dự án nhờ một phiên Claude khác thẩm định trang, rồi bảo phân tích lại và cải thiện. Đã chạy lại 12 câu tìm của bài thẩm định: đúng cả 12 kết quả. Chủ dự án duyệt làm đợt 1.
+- **Lỗi có thật:** 98 mục khái niệm dùng chung câu "Việc này liên quan đến… Chỉ sửa đúng phần này"; 157 mục thường tự chọn sẵn yêu cầu mà người xem chưa chọn; "AI" bị viết thành "aI" ở 4 mục tiếng Việt, 2 mục tiếng Anh.
+- **Đã làm:** hai ô ngữ cảnh ra ngoài; bỏ chọn sẵn; bảy kiểu câu (sửa, thêm, sửa giúp, kiểm tra, làm giúp, dặn AI, giải thích), xếp loại ở `WAYS` trong `kit.js`; ví dụ ở trang chủ có đủ màn hình và hiện trạng. Lý do nằm trong `docs/DESIGN.md`.
+- **Kiểm tra:** `check.mjs` nay thử mọi kiểu câu của 275 mục ở hai ngôn ngữ; xem bằng mắt sáng, tối, 1280 và 375px.
+- **Kế hoạch đã trình, chưa được bảo làm:**
+  - Đợt 2, triệu chứng: 15 đến 20 trang như "Trang trắng", "Bấm không ăn", "Mất dữ liệu", mỗi trang có nguyên nhân hay gặp, cách tự xem và câu nhờ AI tìm nguyên nhân. Cần nguồn và người khác kiểm chứng. Tìm kiếm hiện kém ở loại câu này: trong 16 câu thử thêm, khoảng 9 câu đúng ngay đầu.
+  - Đợt 3, lối vào "Mới bắt đầu?": khoảng 20 mục theo thứ tự ý tưởng, làm, sửa, đưa lên mạng, giữ an toàn.
+  - Chưa nên làm: ghi lại câu người xem gõ (trái quy tắc không thu thập dữ liệu), thêm mục cho đủ số, chatbot.
+- **Đo:** không đo. Giao việc: 0.
 
 ## 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
 
