@@ -7,13 +7,12 @@ import { fileURLToPath } from 'node:url';
 const file = f => new URL('../' + f, import.meta.url), read = f => readFileSync(file(f), 'utf8');
 // Địa chỉ thật của trang, không có / ở cuối, lấy từ thẻ canonical trong site/index.html.
 const SITE = read('site/index.html').match(/<link rel="canonical" href="(https:\/\/[^"]+)\/">/)[1];
-const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const OG_ALT = { vi: 'Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.', en: 'What is this called? Describe it in everyday words and get the right name.' };
 
 export function pages() {
   const ui = read('site/app.js').match(/const UI = \{[^]*?\n\};/)[0];
-  const { GROUPS, LANGS, terms, isConcept, buildRequest, ic, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + ui + ';return {GROUPS,LANGS,terms,isConcept,buildRequest,ic,UI,setLang:l=>LANG=l}')();
+  const { GROUPS, LANGS, terms, isConcept, buildRequest, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + ui + ';return {GROUPS,LANGS,terms,isConcept,buildRequest,ic,esc,UI,setLang:l=>LANG=l}')();
   const all = terms(), byId = Object.fromEntries(all.map(t => [t.id, t])), shell = read('site/index.html'), out = {};
   const path = (l, t) => `/${l}/${t.id}/`;
   const swap = (html, pairs) => pairs.reduce((h, [a, b]) => { if (typeof a === 'string' ? !h.includes(a) : !a.test(h)) throw Error(`site/index.html không còn đoạn ${a}`); return h.replace(a, () => b); }, html);

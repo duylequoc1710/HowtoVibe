@@ -44,3 +44,4 @@ Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
 - Khung xám của hình nhỏ có thêm viền mảnh màu nền, nếu bỏ thì khung chìm mất trên nền tối của Modal, Drawer.
 - `id` trong trang không được trùng `id` của mục (đã gặp với `hero` và `tabs`), nếu không trình duyệt tự cuộn tới đó.
 - Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 195 mục phải chia đôi.
+- Hình thu nhỏ bằng `transform: scale`, không bằng `zoom`: Safari không vẽ chữ dưới `zoom` nhỏ hơn 9px, nên chữ trong hình nhỏ phình ra và bị cắt.

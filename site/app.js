@@ -162,7 +162,7 @@ function renderTerm() {
   <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
-  ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${url}" target="_blank" rel="noopener">${n}</a>`).join('')}</p>`)}
+  ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
   ${turn(all[i - 1], all[i + 1], x => `${x.name}<span>${x[LANG].title}</span>`, ['prev', 'next'])}</article>`;
   $('tune').addEventListener('toggle', e => state.open = e.target.open);
   $('where').value = state.where; $('now').value = state.now;

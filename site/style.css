@@ -48,8 +48,9 @@ main{max-width:calc(1120px + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
 .pg-topic h3{margin-top:14px;font-size:16px;text-wrap:balance}.pg-topic p{font-size:15px;line-height:1.5;color:var(--soft);margin-top:2px}.pg-topic .sel::after{display:none}
 
 /* Hình thu nhỏ: đứng yên và khung xám, chỉ chuyển động và lên màu khi được chỉ vào. */
-.pic{background:var(--wash);border-radius:var(--r);overflow:hidden;aspect-ratio:320/200}
-.pic .d{zoom:var(--z,1)}.pic>svg{display:block;width:100%;height:100%}
+/* Thu nhỏ bằng transform, không bằng zoom: Safari không cho chữ dưới zoom nhỏ hơn 9px nên chữ phình ra và bị cắt. */
+.pic{position:relative;background:var(--wash);border-radius:var(--r);overflow:hidden;aspect-ratio:320/200}
+.pic .d{position:absolute;left:0;top:0;transform:scale(var(--z,1));transform-origin:0 0}.pic>svg{display:block;width:100%;height:100%}
 .pg-mini:not(:hover,:focus-visible) .pic{--sel:var(--edge)}
 .pg-mini .pic .sel::after{box-shadow:0 0 0 1px var(--d-bg)}
 .pg-mini:not(:hover,:focus-visible) .d *,.pg-mini:not(:hover,:focus-visible) .d *::before,.pg-mini:not(:hover,:focus-visible) .d *::after{animation:none!important}

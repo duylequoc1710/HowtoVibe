@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
 - 02/01/2027: Bàn giao sau khi mở công khai
 - 31/12/2026: Đồng bộ kit 2.6 (phiên kit)
 - 31/12/2026: Link riêng cho từng mục, chuẩn bị Vercel
@@ -13,6 +14,22 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
+
+- **Yêu cầu:** sửa tên nguồn bị mất chữ trong dấu `<>`, kiểm trang thật trên Safari.
+- **Đã làm:**
+  - Tên nguồn hiện đủ "MDN: `<hr>` element" ở cả hai ngôn ngữ, bật hay tắt script. Hàm `esc` chuyển sang `kit.js`, trang và `tools/pages.mjs` dùng chung.
+  - Sửa lỗi chỉ có trên Safari: chữ trong hình nhỏ phình ra và bị cắt (rõ nhất ở Banner, Toast trên điện thoại). Hình thu nhỏ bằng `transform` thay cho `zoom`; Chrome không đổi.
+- **Kiểm tra:** `check.mjs` đạt 195 mục. Chạy bằng WebKit của macOS (nhân của Safari), khổ 390px và 1280px, sáng và tối: trang chủ, tìm kiếm, chủ đề, mục vi và en, so sánh, sáu lớp, nút nền, đổi ngôn ngữ, lùi và tiến đúng chỗ cuộn, sao chép câu. Không lỗi script, không tràn ngang.
+- **Chưa kiểm:** iPhone thật hoặc iPhone giả lập (máy chưa có Xcode): bàn phím ảo, thanh địa chỉ co giãn, chạm tay. Khung xem trước trên Messenger, Zalo.
+- **Việc còn lại:** như mục bàn giao bên dưới, trừ lỗi tên nguồn.
+- **Đo:** không đo.
+- **Lưu ý cho AI tiếp theo:**
+  - WebKit check without Xcode: a small Swift program with `WKWebView` works. Turn off window occlusion detection, otherwise the page counts as hidden, entry animations stay at 0 and screens look blank.
+  - `.scr` (six layers) still uses `zoom`; its text stays above 9px at the sizes checked.
 
 ---
 
