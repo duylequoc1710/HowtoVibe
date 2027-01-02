@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Thêm năm chủ đề mới, 60 mục
 - 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
@@ -22,6 +23,26 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Thêm năm chủ đề mới, 60 mục
+
+- **Yêu cầu:** chủ dự án hỏi còn nên bổ sung kiến thức gì, rồi bảo merge các PR đang mở (PR 10 và PR 11, đã merge) và làm các chủ đề được đề xuất.
+- **Đã làm:** năm chủ đề, mỗi chủ đề 12 mục: Ai cũng dùng được, Ứng dụng điện thoại, An toàn và dữ liệu, Làm việc với AI, Được tìm thấy và đo lường. Trang có 275 mục, 18 chủ đề.
+- **Quyết định:**
+  - Chưa thêm phong cách giao diện hay dạng màn hình: 10 phong cách đã đủ phần cốt lõi, sáu dạng màn hình đã chốt dừng. Chỗ thiếu thật là kiến thức làm sản phẩm.
+  - Không ghi mức phí của kho ứng dụng, tên phiên bản model hay giới hạn hay đổi, vì người đọc không biết khi nào số đã cũ.
+  - "Sáu lớp" ở trang chủ: 18 chủ đề chia 4 cột dư 2 nên nó lấp hai ô cuối; ở 3 và 2 cột nó chiếm một hàng riêng.
+  - Ba chủ đề An toàn và dữ liệu, Làm việc với AI, Được tìm thấy và đo lường dùng câu "Việc này liên quan đến…", như Phía sau màn hình.
+- **Kiểm tra:** năm AI khác người viết đối chiếu từng mục với nguồn chính thức và sửa các điểm sai. Đáng nhớ: noindex không bảo vệ được trang riêng tư; đổi tên cột có thể làm mất dữ liệu; ví dụ A/B ban đầu dạy kết luận quá sớm.
+- **Tìm kiếm, trong 4 kết quả đầu:** 60 mục mới lần đo đầu 95% (vi) và 93% (en), sau khi bổ sung cách nói 100% và 97%. Mục mới làm 215 mục cũ bản tiếng Anh tụt từ 97% xuống 95%; thêm cách nói cho 10 mục cũ thì lên 99%. Cả bài: 100% và 98%. Số sau khi sửa cao hơn thực tế, vì người sửa đã thấy câu trượt.
+- **Lưu ý cho AI tiếp theo:**
+  - Recheck when they age: `pwa` (install on iPhone), `in-app-purchase` (rules differ by country), `mcp`, `plan-mode`, `rules-file`, `subagent` (sourced from one product).
+  - The exam is now partly tuned. For an honest number, have a fresh subagent write a second blind set.
+  - New entries crowd old ones in search: after adding entries, rerun the eval on the old ones too.
+  - Apple HIG pages are JavaScript-only; their text is at `developer.apple.com/tutorials/data/design/human-interface-guidelines/<page>.json`.
+- **Chưa kiểm:** iPhone thật.
+- **Việc còn lại:** trang riêng cho chủ đề và cặp so sánh, ảnh xem trước từng mục, tên miền riêng (chưa chốt); Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console.
+- **Đo:** không đo. Giao việc: Sonnet 6, Haiku 0, Opus kiểm chứng 5.
 
 ## 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
 
