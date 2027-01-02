@@ -778,5 +778,85 @@
  "token": {
   "vi": "AI tính tiền theo đơn vị gì, sao tốn dữ vậy",
   "en": "tiny chunks of words AI counts for billing"
+ },
+ "skeuomorphism": {
+  "vi": "app ghi chú mà nhìn y như cuốn sổ giấy bìa da thật",
+  "en": "app icons that look like real leather and wood like old iphones"
+ },
+ "minimalism": {
+  "vi": "web trống trơn, nhiều khoảng trắng, chỉ giữ lại thứ thật cần",
+  "en": "really bare clean look with lots of empty space and hardly anything"
+ },
+ "flat-design": {
+  "vi": "kiểu vẽ toàn mảng màu trơn, không đổ bóng không chuyển màu",
+  "en": "plain solid colour icons with no shadows or 3d effect at all"
+ },
+ "material-design": {
+  "vi": "bộ quy tắc của google làm nút như tờ giấy xếp chồng trên android",
+  "en": "google's style on android where cards look like stacked sheets of paper"
+ },
+ "flat-2": {
+  "vi": "giao diện phẳng nhưng thêm chút bóng nhẹ để biết chỗ nào bấm được",
+  "en": "mostly flat but a little shadow so you know what is clickable"
+ },
+ "neumorphism": {
+  "vi": "nút lồi lõm mềm mềm cùng màu với nền, như ấn vào nhựa",
+  "en": "soft buttons that look pushed out of the same colour background"
+ },
+ "glassmorphism": {
+  "vi": "khung mờ mờ như kính nhám, nhìn xuyên thấy nền nhòe phía sau",
+  "en": "frosted see through panel with the background blurry behind it"
+ },
+ "bento-grid": {
+  "vi": "trang chia nhiều ô to nhỏ ghép khít nhau như hộp cơm nhật",
+  "en": "big and small tiles packed together like a japanese lunch box"
+ },
+ "neobrutalism": {
+  "vi": "kiểu viền đen dày cộp, bóng đổ cứng, màu chói đập vào mắt",
+  "en": "loud website with thick black borders and hard shadows and bright colours"
+ },
+ "liquid-glass": {
+  "vi": "nút trong veo như giọt nước trên iphone đời mới, bẻ cong hình phía sau",
+  "en": "the new iphone update where buttons look like water drops bending light"
+ },
+ "component-library": {
+  "vi": "có sẵn một kho nút, ô nhập, hộp thoại để lắp vào app không",
+  "en": "ready made pack of buttons and forms i can reuse across my app"
+ },
+ "bootstrap": {
+  "vi": "bộ làm web miễn phí lâu đời của twitter, chia trang thành 12 cột",
+  "en": "that old free web kit from twitter people used for 12 column pages"
+ },
+ "tailwind-css": {
+  "vi": "kiểu viết cả đống tên lớp bé tí dính liền ngay trên từng thẻ",
+  "en": "styling where every element has a super long list of tiny class names"
+ },
+ "material-ui": {
+  "vi": "bộ linh kiện react làm sẵn nhìn giống hệt app của google",
+  "en": "react kit that makes my web app look like google made it"
+ },
+ "ant-design": {
+  "vi": "bộ giao diện của bên alibaba hay dùng cho trang quản trị",
+  "en": "the chinese alibaba kit people use for admin dashboards with big tables"
+ },
+ "shadcn-ui": {
+  "vi": "cái bộ mà ai hay dùng, chép thẳng code vào dự án rồi tự sửa",
+  "en": "the one ai builders use where the component code gets copied into your project"
+ },
+ "radix-ui": {
+  "vi": "bộ khung chưa có kiểu dáng, lo sẵn bàn phím và trợ năng, tự tô vẽ",
+  "en": "bare pieces with no styling that already handle keyboard and screen readers"
+ },
+ "chakra-ui": {
+  "vi": "bộ react chỉnh màu, khoảng cách bằng cách ghi thuộc tính ngay trên thẻ, có chế độ tối sẵn",
+  "en": "react kit where you style by typing props on each piece, easy dark mode"
+ },
+ "fluent-ui": {
+  "vi": "bộ linh kiện của microsoft để làm app nhìn giống word với windows",
+  "en": "microsoft's kit to make my app look like office and windows"
+ },
+ "daisyui": {
+  "vi": "đồ cài thêm cho tailwind, gõ một chữ btn là ra nút, nhiều theme màu",
+  "en": "tailwind add on with short button class and lots of colour themes"
  }
 }

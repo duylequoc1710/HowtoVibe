@@ -30,7 +30,7 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 ```bash
 node tools/check.mjs
 ```
-Đạt khi in `Ổn: … mục`. Sửa `site/data/`, `site/index.html`, `kit.js` hoặc chữ trong `app.js` thì chạy `node tools/pages.mjs` trước để tạo lại `site/vi/` và `site/en/` (không sửa tay hai thư mục này). Thêm `--links` để gọi thử mọi nguồn trước khi đưa lên. Đổi tìm kiếm hoặc trường `say` thì chạy `node tools/search-eval.mjs`; mốc 31/12/2026: trong 4 kết quả đầu đạt 97% (vi) và 97% (en), không được thấp hơn. `tools/queries.json` là bài thi mù: không cho người viết nội dung đọc, không chép câu trong đó vào `say`.
+Đạt khi in `Ổn: … mục`. Sửa `site/data/`, `site/index.html`, `kit.js` hoặc chữ trong `app.js` thì chạy `node tools/pages.mjs` trước để tạo lại `site/vi/` và `site/en/` (không sửa tay hai thư mục này). Thêm `--links` để gọi thử mọi nguồn trước khi đưa lên. Đổi tìm kiếm hoặc trường `say` thì chạy `node tools/search-eval.mjs`; mốc 02/01/2027 (215 mục): trong 4 kết quả đầu đạt 98% (vi) và 97% (en), không được thấp hơn. `tools/queries.json` là bài thi mù: không cho người viết nội dung đọc, không chép câu trong đó vào `say`.
 
 Xem trang: `python3 -m http.server 4817 --directory site`.
 

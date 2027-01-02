@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
 - 02/01/2027: Thêm bốn dạng màn hình mẫu
@@ -21,6 +22,17 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
+
+- **Yêu cầu:** đo xem người xem tả 20 mục của hai chủ đề Phong cách giao diện và Bộ giao diện dựng sẵn thì có tìm ra không, sửa mục nào khó tìm.
+- **Đã làm:** thêm 20 cặp câu thi (Việt, Anh) do một AI khác viết mù, chỉ được cho tên và một dòng mô tả. Bài thi nay phủ đủ 215 mục.
+- **Kết quả 20 mục mới, trong 4 kết quả đầu:** trước khi sửa 19/20 (vi) và 19/20 (en); sau khi sửa 20/20 và 20/20. Đúng ngay đầu: 17/20 (vi), 18/20 (en).
+- **Cả bài:** 98% (vi), 97% (en). Riêng 195 mục cũ giữ nguyên 97% và 97%.
+- **Sửa:** hai mục trượt đều đứng thứ 5, câu hỏi công bằng. Thêm cách nói vào `say` của `radix-ui` (bàn phím, người khiếm thị, không kèm css) và `component-library` (dùng lại một nút cho mọi trang). Không đổi kiến thức, không đổi cách tìm.
+- **Lưu ý khi đọc số:** số sau khi sửa không còn mù với hai mục này, vì người sửa đã thấy câu trượt. Con số khách quan là 19/20.
+- **Việc còn lại:** chủ dự án chọn ý tiếp theo (trang riêng cho chủ đề và cặp so sánh; ảnh xem trước từng mục; tên miền riêng); Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console; thử iPhone thật.
+- **Đo:** không đo. Giao việc: Sonnet 1, Haiku 0.
 
 ## 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
 
