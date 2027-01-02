@@ -9,7 +9,7 @@ Từ điển trực quan song ngữ (Việt, Anh) về giao diện, web và ứn
 ## Quy tắc riêng, phải giữ
 - **Dạy từ gốc, không phải kho prompt.** Mỗi mục nói thứ đó là gì, vì sao tồn tại, hoạt động thế nào. Không so sánh hay bắt chước nội dung của trang khác.
 - **Người đọc không tự phát hiện được lỗi, nên độ đúng là ưu tiên số một.** Mọi mục có nguồn chính thống đã mở ra đọc. Con số không có nguồn phải viết là gợi ý.
-- **Hai ngôn ngữ luôn đi cùng nhau.** Thêm hoặc sửa nội dung thì làm cả `vi` và `en`. Tiếng Việt viết tự nhiên, không dịch từng chữ.
+- **Hai ngôn ngữ luôn đi cùng nhau.** Thêm hoặc sửa nội dung thì làm cả `vi` và `en`. Tiếng Việt viết tự nhiên, không dịch từng chữ. Thuật ngữ kỹ thuật giữ nguyên tiếng Anh (server, file, icon, branch), chỉ dịch khi cần thiết hoặc khi diễn giải bằng lời thường.
 - **Giao diện tối giản, đơn sắc.** Màu `--sel` chỉ dành cho khung chọn quanh thứ đang được gọi tên, liên kết và mục đang chọn. Màu lấy từ biến trong `style.css` và `demo.css`; kiểm cả sáng lẫn tối.
 - **Hình minh hoạ** phải tự giải thích được khi tắt chuyển động. Tên lớp trong hình không trùng `style.css` (`check.mjs` chặn).
 - Trang tĩnh, không thư viện, không bước build. Không thu thập dữ liệu người xem.

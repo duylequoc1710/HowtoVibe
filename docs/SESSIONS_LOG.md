@@ -36,10 +36,10 @@ Mục mới nhất ở trên cùng.
 
 - **Yêu cầu:** làm đợt 3, một lối vào cho người mới. Giữa chừng chủ dự án dặn thêm: luôn giữ thuật ngữ kỹ thuật bằng tiếng Anh trên toàn trang, chỉ dịch khi cần thiết hoặc khi diễn giải bằng lời thường.
 - **Trang mới:** `/vi/moi-bat-dau/`, `/en/start-here/`, nội dung ở `site/start.js`. 21 mục có sẵn xếp theo năm chặng, và một đoạn giúp tự chọn công cụ, không khuyên dùng hãng nào. Chủ dự án duyệt lộ trình và chỗ đặt: một dòng ngay dưới ô tìm, nằm trên "sáu lớp".
-- **Thuật ngữ:** đổi khoảng 600 chỗ tiếng Việt (máy chủ thành server, tệp thành file, biểu tượng thành icon, nhánh thành branch...). Giữ tiếng Việt ở dòng chú nghĩa dưới tên mục, phần "Giống như", lời tìm kiếm, tên triệu chứng. Quy tắc ghi ở `tools/HUONG-DAN.md`.
+- **Thuật ngữ:** đổi khoảng 600 chỗ tiếng Việt (máy chủ thành server, tệp thành file, biểu tượng thành icon, nhánh thành branch...). Giữ tiếng Việt ở dòng chú nghĩa dưới tên mục, phần "Giống như", lời tìm kiếm, tên triệu chứng. Quy tắc ghi ở `CLAUDE.md` và `tools/HUONG-DAN.md`.
 - **Kiểm chứng:** một phiên khác người viết đọc đoạn chọn công cụ và mở đủ nguồn, nêu 4 điểm và 1 nguồn yếu, đã sửa hết. Nặng nhất: không nói rằng hết tiền thì ứng dụng đang chạy có thể bị dừng, và file ở máy mình vẫn được gửi cho hãng AI. Phần đổi thuật ngữ chỉ thay từ, không đổi ý, nên rà bằng danh sách thay đổi, không kiểm chứng lại.
 - **Kiểm tra:** `check.mjs --links` ổn. Trong 4 kết quả đầu 99% (vi), 97% (en); bộ câu kể chuyện hỏng đúng ngay đầu 80% (vi), 90% (en). Đã xem sáng, tối, 1280 và 375px, bản tắt script.
-- **Việc còn lại:** thêm quy tắc thuật ngữ vào `CLAUDE.md` bị chế độ tự động chặn, chờ chủ dự án bảo. "Thư viện", "trình duyệt", "tên miền", "mã hoá" vẫn để tiếng Việt vì là từ phổ thông.
+- **Còn để ngỏ:** "Thư viện", "trình duyệt", "tên miền", "mã hoá" vẫn để tiếng Việt vì là từ phổ thông.
 - **Đo:** không đo. Giao việc: đọc nguồn 1, Opus kiểm chứng 1.
 
 ## 02/01/2027: Bàn giao, đợt 3 "Mới bắt đầu?"
