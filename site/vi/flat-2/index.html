@@ -18,11 +18,12 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/vi/flat-2/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/flat-2/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/flat-2/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-flat-2{.stage{inset:0}.spot{left:70px;top:19px;width:180px;height:162px}.card{width:180px;height:162px;padding:13px;display:flex;flex-direction:column;gap:9px;border-radius:10px;font-size:12px}.top{display:flex;gap:10px;align-items:center}.top b{display:block;font-size:13.5px}.pr{font-size:12px}.th{width:38px;height:38px;border-radius:8px;display:grid;place-items:center;flex:none}.fd{height:26px;padding:0 9px;border-radius:6px;display:flex;align-items:center;font-size:11px;white-space:nowrap}.rw{display:flex;align-items:center;justify-content:space-between}.tg{width:32px;height:18px;border-radius:9px;position:relative}.tg::before{content:"";position:absolute;right:2px;top:2px;width:14px;height:14px;border-radius:50%}.bt{height:28px;border-radius:7px;display:grid;place-items:center;font-weight:600;margin-top:auto}
 .plain{background:var(--d-bg);color:var(--d-mute);border:1px dashed var(--d-line)}.plain :is(.th,.fd,.tg,.bt){background:var(--d-fill)}.plain .tg::before{background:var(--d-bg)}.stage{display:none}.both{background:#f4f6f9;color:#1f2a37}.both .th{background:#dbe4f5;color:#274690}.both .fd{background:#e6eaf0;color:#55606e}.both .tg{background:#274690}.both .tg::before{background:#fff}.both .bt{background:#274690;color:#fff}.look{box-shadow:0 6px 16px -8px #0006}.look .fd{background:#fff;border:1px solid #9aa5b4}.look .tg::before{box-shadow:0 1px 2px #0007}.look .bt{background:linear-gradient(#3557ac,#274690);box-shadow:0 3px 6px #27469080}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -30,13 +31,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/flat-2/">VI</a> <a lang="en" href="/en/flat-2/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/flat-2/">VI</a> <a lang="en" href="/en/flat-2/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Tả thứ bạn đang thấy" aria-label="Tả thứ bạn đang thấy" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

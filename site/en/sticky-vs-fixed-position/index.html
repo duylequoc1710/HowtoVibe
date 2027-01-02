@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/en/sticky-vs-fixed-position/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/sticky-vs-fixed-position/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/sticky-vs-fixed-position/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-sticky{.clip{inset:0;overflow:hidden}.body{position:absolute;left:12px;right:18px;top:12px;transform:translateY(-116px);animation-name:sticky-scroll;animation-timing-function:linear}.rowx{height:26px;display:flex;align-items:center;justify-content:space-between;padding:0 10px;border-bottom:1px solid var(--d-line)}.head{left:53px;top:104px;width:208px;transform:translateY(-61px);animation-name:sticky-stick;animation-timing-function:linear}.hd{background:var(--d-fill);border:0;border-radius:4px}.thumb{position:absolute;right:5px;top:8px;width:4px;height:44px;border-radius:2px;background:var(--d-mute);transform:translateY(56px);animation-name:sticky-thumb;animation-timing-function:linear}}@keyframes sticky-scroll{0%,16%{transform:none}48%,90%{transform:translateY(-116px)}98%,to{transform:none}}@keyframes sticky-stick{0%,16%{transform:none}32.8%,93.8%{transform:translateY(-61px)}98%,to{transform:none}}@keyframes sticky-thumb{0%,16%{transform:none}48%,90%{transform:translateY(56px)}98%,to{transform:none}}.d-fixed-position{.feed{display:grid;gap:12px;transform:translateY(-110px);animation-name:fixed-position-scroll}.fabx{width:30px;height:30px;border-radius:50%;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.side{display:grid;gap:4px}.moves{animation-name:fixed-position-arrow}}@keyframes fixed-position-scroll{0%,16%{transform:none}48%,88%{transform:translateY(-110px)}98%,to{transform:none}}@keyframes fixed-position-arrow{0%,16%{transform:none}48%{transform:translateY(-24px)}60%,to{transform:none}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/sticky-vs-fixed-position/">VI</a> <a lang="en" href="/en/sticky-vs-fixed-position/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/sticky-vs-fixed-position/">VI</a> <a lang="en" href="/en/sticky-vs-fixed-position/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Describe what you see" aria-label="Describe what you see" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

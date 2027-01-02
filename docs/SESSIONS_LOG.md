@@ -6,6 +6,8 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
+- 02/01/2027: Bàn giao, rà soát trang thật
 - 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
 - 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
 - 02/01/2027: Thêm năm chủ đề mới, 60 mục
@@ -25,6 +27,39 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Trang 404, trang chủ riêng cho mỗi ngôn ngữ
+
+- **Yêu cầu:** chủ dự án bảo làm hết các chỗ còn hở của lần rà trước. Đây là nhóm lối vào trang. Push protection và thử trên iPhone: chủ dự án đã xong. Gửi `sitemap.xml` để từ từ, không nhắc lại.
+- **Đã làm:**
+  - `404.html`: lời báo, nút về trang chủ, link tới mục Error page.
+  - `/vi/` và `/en/` là trang chủ thật, đọc được khi tắt script, có `hreflang`, nằm trong `sitemap.xml` thay cho `/`. Trang `/` khai `/vi/` là bản chính, để Google không thấy hai trang giống nhau.
+  - Tiêu đề trang chủ: "Từ điển trực quan về giao diện, web và ứng dụng". Thêm `favicon.ico`, `apple-touch-icon.png`, vẽ từ biểu tượng cũ.
+- **Độ nặng của trang, đã đo, quyết định không tách dữ liệu:** giả lập điện thoại tầm trung, 4G yếu (1,6 Mbps, trễ 150 ms, máy chậm 4 lần).
+  - Trang thật trước khi sửa: trang một mục hiện chữ sau khoảng 2,2 giây, dùng được ô tìm sau khoảng 4,4 giây; trang chủ trống tới giây thứ 4 rồi nhảy bố cục (CLS 0,77). Trang chủ mới có sẵn chữ nên hết trống, CLS còn 0,004 khi đo trên máy.
+  - Thử trên máy: để phần đọc dài tải sau thì dữ liệu từ 406 còn 258 KB, ô tìm dùng được sớm hơn 1,2 giây, chỉ ở lần mở đầu; thời điểm đọc được chữ không đổi. Gộp 18 tệp thành một: nhanh hơn 0,2 giây. Đổi cách tải phông: không khác. Không đáng so với việc mọi màn hình phải chờ dữ liệu. Xem lại khi dữ liệu vượt khoảng 800 KB đã nén.
+  - Sửa một lỗi thấy khi đo: gõ vào ô tìm lúc trang đang tải thì chữ bị xoá. Nay giữ lại và tìm luôn; ô tìm cũng có chữ gợi ý ngay từ đầu.
+- **Kiểm tra:** sáng và tối, 1280 và 375px, bản tắt script; đi thử `/`, `/vi/`, `/en/`, `/#modal`, `/#modal-vs-drawer`, `/#sau-lop`, đổi ngôn ngữ, nút quay lại. `check.mjs` đạt 275 mục; tìm kiếm 100% (vi), 98% (en).
+- **Lưu ý cho AI tiếp theo:** the dropped files in local screenshots come from the short queue of `python3 -m http.server`; `ThreadingHTTPServer.request_queue_size = 128` in a small script fixes it. Headless Chrome takes no screenshot with scripts turned off, so strip the `<script>` tags from a copy instead.
+- **Đo:** không đo. Giao việc: 0.
+
+## 02/01/2027: Bàn giao, rà soát trang thật
+
+- **Yêu cầu:** chủ dự án bảo bàn giao sang phiên mới và xem trang còn việc gì. PR 10 tới PR 14 đã merge, trang thật đã khớp: 275 mục, 18 chủ đề. Không có việc dở.
+- **Rà trang thật, những chỗ còn hở, xếp theo mức đáng làm:**
+  1. Gõ sai địa chỉ thì gặp trang lỗi trắng của Vercel, không có đường về. `/vi/` và `/en/` cũng báo lỗi 404, nên trang chủ tiếng Anh không có địa chỉ riêng để gửi hay để Google thấy. Trang chủ trống khi tắt script.
+  2. Tiêu đề trang chủ trên Google chỉ là "HowtoVibe", chưa nói trang làm gì. Chưa có biểu tượng cho màn hình chính iPhone (`apple-touch-icon`) và chưa có `favicon.ico`.
+  3. Mỗi trang tải đủ 18 tệp dữ liệu, khoảng 444 KB đã nén, dù người xem chỉ mở một mục. Mạng điện thoại yếu sẽ thấy chậm. Chưa đo thời gian thật.
+  4. Lời giới thiệu repo trên GitHub còn ghi 195 mục.
+- **Ý chủ dự án để sau:** ngày "Đã kiểm lần cuối" ở mỗi mục, và lịch rà nội dung (máy gọi thử link nguồn hằng tháng, khoảng 40 mục dễ cũ mỗi 3 tháng, toàn bộ mỗi năm, mỗi đợt một PR). Không làm khi chưa được bảo.
+- **Chưa chốt:** ảnh xem trước riêng cho từng mục, tên miền riêng.
+- **Chủ dự án tự làm:** bật Push protection (Secret scanning đã bật); gửi `sitemap.xml` cho Google Search Console, nếu định mua tên miền thì mua trước; thử trang trên iPhone thật.
+- **Đo:** khởi động ~81k · đỉnh ~339k · compact 0 · cache 96.9% · chi phí quy đổi 2502k · ghi lại cache 1 lần (1 sau nghỉ, 598k) · subagent 111 lần (2434k) · effort medium:88 · làm 34 phút · Giao việc: Sonnet 7, Haiku 0, Opus kiểm chứng 5.
+- **Lưu ý cho AI tiếp theo:**
+  - Item 1: `tools/pages.mjs` builds every page from `site/index.html` with `page()`; a home view per language and a `404.html` fit there. `here()` and `addr()` in `app.js` map an empty id to `/`, so a real `/vi/` and `/en/` need both changed, plus `hreflang` and the sitemap. `setLang` renders the home before `route`. Keep `/` working.
+  - Item 3: search needs `say` of all entries, but drawings (`demo`, `css`) are the heavy part and only the visible ones are needed. Measure first. There is no build step by rule, so any split must come from `tools/pages.mjs` or a plain second file per topic.
+  - Auto mode blocked two bundled commands that edited `CLAUDE.md` together with other files. Run edits, checks and pushes as separate commands.
+  - The search floor in `CLAUDE.md` (98 vi, 97 en) still holds; the last run gave 100 and 98.
 
 ## 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
 

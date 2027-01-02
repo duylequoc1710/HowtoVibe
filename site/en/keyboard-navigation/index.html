@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/en/keyboard-navigation/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/keyboard-navigation/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/keyboard-navigation/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-keyboard-navigation{.no{width:18px;height:18px;border-radius:50%;background:var(--d-fill);display:grid;place-items:center;font-size:10.5px}.kring{width:158px;height:34px;border:2.5px solid var(--d-ink);border-radius:10px;animation-name:keyboard-navigation-walk}.keys{display:flex;flex-direction:column;gap:10px;width:68px}.kc{display:grid;place-items:center;height:28px;border:1px solid var(--d-mute);border-bottom-width:3px;border-radius:6px;background:var(--d-bg)}}@keyframes keyboard-navigation-walk{0%,16%{transform:translateY(-138px)}21%,34%{transform:translateY(-92px)}39%,52%{transform:translateY(-46px)}57%,to{transform:none}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/keyboard-navigation/">VI</a> <a lang="en" href="/en/keyboard-navigation/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/keyboard-navigation/">VI</a> <a lang="en" href="/en/keyboard-navigation/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Describe what you see" aria-label="Describe what you see" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

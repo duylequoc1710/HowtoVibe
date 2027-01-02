@@ -1,7 +1,7 @@
 {
 const UI = {
   vi: {
-    h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
+    title: 'Từ điển trực quan về giao diện, web và ứng dụng', h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
     seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'sửa rồi mà vẫn thấy bản cũ'],
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
     kinds: 'Dạng màn hình', looks: 'Xem cả màn hình qua 10 phong cách', looksNote: 'Đang tìm kiểu giao diện để tham khảo? Chọn một trong 6 dạng màn hình rồi bấm từng tên, cả màn hình đổi theo.', full: 'Nhìn trên cả màn hình', others: 'Đổi sang phong cách khác', know: 'Tìm hiểu', read: 'Đọc kỹ từng phong cách',
@@ -13,7 +13,7 @@ const UI = {
     foot: 'Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.',
   },
   en: {
-    h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
+    title: 'A visual dictionary of UI, web and app terms', h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
     seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'still seeing the old version'],
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
     kinds: 'Kind of screen', looks: 'See a full screen in 10 styles', looksNote: 'Looking for a design direction? Pick one of 6 kinds of screen, then click a name and the whole screen changes.', full: 'On a full screen', others: 'Try another style', know: 'About', read: 'Read about each style',
@@ -39,9 +39,6 @@ const LAYERS = [
   { vi: ['Dữ liệu', 'Thứ bạn không nhìn thấy: dữ liệu ở đâu ra, ai được xem, lưu ở đâu. Giao diện đúng mà số sai thì tìm ở lớp này.'], en: ['Data', 'What you cannot see: where data comes from, who may view it, where it is stored. If the page looks right but the numbers are wrong, look here.'],
     spots: [['.tbl', 'api'], ['.r2', 'database'], ['.me', 'authentication'], ['.fld', 'debounce'], ['.bellwrap', 'realtime'], ['.r4 .cash', 'cache']] },
 ];
-// Hình đại diện cho mỗi chủ đề ở trang chủ.
-const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch', 'g-ai-cung-dung': 'touch-target', 'g-dien-thoai': 'push-notification', 'g-an-toan': 'two-factor', 'g-voi-ai': 'ai-agent', 'g-tim-thay': 'open-graph' };
-const LENS = 'sau-lop';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -52,12 +49,12 @@ let state = { id: '', act: 'fix', picks: [], where: '', now: '', q: '', open: fa
 const scrolled = {};
 const u = key => UI[LANG][key];
 const VS = '-vs-', HOME = 'tat-ca';
-// Trên website, mục, chủ đề và cặp dễ nhầm có địa chỉ thật /vi/modal/ (tệp do tools/pages.mjs tạo), màn hình khác dùng #. Mở từ tệp hoặc trong artifact thì mọi thứ dùng #.
+// Trên website, trang chủ, mục, chủ đề và cặp dễ nhầm có địa chỉ thật /vi/modal/ (tệp do tools/pages.mjs tạo), màn hình khác dùng #. Mở từ tệp hoặc trong artifact thì mọi thứ dùng #.
 const ROOT = location.protocol.startsWith('http') && !window.claude && document.currentScript?.src ? new URL('.', document.currentScript.src).pathname : '';
 // Cặp có trang riêng luôn xếp theo thứ tự trong từ điển, để mỗi cặp chỉ có một địa chỉ.
 const pair = id => { const [a, b] = id.split(VS).map(x => byId[x]); return !a || !b || a === b ? null : isTwin(a, b) && all.indexOf(a) > all.indexOf(b) ? [b, a] : [a, b]; };
 const pageOf = id => { const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
-const addr = id => !ROOT ? `#${id || HOME}` : pageOf(id) ? `${ROOT}${LANG}/${pageOf(id)}/` : ROOT + (id && `#${id}`);
+const addr = id => !ROOT ? `#${id || HOME}` : pageOf(id) ? `${ROOT}${LANG}/${pageOf(id)}/` : id ? `${ROOT}#${id}` : `${ROOT}${LANG}/`;
 const viewOf = id => byId[id] ? 'term' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
 const inPath = () => ROOT && location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length).split('/') : [];
 const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
@@ -70,7 +67,6 @@ const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">$
 const cell = t => `<a class="pg-cell pg-mini" href="${addr(t.id)}">${pic(t)}<h2>${t.name}</h2><p>${t[LANG].title}</p></a>`;
 const row = (t, title, text, to = t.id, more = '') => `<a class="pg-row pg-mini" href="${addr(to)}">${pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p>${more && `<p class="pg-more">${more} →</p>`}</div></a>`;
 const turn = (prev, next, name, words) => `<nav class="pg-turn">${prev ? `<a href="${addr(prev.id)}"><small>← ${u(words[0])}</small>${name(prev)}</a>` : '<span></span>'}${next ? `<a href="${addr(next.id)}"><small>${u(words[1])} →</small>${name(next)}</a>` : ''}</nav>`;
-const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
 
 function screen() {
   const people = ['Minh Anh', 'Quốc Bảo', 'Thu Hà', 'Gia Huy'], status = [_('Mới', 'New'), _('Đang giao', 'In transit'), _('Đã giao', 'Delivered'), _('Mới', 'New')], cash = ['450.000', '1.280.000', '90.000', '675.000'];
@@ -82,8 +78,14 @@ function screen() {
   <div class="pgs"><span>1</span><span>2</span><span>3</span></div></div><div class="toast">${ic('check')}${_('Đã lưu đơn', 'Order saved')}</div></div>`;
 }
 
+// Phần thân trang chủ. tools/pages.mjs chạy lại đúng đoạn này để tạo /vi/ và /en/, nên trong đây không đụng tới trang đang mở.
+/* trang chủ */
+// Hình đại diện cho mỗi chủ đề ở trang chủ.
+const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch', 'g-ai-cung-dung': 'touch-target', 'g-dien-thoai': 'push-notification', 'g-an-toan': 'two-factor', 'g-voi-ai': 'ai-agent', 'g-tim-thay': 'open-graph' };
+const LENS = 'sau-lop';
+const STYLES = 'g-phong-cach';
+const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
 // Ví dụ sống: chạy thật qua ô tìm và bộ tạo câu, nên luôn khớp với thứ người xem sẽ nhận được.
-const STEP = 9000;
 let shown = 0;
 const live = (e, n) => {
   const t = find(e)[0], step = k => `<p class="pg-label">${k + 1}. ${u('steps')[k]}</p>`;
@@ -91,20 +93,20 @@ const live = (e, n) => {
   <div>${step(1)}<a href="${addr(t.id)}">${pic(t)}<h3>${t.name}</h3><p>${t[LANG].title}</p></a></div>
   <div>${step(2)}<p class="pg-say"><span>${buildRequest(t, { act: isConcept(t) ? 'about' : 'fix', picks: [0, 0, 0] })}</span></p></div></div>`;
 };
+const homeHtml = () => `<section id="live">${u('tries').map(live).join('')}</section>
+  <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>
+  <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
+  <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>`;
+/* hết trang chủ */
+const renderHome = () => { $('home').innerHTML = homeHtml(); };
+const STEP = 9000;
 setInterval(() => {
   const box = $('live'); if ($('home').hidden || document.hidden || calm.matches || root.classList.contains('still') || box.matches(':hover,:focus-within')) return;
   shown = (shown + 1) % box.children.length;
   [...box.children].forEach((e, i) => e.classList.toggle('on', i === shown));
 }, STEP);
-function renderHome() {
-  $('home').innerHTML = `<section id="live">${u('tries').map(live).join('')}</section>
-  <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>
-  <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
-  <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>`;
-}
 const backHome = () => `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p>`;
 // Xem phong cách trên cả màn hình: nhìn trước, đọc sau.
-const STYLES = 'g-phong-cach';
 let look = 'glassmorphism', kind = 'shop';
 const kinds = () => `<div class="pg-kinds" role="group" aria-label="${u('kinds')}">${Object.entries(SCREENS).map(([k, [vi, en, icon]]) => `<button data-kind="${k}">${ic(icon, 17)}${_(vi, en)}</button>`).join('')}</div>`;
 function drawLook() {
@@ -251,7 +253,7 @@ function route() {
   state.q = $('q').value = ''; show(at);
   if (at === 'layers') setLayer(layer);
   if ($(at).querySelector('.pg-see')) drawLook(); // cần trang đã hiện ra để đo bề rộng
-  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : 'HowtoVibe';
+  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : `${u('title')} | HowtoVibe`;
   if (was) $(at).querySelector('h1')?.focus({ preventScroll: true });
   scrollTo(0, was && DEPTH[at] < DEPTH[was] ? scrolled[from] || 0 : 0);
 }
@@ -296,7 +298,8 @@ function start(saved) {
   if (LANGS.includes(asked)) { if (!lang) keepLang(asked); lang = asked; }
   if (byId[saved?.id]) state = { ...state, ...saved };
   setLang(LANGS.includes(lang) ? lang : 'vi');
-  const q = saved?.q; route(); if (q) { $('q').value = q; seek(); }
+  const q = saved?.q || $('q').value; route(); // mạng chậm: người xem có thể đã gõ trước khi từ điển tải xong
+  if (q) { $('q').value = q; seek(); }
 }
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => state);

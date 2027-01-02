@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/en/responsive-vs-breakpoint/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/responsive-vs-breakpoint/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/responsive-vs-breakpoint/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-responsive{.desk{left:12px;top:32px;width:174px;height:124px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px}.mob{left:226px;top:14px;width:70px;height:174px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:12px}.tile{width:46px;height:40px;color:var(--d-ink);font-size:14px}}.d-breakpoint{.tag{background:var(--sel);color:var(--d-bg);font-size:10.5px;font-weight:600;line-height:16px;padding:0 5px;border-radius:4px;white-space:nowrap}.tag{display:block}.rule{left:24px;right:16px;top:42px;height:7px;background:repeating-linear-gradient(90deg,var(--d-mute) 0 1px,transparent 1px 12px)}.mark{left:197px;top:38px;bottom:8px;width:0;border-left:1.5px dashed var(--sel);z-index:2}.view{left:24px;top:56px;width:270px;height:132px;overflow:hidden;border-radius:8px 0 0 8px}.outer{position:absolute;left:10px;top:0;width:250px;height:132px;border:1.5px solid var(--d-mute);border-left:0;border-radius:0 8px 8px 0;background:var(--d-bg);overflow:hidden}.inner{position:absolute;inset:0}.view::before{content:"";position:absolute;inset:0 auto 0 0;width:10px;border:1.5px solid var(--d-mute);border-right:0;border-radius:8px 0 0 8px;background:var(--d-bg);z-index:2}.cols{left:2px;top:12px;width:234px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.cols .img{height:104px}.stack{left:2px;top:12px;width:110px;display:grid;gap:7px}.stack .img{height:30px}.img{color:var(--d-ink);font-size:14px}.grip{left:271px;top:112px;width:24px;height:20px;border-radius:10px;background:var(--d-key);color:var(--d-onkey);display:flex;align-items:center;justify-content:center;z-index:3}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/responsive-vs-breakpoint/">VI</a> <a lang="en" href="/en/responsive-vs-breakpoint/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/responsive-vs-breakpoint/">VI</a> <a lang="en" href="/en/responsive-vs-breakpoint/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Describe what you see" aria-label="Describe what you see" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

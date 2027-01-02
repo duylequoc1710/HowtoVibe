@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>HowtoVibe</title>
+<title>Từ điển trực quan về giao diện, web và ứng dụng | HowtoVibe</title>
 <meta name="claude:search" content="Từ điển trực quan song ngữ Việt và Anh về giao diện, web và ứng dụng, dành cho người không lập trình. Tả bằng lời thường để tìm tên đúng, xem hình động, hiểu bản chất, rồi tạo câu yêu cầu để nhờ AI. Bilingual visual glossary of UI, UX and web development terms for non-technical makers and vibe coders. Giao diện tối giản, đơn sắc, điểm xanh.">
 <meta name="description" content="Từ điển trực quan về giao diện, web và ứng dụng cho người không lập trình. Tả bằng lời thường, biết ngay tên đúng.">
 <meta property="og:title" content="HowtoVibe: Cái này gọi là gì?">
@@ -10,15 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:url" content="https://howtovibe.vercel.app/">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/">
 <meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://howtovibe.vercel.app/">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -26,12 +28,14 @@
 <link rel="stylesheet" href="demo.css">
 <link rel="stylesheet" href="screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="#tat-ca">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"></div></div></header>
 <div class="pg-hero" id="intro"><h1 id="t-h1"></h1><p id="t-sub"></p></div>
 <div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
+  <noscript><p class="pg-none"><a href="/vi/">Xem từ điển bằng tiếng Việt</a><br><a href="/en/" lang="en">Read the dictionary in English</a></p></noscript>
   <div id="home"></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>

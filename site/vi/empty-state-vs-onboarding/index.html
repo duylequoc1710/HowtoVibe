@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/vi/empty-state-vs-onboarding/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/empty-state-vs-onboarding/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/empty-state-vs-onboarding/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-empty-state{.tb{position:relative;height:22px}.un{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--d-ink)}.st{display:grid;width:100%}.st>*{grid-area:1/1}.rw{display:flex;align-items:center;gap:9px;height:30px;border-bottom:1px solid var(--d-line)}.emp{display:grid;justify-items:center;padding-top:8px}.in{display:grid;justify-items:center;gap:6px;padding:2px 8px}}.d-onboarding{.todo{width:100%;display:grid;gap:9px;border:1px solid var(--d-line);border-radius:8px;padding:11px;margin-top:3px}.barr{height:5px;border-radius:3px;background:var(--d-fill);overflow:hidden}.fill{height:100%;width:66%;border-radius:3px;background:var(--d-ink);transform-origin:0 0;animation-name:onboarding-fill}.chk .chk{position:absolute;inset:-1.5px}.chk{position:relative}s{color:var(--d-mute)}}@keyframes onboarding-fill{0%,28%{transform:scaleX(.5)}40%,88%{transform:none}97%,to{transform:scaleX(.5)}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/empty-state-vs-onboarding/">VI</a> <a lang="en" href="/en/empty-state-vs-onboarding/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/empty-state-vs-onboarding/">VI</a> <a lang="en" href="/en/empty-state-vs-onboarding/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Tả thứ bạn đang thấy" aria-label="Tả thứ bạn đang thấy" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

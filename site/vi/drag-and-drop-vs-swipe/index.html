@@ -18,13 +18,14 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/vi/drag-and-drop-vs-swipe/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/drag-and-drop-vs-swipe/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/drag-and-drop-vs-swipe/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-drag-and-drop{.colm{top:14px;width:134px;height:172px}.card{display:flex;align-items:center;gap:6px;width:114px;height:40px;padding:0 9px;border:1px solid var(--d-line);border-radius:7px;background:var(--d-bg);white-space:nowrap}.gone{border:1.5px dashed var(--d-mute);background:none}.slot{background:var(--d-fill);animation-name:drag-and-drop-slot}
         .carry{left:178px;top:94px;z-index:4;animation-name:drag-and-drop-carry;animation-timing-function:ease-in-out}.carry .card{box-shadow:0 8px 18px -8px var(--d-shade)}}@keyframes drag-and-drop-carry{0%,16%{transform:translateX(-150px);opacity:1}22%{transform:translate(-150px,-5px) rotate(-3deg)}44%{transform:translate(0,-5px) rotate(-3deg)}50%,88%{transform:none;opacity:1}93%{transform:none;opacity:0}93.01%{transform:translateX(-150px);opacity:0}98%,to{transform:translateX(-150px);opacity:1}}@keyframes drag-and-drop-slot{0%,28%{opacity:0}34%,92%{opacity:1}96%,to{opacity:0}}.d-swipe{.mail{display:flex;align-items:center;gap:7px;height:32px;flex:none}.line{left:104px;top:87px;width:112px;height:34px}.cut2{position:absolute;inset:0;overflow:hidden}.del{position:absolute;inset:0 0 0 auto;width:42px;background:var(--d-bad);color:var(--d-bg);display:grid;place-items:center}
         .front{position:absolute;inset:0;height:34px;padding-left:4px;background:var(--d-bg);transform:translateX(-42px);animation-name:swipe-row}.trail{left:152px;top:104px;width:52px;height:10px;border-radius:5px;background:linear-gradient(90deg,color-mix(in srgb,var(--d-ink) 38%,transparent),transparent);transform-origin:100% 50%;z-index:8;animation-name:swipe-trail}.from{left:194px;top:99px;width:20px;height:20px;border-radius:50%;border:1.5px dashed var(--d-bg);z-index:8;animation-name:swipe-trail-dot}}@keyframes swipe-hand{0%{opacity:0;transform:translateX(52px) scale(1.5)}14%{opacity:1;transform:translateX(52px)}22%{transform:translateX(52px) scale(.85)}40%{transform:scale(.85)}48%,84%{opacity:1;transform:none}92%,to{opacity:0;transform:none}}@keyframes swipe-row{0%,22%{transform:none}40%,88%{transform:translateX(-42px)}97%,to{transform:none}}
         @keyframes swipe-trail{0%,22%{transform:scaleX(0);opacity:1}40%,80%{transform:none;opacity:1}88%,to{transform:none;opacity:0}}@keyframes swipe-trail-dot{0%,32%{opacity:0}40%,80%{opacity:1}88%,to{opacity:0}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -32,13 +33,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/drag-and-drop-vs-swipe/">VI</a> <a lang="en" href="/en/drag-and-drop-vs-swipe/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/drag-and-drop-vs-swipe/">VI</a> <a lang="en" href="/en/drag-and-drop-vs-swipe/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Tả thứ bạn đang thấy" aria-label="Tả thứ bạn đang thấy" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>

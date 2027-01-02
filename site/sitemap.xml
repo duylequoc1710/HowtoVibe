@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://howtovibe.vercel.app/</loc></url>
+<url><loc>https://howtovibe.vercel.app/vi/</loc></url>
 <url><loc>https://howtovibe.vercel.app/vi/bo-cuc/</loc></url>
 <url><loc>https://howtovibe.vercel.app/vi/ve-ngoai/</loc></url>
 <url><loc>https://howtovibe.vercel.app/vi/phong-cach/</loc></url>
@@ -479,6 +479,7 @@
 <url><loc>https://howtovibe.vercel.app/vi/analytics/</loc></url>
 <url><loc>https://howtovibe.vercel.app/vi/conversion-rate/</loc></url>
 <url><loc>https://howtovibe.vercel.app/vi/ab-test/</loc></url>
+<url><loc>https://howtovibe.vercel.app/en/</loc></url>
 <url><loc>https://howtovibe.vercel.app/en/layout/</loc></url>
 <url><loc>https://howtovibe.vercel.app/en/look/</loc></url>
 <url><loc>https://howtovibe.vercel.app/en/interface-styles/</loc></url>

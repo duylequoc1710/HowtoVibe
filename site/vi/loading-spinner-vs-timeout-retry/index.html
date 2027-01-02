@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://howtovibe.vercel.app/vi/loading-spinner-vs-timeout-retry/">
 <link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/loading-spinner-vs-timeout-retry/">
 <link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/loading-spinner-vs-timeout-retry/">
-<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
 <style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-loading-spinner{.rc{left:60px;top:18px;width:200px;padding:16px;display:grid;gap:11px}.tt{border-top:1px dashed var(--d-mute);padding-top:10px}.st{display:grid;margin-top:3px}.st>*{grid-area:1/1}.rc .btn{height:36px;gap:12px}.ring{width:15px;height:15px;border-radius:50%;border:2px solid color-mix(in srgb,var(--d-ink) 22%,transparent);border-top-color:var(--d-ink)}}.d-timeout-retry{.lim{left:200px;top:46px;height:120px;border-left:1.5px dashed var(--d-mute)}.cap{display:flex;align-items:center;gap:5px;height:26px;padding:0 9px;background:var(--d-fill);border-radius:5px;font-size:11px;font-weight:600;white-space:nowrap}.d .bar,i.bar{height:8px;padding:0;border:0;border-radius:4px;background:var(--d-mute);transform-origin:left}i.b2{background:var(--d-key)}.b0{animation-name:timeout-retry-a}.b1{animation-name:timeout-retry-b}.b2{animation-name:timeout-retry-c}.b0,.b1,.b2{animation-timing-function:linear!important}.res{gap:4px!important;font-size:11px;white-space:nowrap}.ok{font-weight:600;color:var(--d-good)}.r0{animation-name:timeout-retry-ra}.r1{animation-name:timeout-retry-rb}.r2{animation-name:timeout-retry-rc}}@keyframes timeout-retry-a{0%{transform:scaleX(0)}15%,95%{transform:none}to{transform:scaleX(0)}}@keyframes timeout-retry-b{0%,19%{transform:scaleX(0)}34%,95%{transform:none}to{transform:scaleX(0)}}@keyframes timeout-retry-c{0%,42%{transform:scaleX(0)}50%,95%{transform:none}to{transform:scaleX(0)}}@keyframes timeout-retry-ra{0%,15%{opacity:0}17%,95%{opacity:1}to{opacity:0}}@keyframes timeout-retry-rb{0%,34%{opacity:0}36%,95%{opacity:1}to{opacity:0}}@keyframes timeout-retry-rc{0%,50%{opacity:0}52%,95%{opacity:1}to{opacity:0}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
@@ -29,13 +30,14 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
-<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/loading-spinner-vs-timeout-retry/">VI</a> <a lang="en" href="/en/loading-spinner-vs-timeout-retry/">EN</a></div></div></header>
+<header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/loading-spinner-vs-timeout-retry/">VI</a> <a lang="en" href="/en/loading-spinner-vs-timeout-retry/">EN</a></div></div></header>
 <div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
-<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" placeholder="Tả thứ bạn đang thấy" aria-label="Tả thứ bạn đang thấy" type="search" autocomplete="off" enterkeyhint="search"></div>
 <main>
-  <div id="home" hidden></div>
+    <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
   <div id="layers" hidden></div>
