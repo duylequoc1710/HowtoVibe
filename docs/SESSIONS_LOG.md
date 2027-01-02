@@ -6,12 +6,48 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
+- 02/01/2027: Bàn giao sau khi mở công khai
 - 31/12/2026: Đồng bộ kit 2.6 (phiên kit)
 - 31/12/2026: Link riêng cho từng mục, chuẩn bị Vercel
 - 31/12/2026: Nút nền sáng tối, bàn giao sang phiên nối Vercel
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
+
+- **Yêu cầu:** sửa tên nguồn bị mất chữ trong dấu `<>`, kiểm trang thật trên Safari.
+- **Đã làm:**
+  - Tên nguồn hiện đủ "MDN: `<hr>` element" ở cả hai ngôn ngữ, bật hay tắt script. Hàm `esc` chuyển sang `kit.js`, trang và `tools/pages.mjs` dùng chung.
+  - Sửa lỗi chỉ có trên Safari: chữ trong hình nhỏ phình ra và bị cắt (rõ nhất ở Banner, Toast trên điện thoại). Hình thu nhỏ bằng `transform` thay cho `zoom`; Chrome không đổi.
+- **Kiểm tra:** `check.mjs` đạt 195 mục. Chạy bằng WebKit của macOS (nhân của Safari), khổ 390px và 1280px, sáng và tối: trang chủ, tìm kiếm, chủ đề, mục vi và en, so sánh, sáu lớp, nút nền, đổi ngôn ngữ, lùi và tiến đúng chỗ cuộn, sao chép câu. Không lỗi script, không tràn ngang.
+- **Chưa kiểm:** iPhone thật hoặc iPhone giả lập (máy chưa có Xcode): bàn phím ảo, thanh địa chỉ co giãn, chạm tay. Khung xem trước trên Messenger, Zalo.
+- **Việc còn lại:** như mục bàn giao bên dưới, trừ lỗi tên nguồn.
+- **Đo:** không đo.
+- **Lưu ý cho AI tiếp theo:**
+  - WebKit check without Xcode: a small Swift program with `WKWebView` works. Turn off window occlusion detection, otherwise the page counts as hidden, entry animations stay at 0 and screens look blank.
+  - `.scr` (six layers) still uses `zoom`; its text stays above 9px at the sizes checked.
+
+---
+
+## 02/01/2027: Bàn giao sau khi mở công khai
+
+- **Yêu cầu:** bàn giao sang phiên mới. Phiên này đã nối Vercel, làm link riêng cho từng mục, trang giới thiệu, khung xem trước link, giấy phép MIT, chốt chặn riêng tư và mở công khai repo.
+- **Hiện trạng:** trang chạy tại https://howtovibe.vercel.app, tự cập nhật từ `main`. Repo công khai, không có PR hay việc dở dang. Chi tiết ở hai mục bên dưới.
+- **Việc còn lại:**
+  - Sửa lỗi nhỏ: tên nguồn có ký hiệu mã, như "MDN: `<hr>` element", hiện thiếu chữ `<hr>` khi bật script.
+  - Kiểm trên Safari và điện thoại thật; khung xem trước trên Messenger, Zalo.
+  - Chủ dự án tự bấm: bật Secret scanning và Push protection của GitHub (02/01/2027 còn tắt); gửi `sitemap.xml` cho Google Search Console.
+  - Ý để sau, chưa chốt: trang riêng cho 11 chủ đề và các cặp so sánh; ảnh xem trước riêng cho từng mục; tên miền riêng.
+- **Đo:** khởi động ~82k · đỉnh ~420k · compact 0 · cache 98.0% · chi phí quy đổi 3995k · ghi lại cache 1 lần (1 sau nghỉ, 750k) · subagent 2 lần (2k) · effort medium:129 · làm 85 phút · Giao việc: Sonnet 0, Haiku 0.
+- **Lưu ý cho AI tiếp theo:**
+  - `<hr>` bug: `renderTerm` in `site/app.js` puts `t.src` names into HTML unescaped; `tools/pages.mjs` already escapes them. Escape there, do not touch the data.
+  - Vercel does not report to GitHub for this repo (commit status is off in its settings). No status on a PR is normal; check the live page instead.
+  - Testing back and forward in headless Chrome: use real mouse events. Scripted clicks get dropped from a full history (50 entries) and look like a bug in `route()`.
+  - After merging, `git push` runs the privacy hook; the list of private names is only in `.git/private-names` on the Mac.
 
 ---
 
@@ -33,7 +69,7 @@ Mục mới nhất ở trên cùng.
 - **Chưa kiểm:** Safari, Firefox, điện thoại thật; khung xem trước trên Zalo, Facebook; Google lập chỉ mục.
 - **Nối Vercel:** chủ dự án đã Deploy, trang công khai tại https://howtovibe.vercel.app. Đã so 406 tệp trên trang thật với repo: khớp hết. Đã điền `SITE`.
 - **Việc còn lại:** gửi sitemap cho Google Search Console (chủ dự án tự đăng nhập).
-- **Mở công khai:** chủ dự án chọn giấy phép MIT và chỉ dùng một repo này. Lịch sử đã lọc tên dự án riêng; số PR trong nhật ký trước mục này là của repo gốc, sẽ xoá khi nối xong Vercel. `tools/privacy.mjs` quét mọi lần đẩy.
+- **Mở công khai:** chủ dự án chọn giấy phép MIT và chỉ dùng một repo này. Lịch sử đã lọc tên dự án riêng; số PR trong nhật ký trước mục này là của repo gốc, đã xoá ngày 31/12/2026. `tools/privacy.mjs` quét mọi lần đẩy.
 - **Đo:** không đo.
 - **Lưu ý cho AI tiếp theo:**
   - This repo is meant to be public: never write names of the owner's private projects, here or in commit messages and PRs. The pre-push hook (`tools/privacy.mjs --install`) blocks known leaks, but it cannot read pictures, PR text or comments.
