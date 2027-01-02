@@ -35,6 +35,10 @@ Mục mới nhất ở trên cùng.
   - `404.html`: lời báo, nút về trang chủ, link tới mục Error page.
   - `/vi/` và `/en/` là trang chủ thật, đọc được khi tắt script, có `hreflang`, nằm trong `sitemap.xml` thay cho `/`. Trang `/` khai `/vi/` là bản chính, để Google không thấy hai trang giống nhau.
   - Tiêu đề trang chủ: "Từ điển trực quan về giao diện, web và ứng dụng". Thêm `favicon.ico`, `apple-touch-icon.png`, vẽ từ biểu tượng cũ.
+- **Độ nặng của trang, đã đo, quyết định không tách dữ liệu:** giả lập điện thoại tầm trung, 4G yếu (1,6 Mbps, trễ 150 ms, máy chậm 4 lần).
+  - Trang thật trước khi sửa: trang một mục hiện chữ sau khoảng 2,2 giây, dùng được ô tìm sau khoảng 4,4 giây; trang chủ trống tới giây thứ 4 rồi nhảy bố cục (CLS 0,77). Trang chủ mới có sẵn chữ nên hết trống, CLS còn 0,004 khi đo trên máy.
+  - Thử trên máy: để phần đọc dài tải sau thì dữ liệu từ 406 còn 258 KB, ô tìm dùng được sớm hơn 1,2 giây, chỉ ở lần mở đầu; thời điểm đọc được chữ không đổi. Gộp 18 tệp thành một: nhanh hơn 0,2 giây. Đổi cách tải phông: không khác. Không đáng so với việc mọi màn hình phải chờ dữ liệu. Xem lại khi dữ liệu vượt khoảng 800 KB đã nén.
+  - Sửa một lỗi thấy khi đo: gõ vào ô tìm lúc trang đang tải thì chữ bị xoá. Nay giữ lại và tìm luôn; ô tìm cũng có chữ gợi ý ngay từ đầu.
 - **Kiểm tra:** sáng và tối, 1280 và 375px, bản tắt script; đi thử `/`, `/vi/`, `/en/`, `/#modal`, `/#modal-vs-drawer`, `/#sau-lop`, đổi ngôn ngữ, nút quay lại. `check.mjs` đạt 275 mục; tìm kiếm 100% (vi), 98% (en).
 - **Lưu ý cho AI tiếp theo:** the dropped files in local screenshots come from the short queue of `python3 -m http.server`; `ThreadingHTTPServer.request_queue_size = 128` in a small script fixes it. Headless Chrome takes no screenshot with scripts turned off, so strip the `<script>` tags from a copy instead.
 - **Đo:** không đo. Giao việc: 0.

@@ -298,7 +298,8 @@ function start(saved) {
   if (LANGS.includes(asked)) { if (!lang) keepLang(asked); lang = asked; }
   if (byId[saved?.id]) state = { ...state, ...saved };
   setLang(LANGS.includes(lang) ? lang : 'vi');
-  const q = saved?.q; route(); if (q) { $('q').value = q; seek(); }
+  const q = saved?.q || $('q').value; route(); // mạng chậm: người xem có thể đã gõ trước khi từ điển tải xong
+  if (q) { $('q').value = q; seek(); }
 }
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => state);

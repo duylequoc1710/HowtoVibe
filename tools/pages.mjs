@@ -52,6 +52,7 @@ export function pages() {
       ['id="lang"></div>', `id="lang">${LANGS.map(y => `<a lang="${y}" href="${pathOf[view](y, x)}">${y.toUpperCase()}</a>`).join(' ')}</div>`],
       ...view === 'home' ? [['id="t-h1">', `id="t-h1">${UI[l].h1}`], ['id="t-sub">', `id="t-sub">${esc(UI[l].sub)}`], ['<div id="home">', `<div id="home">${body}`]]
         : [['id="intro"', 'id="intro" hidden'], ['<div id="home">', '<div id="home" hidden>'], [`<div id="${view}" hidden></div>`, `<div id="${view}">${body}</div>`]],
+      ['<input id="q"', `<input id="q" placeholder="${esc(UI[l].seek)}" aria-label="${esc(UI[l].seek)}"`],
       ['<p id="t-foot"></p>', `<p id="t-foot">${esc(UI[l].foot)}</p>`],
     ]).replace(/<script src="/g, '<script src="/');
     urls.push(pathOf[view](l, x));
