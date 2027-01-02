@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
 - 02/01/2027: Thêm năm chủ đề mới, 60 mục
 - 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
 - 02/01/2027: Bàn giao, câu thi tìm kiếm cho 20 mục mới
@@ -23,6 +24,19 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
+
+- **Yêu cầu:** Google thấy được trang chủ đề và trang so sánh, không chỉ từng mục.
+- **Đã làm:** 18 chủ đề và 185 cặp so sánh có địa chỉ thật ở cả hai ngôn ngữ, đọc được khi tắt script, có trong `sitemap.xml` (957 địa chỉ). Trang một mục dẫn tới chủ đề và cặp so sánh bằng địa chỉ thật. Địa chỉ cũ `#g-…` và `#a-vs-b` tự đổi sang địa chỉ mới.
+- **Quyết định:**
+  - Chỉ cặp mà cả hai mục cùng nhắc nhau ở "dễ nhầm với" mới có trang riêng (185 trên 511). Các cặp khác vẫn xem được bằng `#`. Tạo đủ thì hơn 1.000 trang ghép chữ, dễ bị Google coi là trang loãng.
+  - Mỗi cặp một địa chỉ, xếp theo thứ tự trong từ điển; đảo chiều thì tự về địa chỉ đó.
+  - Chủ đề có địa chỉ riêng theo ngôn ngữ (`/vi/bo-cuc/`, `/en/layout/`), khai báo bằng `slug`. Đã chia sẻ thì không đổi.
+- **Kiểm tra:** địa chỉ cũ, đảo chiều, đổi ngôn ngữ, nút lùi trên trình duyệt; xem bằng mắt bản có script và bản tắt script ở khổ máy tính. `check.mjs` chặn địa chỉ chủ đề trùng nhau hoặc trùng `id` của mục.
+- **Chưa kiểm:** iPhone thật; Google có nhận trang hay không phải chờ sau khi gửi sitemap.
+- **Việc còn lại:** ảnh xem trước từng mục, tên miền riêng (chưa chốt); Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console.
+- **Đo:** không đo. Giao việc: 0, vì sửa nhỏ trên ba tệp có liên quan chặt.
 
 ## 02/01/2027: Thêm năm chủ đề mới, 60 mục
 

@@ -27,7 +27,7 @@ With the right name, the AI understands you. HowtoVibe takes you from a descript
 
 [![The Modal entry: name, explanation and a picture of a delete confirmation box](docs/images/entry.png)](https://howtovibe.vercel.app/en/modal/)
 
-Not sure which of two similar things you mean? Put them side by side, for example [Modal or Popover](https://howtovibe.vercel.app/#modal-vs-popover).
+Not sure which of two similar things you mean? Put them side by side, for example [Modal or Popover](https://howtovibe.vercel.app/en/modal-vs-popover/).
 
 ## 275 entries in 18 topics
 | Topic | Entries | Examples |

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Database hay State? | HowtoVibe</title>
+<meta name="description" content="Database lưu lâu dài và dùng chung. State là trí nhớ tạm của một màn hình. State là thứ màn hình đang nhớ tạm, thường mất khi tải lại trang.">
+<meta property="og:title" content="Database hay State?">
+<meta property="og:description" content="Database lưu lâu dài và dùng chung. State là trí nhớ tạm của một màn hình. State là thứ màn hình đang nhớ tạm, thường mất khi tải lại trang.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/database-vs-state/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/database-vs-state/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/database-vs-state/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/database-vs-state/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-database{.hd{padding:9px 10px;border-bottom:1px solid var(--d-line)}.tr,.tr .new{display:grid;grid-template-columns:42px 1fr 36px;align-items:center}.tr{height:25px;padding:0 10px;white-space:nowrap}.tr+.tr{border-top:1px solid var(--d-line)}.tr .new{grid-column:1/4;margin:0 -10px;padding:0 10px;height:25px;background:var(--d-fill);font-weight:600;border-radius:0 0 8px 8px}.tr span:last-child{text-align:right}}.d-state{.sq{width:26px;height:26px;border:1px solid var(--d-line);border-radius:6px;display:grid;place-items:center}.st{display:inline-grid;min-width:14px;justify-items:center}.push .st{justify-items:end}.st>*{grid-area:1/1}.tot{border-top:1px solid var(--d-line);padding-top:10px}.note{width:100px;padding:11px;background:var(--d-bg);border:1px solid var(--d-mute);border-radius:3px 3px 14px 3px;display:flex;flex-direction:column;gap:9px;white-space:nowrap}.w1{animation-delay:.3s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/database-vs-state/">VI</a> <a lang="en" href="/en/database-vs-state/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/database/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Database</a></p><h1 tabindex="-1">Database hay State?</h1>
+<div class="pg-why"><p>Database lưu lâu dài và dùng chung. State là trí nhớ tạm của một màn hình.</p><p>State là thứ màn hình đang nhớ tạm, thường mất khi tải lại trang.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/database/"><div class="pic" aria-hidden="true"><div class="d d-database"><div class="panel abs col" style="left:16px;top:44px;width:92px"><span class="small mute">Đơn mới</span><b>Lan</b><span>Áo len</span><span class="btn t-press">Lưu</span></div><div class="abs mute t-show" style="left:113px;top:92px;--dx:-8px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel" style="left:140px;top:28px;width:162px;padding:0"><div class="row hd"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><b>Đơn hàng</b></div><div class="tr small mute"><span>Khách</span><span>Món</span><span>Tiền</span></div><div class="tr"><span>An</span><span>Mũ</span><span>90k</span></div><div class="tr"><span>Bình</span><span>Giày</span><span>450k</span></div><div class="tr"><i class="new t-show" style="--dx:-14px"><span>Lan</span><span>Áo len</span><span>199k</span></i></div></div></div></div><h2>Database</h2><p>Nơi cất dữ liệu lâu dài</p></a></div><div><a href="/vi/state/"><div class="pic" aria-hidden="true"><div class="d d-state"><div class="panel abs col" style="left:18px;top:30px;width:144px;gap:13px;padding:13px"><div class="row"><div class="img" style="width:36px;height:36px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Áo len, M</b></div><div class="row"><span class="sq"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="st"><b class="t-hide w1">1</b><b class="t-show w1">2</b></span><span class="sq"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span></div><div class="row tot"><span class="mute">Tổng</span><span class="push"><span class="st"><b class="t-hide w1">199k</b><b class="t-show w1">398k</b></span></span></div></div><div class="abs mute t-show w1" style="left:171px;top:92px;--dx:8px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="abs sel note" style="left:202px;top:52px"><span class="small mute">Đang nhớ</span><div class="row">Size<b class="push">M</b></div><div class="row">Số lượng<span class="push"><span class="st"><b class="t-hide ">1</b><b class="t-show ">2</b></span></span></div></div><i class="hand" style="left:112px;top:116px;"></i></div></div><h2>State</h2><p>Điều màn hình đang nhớ</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Database</b><p>Kho lưu khách hàng, đơn hàng, bài viết. Tắt máy, đổi điện thoại rồi mở lại thì dữ liệu vẫn còn.</p></div><div><b>State</b><p>Những gì giao diện đang ghi nhớ lúc này: chọn size nào, số lượng mấy, menu đang mở hay đóng.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Database</b><p>Tủ hồ sơ của cửa hàng. Nhân viên đổi ca, tủ vẫn ở đó và ai cần thì tới tra.</p></div><div><b>State</b><p>Tờ giấy phục vụ ghi khi bạn gọi món. Bạn đổi món thì họ sửa tờ giấy, bếp và hoá đơn cùng theo tờ đó.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Database</b><p>Khi dữ liệu phải còn sau khi tải lại trang, hoặc nhiều người, nhiều máy cùng dùng chung.</p></div><div><b>State</b><p>Khi hai chỗ trên màn hình hiện số khác nhau, hoặc thứ vừa chọn bỗng mất.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

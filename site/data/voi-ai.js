@@ -1,7 +1,7 @@
 G({
   id: 'g-voi-ai',
   vi: { name: 'Làm việc với AI', note: 'Bạn nhờ AI viết phần mềm, rồi gặp những từ như agent, MCP, ảo giác mà không rõ chúng làm gì. Nhóm này giải thích AI đang làm gì phía sau, vì sao đôi khi nó sai, và bạn giữ tay lái ở đâu.' },
-  en: { name: 'Working with AI', note: 'You ask an AI to build software, then meet words like agent, MCP and hallucination without knowing what they do. These entries explain what the AI is doing, why it is sometimes wrong, and where you stay in control.' },
+  en: { slug: 'working-with-ai', name: 'Working with AI', note: 'You ask an AI to build software, then meet words like agent, MCP and hallucination without knowing what they do. These entries explain what the AI is doing, why it is sometimes wrong, and where you stay in control.' },
   terms: [
     {
       id: 'vibe-coding', name: 'Vibe coding',

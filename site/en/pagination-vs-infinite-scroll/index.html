@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Pagination or Infinite scroll? | HowtoVibe</title>
+<meta name="description" content="Pagination has numbered pages and people click to move on. Infinite scroll loads more as you scroll and has no page numbers.">
+<meta property="og:title" content="Pagination or Infinite scroll?">
+<meta property="og:description" content="Pagination has numbered pages and people click to move on. Infinite scroll loads more as you scroll and has no page numbers.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/pagination-vs-infinite-scroll/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/pagination-vs-infinite-scroll/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/pagination-vs-infinite-scroll/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/pagination-vs-infinite-scroll/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-pagination{.st{display:grid;width:100%}.st>*{grid-area:1/1}.rw{display:flex;align-items:center;gap:10px;height:26px;border-bottom:1px solid var(--d-line)}.rw .ln{margin:0}.pg{display:flex;gap:4px;align-self:center;margin-top:8px}.pg i{position:relative;width:24px;height:24px;display:grid;place-items:center;font-size:11.5px}.pg em{position:absolute;inset:0;display:grid;place-items:center;border-radius:6px;background:var(--d-key);color:var(--d-onkey);font-style:normal;font-weight:600}}.d-infinite-scroll{.feed{display:flex;flex-direction:column;gap:7px;transform:translateY(-98px);animation-name:infinite-scroll-feed}.feed .img{height:44px;flex:none}.more{position:relative;height:95px;flex:none}.new{display:grid;gap:7px;animation-name:infinite-scroll-new}.ring{position:absolute;left:44px;top:6px;width:16px;height:16px;border-radius:50%;border:2px solid var(--d-fill);border-top-color:var(--d-ink)}.new .img{position:relative}.trk{left:230px;top:20px;width:5px;height:160px;border-radius:3px;background:var(--d-fill)}.trk i{height:96px;border-radius:3px;background:var(--d-mute);transform-origin:top;transform:translateY(102px) scaleY(.6);animation-name:infinite-scroll-bar}}@keyframes infinite-scroll-feed{0%,6%{transform:none}22%,34%{transform:translateY(-36px)}46%,92%{transform:translateY(-98px)}99%,to{transform:none}}@keyframes infinite-scroll-new{0%,30%{opacity:0}35%,92%{opacity:1}96%,to{opacity:0}}@keyframes infinite-scroll-bar{0%,6%{transform:none}22%,31%{transform:translateY(64px)}36%{transform:translateY(38px) scaleY(.6)}46%,92%{transform:translateY(102px) scaleY(.6)}99%,to{transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/pagination-vs-infinite-scroll/">VI</a> <a lang="en" href="/en/pagination-vs-infinite-scroll/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/en/pagination/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Pagination</a></p><h1 tabindex="-1">Pagination or Infinite scroll?</h1>
+<div class="pg-why"><p>Pagination has numbered pages and people click to move on.</p><p>Infinite scroll loads more as you scroll and has no page numbers.</p></div>
+<div class="pg-two pg-heads"><div><a href="/en/pagination/"><div class="pic" aria-hidden="true"><div class="d d-pagination"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="st"><div class="t-hide"><div class="rw"><b>Order 101</b><i class="ln" style="width:54px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="rw"><b>Order 102</b><i class="ln" style="width:92px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="rw"><b>Order 103</b><i class="ln" style="width:70px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div></div><div class="t-show"><div class="rw"><b>Order 104</b><i class="ln" style="width:54px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="rw"><b>Order 105</b><i class="ln" style="width:92px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="rw"><b>Order 106</b><i class="ln" style="width:70px;"></i><span class="push mute small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span></div></div></div>
+        <div class="pg sel"><i><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></i><i>1<em class="t-hide">1</em></i><i>2<em class="t-show">2</em></i><i>3</i><i>…</i><i>12</i><i><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></i></div></div></div><svg class="ptr" style="left:140px;top:164px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div><h2>Pagination</h2><p>List split into pages</p></a></div><div><a href="/en/infinite-scroll/"><div class="pic" aria-hidden="true"><div class="d d-infinite-scroll"><div class="phone" style=""><div class="feed"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="more"><i class="ring t-spin"></i><div class="new sel"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div></div></div></div></div><div class="abs trk"><i></i></div><div class="abs mute small" style="left:246px;top:78px;width:68px">Scrollbar shrinks as the page grows</div></div></div><h2>Infinite scroll</h2><p>More loads as you scroll</p></a></div></div>
+<section class="pg-vs"><h2>What it is</h2><div class="pg-two"><div><b>Pagination</b><p>A row of numbers 1, 2, 3 at the end of a list. Click a number and the list switches to that part.</p></div><div><b>Infinite scroll</b><p>As you near the end of a list, new content is added below by itself, with no page to click.</p></div></div></section>
+<section class="pg-vs"><h2>It is like</h2><div class="pg-two"><div><b>Pagination</b><p>A thick phone book split into pages. Turn the page for more, remember the number to come back.</p></div><div><b>Infinite scroll</b><p>A night market with no stall numbers. New stalls keep appearing as you walk, but finding an earlier one again is hard.</p></div></div></section>
+<section class="pg-vs"><h2>Use it when</h2><div class="pg-two"><div><b>Pagination</b><p>Long lists where people look for something specific: orders, products, search results.</p></div><div><b>Infinite scroll</b><p>Things people browse for fun with no goal: feeds, photos, short videos.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

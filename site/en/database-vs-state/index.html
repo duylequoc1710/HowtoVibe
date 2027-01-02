@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Database or State? | HowtoVibe</title>
+<meta name="description" content="A database keeps data for long and for everyone. State is the short memory of one screen. State is what the screen remembers for now, usually lost on reload.">
+<meta property="og:title" content="Database or State?">
+<meta property="og:description" content="A database keeps data for long and for everyone. State is the short memory of one screen. State is what the screen remembers for now, usually lost on reload.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/database-vs-state/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/database-vs-state/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/database-vs-state/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/database-vs-state/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-database{.hd{padding:9px 10px;border-bottom:1px solid var(--d-line)}.tr,.tr .new{display:grid;grid-template-columns:42px 1fr 36px;align-items:center}.tr{height:25px;padding:0 10px;white-space:nowrap}.tr+.tr{border-top:1px solid var(--d-line)}.tr .new{grid-column:1/4;margin:0 -10px;padding:0 10px;height:25px;background:var(--d-fill);font-weight:600;border-radius:0 0 8px 8px}.tr span:last-child{text-align:right}}.d-state{.sq{width:26px;height:26px;border:1px solid var(--d-line);border-radius:6px;display:grid;place-items:center}.st{display:inline-grid;min-width:14px;justify-items:center}.push .st{justify-items:end}.st>*{grid-area:1/1}.tot{border-top:1px solid var(--d-line);padding-top:10px}.note{width:100px;padding:11px;background:var(--d-bg);border:1px solid var(--d-mute);border-radius:3px 3px 14px 3px;display:flex;flex-direction:column;gap:9px;white-space:nowrap}.w1{animation-delay:.3s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/database-vs-state/">VI</a> <a lang="en" href="/en/database-vs-state/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/en/database/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Database</a></p><h1 tabindex="-1">Database or State?</h1>
+<div class="pg-why"><p>A database keeps data for long and for everyone. State is the short memory of one screen.</p><p>State is what the screen remembers for now, usually lost on reload.</p></div>
+<div class="pg-two pg-heads"><div><a href="/en/database/"><div class="pic" aria-hidden="true"><div class="d d-database"><div class="panel abs col" style="left:16px;top:44px;width:92px"><span class="small mute">New order</span><b>Lan</b><span>Sweater</span><span class="btn t-press">Save</span></div><div class="abs mute t-show" style="left:113px;top:92px;--dx:-8px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel" style="left:140px;top:28px;width:162px;padding:0"><div class="row hd"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><b>Orders</b></div><div class="tr small mute"><span>Name</span><span>Item</span><span>Total</span></div><div class="tr"><span>An</span><span>Hat</span><span>$9</span></div><div class="tr"><span>Bình</span><span>Shoes</span><span>$45</span></div><div class="tr"><i class="new t-show" style="--dx:-14px"><span>Lan</span><span>Sweater</span><span>$20</span></i></div></div></div></div><h2>Database</h2><p>Where data is kept for good</p></a></div><div><a href="/en/state/"><div class="pic" aria-hidden="true"><div class="d d-state"><div class="panel abs col" style="left:18px;top:30px;width:144px;gap:13px;padding:13px"><div class="row"><div class="img" style="width:36px;height:36px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Sweater, M</b></div><div class="row"><span class="sq"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="st"><b class="t-hide w1">1</b><b class="t-show w1">2</b></span><span class="sq"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span></div><div class="row tot"><span class="mute">Total</span><span class="push"><span class="st"><b class="t-hide w1">$20</b><b class="t-show w1">$40</b></span></span></div></div><div class="abs mute t-show w1" style="left:171px;top:92px;--dx:8px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="abs sel note" style="left:202px;top:52px"><span class="small mute">Remembered</span><div class="row">Size<b class="push">M</b></div><div class="row">Quantity<span class="push"><span class="st"><b class="t-hide ">1</b><b class="t-show ">2</b></span></span></div></div><i class="hand" style="left:112px;top:116px;"></i></div></div><h2>State</h2><p>What the screen remembers</p></a></div></div>
+<section class="pg-vs"><h2>What it is</h2><div class="pg-two"><div><b>Database</b><p>The store for customers, orders and posts. Close the app, switch phones, open it again and the data is still there.</p></div><div><b>State</b><p>Whatever the interface is keeping in mind right now: which size is picked, how many, whether the menu is open.</p></div></div></section>
+<section class="pg-vs"><h2>It is like</h2><div class="pg-two"><div><b>Database</b><p>The filing cabinet of a shop. Staff change shifts, the cabinet stays, and whoever needs a file looks it up.</p></div><div><b>State</b><p>The slip a waiter writes on as you order. Change your mind and they edit the slip, and the kitchen and the bill both follow it.</p></div></div></section>
+<section class="pg-vs"><h2>You run into it when</h2><div class="pg-two"><div><b>Database</b><p>Data must survive a page reload, or be shared by several people and devices.</p></div><div><b>State</b><p>Two places on the screen disagree, or something you picked suddenly disappears.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

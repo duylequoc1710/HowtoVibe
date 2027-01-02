@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Database hay Cache? | HowtoVibe</title>
+<meta name="description" content="Database giữ bản gốc. Cache chỉ là bản chép, xoá đi vẫn lấy lại được. Cache là bản chép tạm, mất cũng lấy lại được. Database là bản gốc.">
+<meta property="og:title" content="Database hay Cache?">
+<meta property="og:description" content="Database giữ bản gốc. Cache chỉ là bản chép, xoá đi vẫn lấy lại được. Cache là bản chép tạm, mất cũng lấy lại được. Database là bản gốc.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/database-vs-cache/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/database-vs-cache/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/database-vs-cache/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/database-vs-cache/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-database{.hd{padding:9px 10px;border-bottom:1px solid var(--d-line)}.tr,.tr .new{display:grid;grid-template-columns:42px 1fr 36px;align-items:center}.tr{height:25px;padding:0 10px;white-space:nowrap}.tr+.tr{border-top:1px solid var(--d-line)}.tr .new{grid-column:1/4;margin:0 -10px;padding:0 10px;height:25px;background:var(--d-fill);font-weight:600;border-radius:0 0 8px 8px}.tr span:last-child{text-align:right}}.d-cache{.cd{height:88px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:grid;place-items:center;place-content:center;gap:5px;white-space:nowrap}.sheet{border-style:dashed;border-color:var(--d-mute)}.st{display:grid;place-items:center}.st>*{grid-area:1/1}.cd b,.pr{font-size:14px}.old{color:var(--d-bad);font-weight:600;white-space:nowrap}.w1{animation-delay:.3s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/database-vs-cache/">VI</a> <a lang="en" href="/en/database-vs-cache/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/database/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Database</a></p><h1 tabindex="-1">Database hay Cache?</h1>
+<div class="pg-why"><p>Database giữ bản gốc. Cache chỉ là bản chép, xoá đi vẫn lấy lại được.</p><p>Cache là bản chép tạm, mất cũng lấy lại được. Database là bản gốc.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/database/"><div class="pic" aria-hidden="true"><div class="d d-database"><div class="panel abs col" style="left:16px;top:44px;width:92px"><span class="small mute">Đơn mới</span><b>Lan</b><span>Áo len</span><span class="btn t-press">Lưu</span></div><div class="abs mute t-show" style="left:113px;top:92px;--dx:-8px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel" style="left:140px;top:28px;width:162px;padding:0"><div class="row hd"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><b>Đơn hàng</b></div><div class="tr small mute"><span>Khách</span><span>Món</span><span>Tiền</span></div><div class="tr"><span>An</span><span>Mũ</span><span>90k</span></div><div class="tr"><span>Bình</span><span>Giày</span><span>450k</span></div><div class="tr"><i class="new t-show" style="--dx:-14px"><span>Lan</span><span>Áo len</span><span>199k</span></i></div></div></div></div><h2>Database</h2><p>Nơi cất dữ liệu lâu dài</p></a></div><div><a href="/vi/cache/"><div class="pic" aria-hidden="true"><div class="d d-cache"><div class="abs cd" style="left:14px;top:56px;width:80px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><span class="small mute">Giá thật</span><div class="st"><b class="t-hide">199k</b><b class="t-show">150k</b></div></div><div class="abs t-hide mute" style="left:99px;top:92px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs cd sel sheet" style="left:122px;top:56px;width:80px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span class="small mute">Chép 9:00</span><b>199k</b></div><div class="abs mute" style="left:210px;top:92px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="phone" style="left:229px;top:26px;width:80px;height:148px"><div class="img" style="height:50px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Áo len</b><b class="pr">199k</b><span class="small old t-show w1">Vẫn giá cũ</span></div></div></div><h2>Cache</h2><p>Bản chép tạm cho nhanh</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Database</b><p>Kho lưu khách hàng, đơn hàng, bài viết. Tắt máy, đổi điện thoại rồi mở lại thì dữ liệu vẫn còn.</p></div><div><b>Cache</b><p>Bản sao được giữ lại để lần sau khỏi lấy từ đầu. Trang mở nhanh hơn, nhưng đôi khi vẫn hiện thứ cũ.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Database</b><p>Tủ hồ sơ của cửa hàng. Nhân viên đổi ca, tủ vẫn ở đó và ai cần thì tới tra.</p></div><div><b>Cache</b><p>Chép bảng giá ra tờ giấy để khỏi chạy vào kho hỏi. Kho đổi giá mà quên chép lại thì bạn vẫn báo giá cũ.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Database</b><p>Khi dữ liệu phải còn sau khi tải lại trang, hoặc nhiều người, nhiều máy cùng dùng chung.</p></div><div><b>Cache</b><p>Khi trang tải chậm vì lấy lại cùng một thứ nhiều lần, hoặc khi đã sửa mà vẫn thấy bản cũ.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

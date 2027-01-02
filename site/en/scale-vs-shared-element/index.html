@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Scale or Shared element transition? | HowtoVibe</title>
+<meta name="description" content="Scale only changes size in place. A shared element changes size and travels from one screen to the next.">
+<meta property="og:title" content="Scale or Shared element transition?">
+<meta property="og:description" content="Scale only changes size in place. A shared element changes size and travels from one screen to the next.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/scale-vs-shared-element/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/scale-vs-shared-element/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/scale-vs-shared-element/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/scale-vs-shared-element/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-scale{.panel{padding:0;display:grid;place-items:center;color:var(--d-mute)}.side{top:64px;width:72px;height:72px}.big{left:102px;top:42px;animation-name:scale-grow}.big .panel{width:116px;height:116px}.out{position:absolute;left:7px;top:4px;color:var(--d-ink);animation-name:scale-was}
+        .was{left:124px;top:64px;width:72px;height:72px;border:1.5px dashed var(--d-mute);border-radius:6px;animation-name:scale-was}.was span{position:absolute;left:5px;top:2px;color:var(--d-mute)}}@keyframes scale-grow{0%,28%{transform:scale(.6207)}44%,88%{transform:none}97%,to{transform:scale(.6207)}}@keyframes scale-was{0%,32%{opacity:0}42%,86%{opacity:1}92%,to{opacity:0}}.d-shared-element{.fly,.list{left:109px;top:28px}.fly{transform-origin:0 0;animation-name:shared-element-fly;z-index:4}.fly .img{width:102px;height:72px}.list{opacity:0;animation-name:shared-element-list}.detail{left:109px;top:108px;animation-name:shared-element-detail}
+        .was{left:109px;top:130px;width:34px;height:24px;border:1.5px dashed var(--d-mute);border-radius:4px;animation-name:shared-element-detail}.tap{opacity:0;animation-name:shared-element-tap}}@keyframes shared-element-fly{0%,28%{transform:translateY(102px) scale(.3333)}46%,86%{transform:none}98%,to{transform:translateY(102px) scale(.3333)}}@keyframes shared-element-list{0%,28%{opacity:1}36%,90%{opacity:0}98%,to{opacity:1}}@keyframes shared-element-detail{0%,38%{opacity:0}48%,84%{opacity:1}90%,to{opacity:0}}@keyframes shared-element-tap{0%,8%{opacity:0;transform:scale(1.5)}16%{opacity:1;transform:none}23%{opacity:1;transform:scale(.8)}30%,to{opacity:0;transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/scale-vs-shared-element/">VI</a> <a lang="en" href="/en/scale-vs-shared-element/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/en/scale/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Scale</a></p><h1 tabindex="-1">Scale or Shared element transition?</h1>
+<div class="pg-why"><p>Scale only changes size in place.</p><p>A shared element changes size and travels from one screen to the next.</p></div>
+<div class="pg-two pg-heads"><div><a href="/en/scale/"><div class="pic" aria-hidden="true"><div class="d d-scale"><div class="panel abs side" style="left:36px"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="panel abs side" style="left:212px"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="abs big"><div class="panel sel"><svg class="ic" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg><span class="small out">160%</span></div></div><div class="abs was"><span class="small">100%</span></div><svg class="ptr" style="left:174px;top:118px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div><h2>Scale</h2><p>Growing or shrinking</p></a></div><div><a href="/en/shared-element/"><div class="pic" aria-hidden="true"><div class="d d-shared-element"><div class="phone" style=""></div><div class="abs list"><div class="abs" style="left:0;top:0px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:6px"><i class="ln" style="width:54px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:34px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:40px"><i class="ln" style="width:44px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:68px"><div class="img" style="width:34px;height:24px;"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:74px"><i class="ln" style="width:58px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div><div class="abs" style="left:0;top:102px"><div class="img" style="width:34px;height:24px;visibility:hidden"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div><div class="abs" style="left:42px;top:108px"><i class="ln" style="width:50px;"></i><i class="ln" style="width:28px;margin-top:5px"></i></div></div>
+        <div class="abs detail"><b>Rain jacket</b><div class="abs" style="left:42px;top:26px"><i class="ln" style="width:60px;"></i><i class="ln" style="width:48px;margin-top:6px"></i><i class="ln" style="width:54px;margin-top:6px"></i></div></div><i class="abs was"></i>
+        <div class="abs fly"><div class="sel"><div class="img"><svg class="ic" width="33" height="33" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div></div><i class="hand tap" style="left:160px;top:144px"></i>
+        <span class="abs small mute" style="left:8px;top:128px;width:84px;text-align:right">Where the small picture was</span><span class="abs small mute" style="left:232px;top:46px;width:80px">Grows into the page header</span></div></div><h2>Shared element transition</h2><p>Small picture becomes the big one</p></a></div></div>
+<section class="pg-vs"><h2>What it is</h2><div class="pg-two"><div><b>Scale</b><p>Something gets bigger or smaller around a point, usually its own center.</p></div><div><b>Shared element transition</b><p>Tap an item in a list and its picture travels and grows into the header of the detail page, instead of the whole screen swapping at once.</p></div></div></section>
+<section class="pg-vs"><h2>It is like</h2><div class="pg-two"><div><b>Scale</b><p>Holding a magnifier over one photo in an album: that photo looks bigger, and the others do not move aside.</p></div><div><b>Shared element transition</b><p>In a film, the camera follows one character from room to room, so you never ask who this is.</p></div></div></section>
+<section class="pg-vs"><h2>Use it when</h2><div class="pg-two"><div><b>Scale</b><p>A button sinking when pressed, a photo growing on hover, a dialog expanding as it opens.</p></div><div><b>Shared element transition</b><p>From a photo grid to a detail page, from a small music bar to the full player.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

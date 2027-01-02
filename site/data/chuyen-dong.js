@@ -4,7 +4,7 @@ const springAt = t => 1 - Math.exp(-3 * t) * (Math.cos(9.54 * t) + .314 * Math.s
 G({
   id: 'g-chuyen-dong',
   vi: { name: 'Chuyển động và cử chỉ', note: 'Chuyển động sinh ra để trả lời câu "nó từ đâu tới, vừa đổi thành gì", và tả nó chỉ cần ba điều: cái gì đổi, trong bao lâu, nhanh chậm ra sao. Cử chỉ thì ngược lại: ngón tay chuyển động để ra lệnh cho máy.' },
-  en: { name: 'Motion and gestures', note: 'Motion shows where a thing came from and what it turned into, and three facts describe it: what changes, how long it takes, and how its speed varies. Gestures go the other way: your finger moves to tell the device what to do.' },
+  en: { slug: 'motion-and-gestures', name: 'Motion and gestures', note: 'Motion shows where a thing came from and what it turned into, and three facts describe it: what changes, how long it takes, and how its speed varies. Gestures go the other way: your finger moves to tell the device what to do.' },
   terms: [
     {
       id: 'transition', name: 'Transition',

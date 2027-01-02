@@ -1,7 +1,7 @@
 G({
   id: 'g-noi-dung',
   vi: { name: 'Khối nội dung', note: 'Cùng một dữ liệu có thể bày ra nhiều kiểu. Hãy hỏi người xem cần làm gì với nó: lướt chơi, dò tìm, so sánh hay theo dõi tiến độ, rồi mới chọn khối.' },
-  en: { name: 'Content blocks', note: 'The same data can be laid out in many ways. Ask what people need to do with it (browse, look up, compare or follow progress), then pick the block.' },
+  en: { slug: 'content-blocks', name: 'Content blocks', note: 'The same data can be laid out in many ways. Ask what people need to do with it (browse, look up, compare or follow progress), then pick the block.' },
   terms: [
     {
       id: 'card', name: 'Card',

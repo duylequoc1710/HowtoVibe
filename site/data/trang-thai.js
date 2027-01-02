@@ -1,7 +1,7 @@
 G({
   id: 'g-trang-thai',
   vi: { name: 'Trạng thái', note: 'Cùng một nút hay một trang có nhiều bộ mặt, đổi theo việc đang xảy ra: có người chỉ vào, đang chờ, bị lỗi, chưa có gì. Bản vẽ thường chỉ có lúc mọi thứ suôn sẻ, nên những bộ mặt còn lại phải tự nhớ mà dặn.' },
-  en: { name: 'States', note: 'One button or page has many faces, depending on what is happening: someone points at it, it is waiting, it failed, it is empty. Designs often show only the moment when all goes well, so the other faces have to be asked for.' },
+  en: { slug: 'states', name: 'States', note: 'One button or page has many faces, depending on what is happening: someone points at it, it is waiting, it failed, it is empty. Designs often show only the moment when all goes well, so the other faces have to be asked for.' },
   terms: [
     {
       id: 'hover', name: 'Hover',

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Z-index hay Overflow? | HowtoVibe</title>
+<meta name="description" content="Z-index là bị món khác đè lên, không phải tràn khỏi khung. Overflow là nội dung tràn hoặc bị cắt ở mép khung, không phải bị món khác đè lên.">
+<meta property="og:title" content="Z-index hay Overflow?">
+<meta property="og:description" content="Z-index là bị món khác đè lên, không phải tràn khỏi khung. Overflow là nội dung tràn hoặc bị cắt ở mép khung, không phải bị món khác đè lên.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/z-index-vs-overflow/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/z-index-vs-overflow/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/z-index-vs-overflow/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/z-index-vs-overflow/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-z-index{.menu{width:138px;padding:4px}.photo{left:33px;right:33px;top:122px;bottom:0;border-radius:6px 6px 0 0;border:1px solid var(--d-line)}.photo .ic{transform:translateX(66px)}.photo .pill{position:absolute;right:8px;top:8px;background:var(--d-bg);color:var(--d-ink)}.item .pill{background:var(--d-key);color:var(--d-onkey)}}.d-overflow{.cap{top:22px;width:110px;text-align:center}.boxx{top:44px;width:110px;height:76px;border:1.5px solid var(--d-ink);border-radius:6px;background:var(--d-bg)}.cut{overflow:hidden}.li{height:24px;line-height:24px;padding:0 10px;white-space:nowrap}.spill.sel::after{inset:2px -5px -5px}.spill{width:108px;color:var(--d-bad)}.thumb{position:absolute;right:4px;top:5px;width:4px;height:36px;border-radius:2px;background:var(--d-mute)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/z-index-vs-overflow/">VI</a> <a lang="en" href="/en/z-index-vs-overflow/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/z-index/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Z-index</a></p><h1 tabindex="-1">Z-index hay Overflow?</h1>
+<div class="pg-why"><p>Z-index là bị món khác đè lên, không phải tràn khỏi khung.</p><p>Overflow là nội dung tràn hoặc bị cắt ở mép khung, không phải bị món khác đè lên.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/z-index/"><div class="pic" aria-hidden="true"><div class="d d-z-index"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div class="row"><span class="btn ghost">Danh mục<svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span><span class="mute">Khuyến mãi</span></div></div></div><div class="abs" style="left:39px;top:88px"><div class="panel menu"><div class="item hot"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Áo<span class="pill push">lớp 1</span></div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Quần</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Giày dép</div></div></div><div class="abs img photo"><svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg><span class="pill">lớp 2</span></div><div class="abs t-show" style="left:39px;top:88px"><div class="sel"><div class="panel menu"><div class="item hot"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Áo<span class="pill push">lớp 3</span></div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Quần</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg>Giày dép</div></div></div></div></div></div><h2>Z-index</h2><p>Thứ tự lớp trên dưới</p></a></div><div><a href="/vi/overflow/"><div class="pic" aria-hidden="true"><div class="d d-overflow"><div class="abs mute small cap" style="left:32px">Tràn ra ngoài</div><div class="abs mute small cap" style="left:178px">Cuộn bên trong</div>
+        <div class="abs boxx" style="left:32px"><div class="li">Cà phê</div><div class="li">Bánh mì</div><div class="li">Trà đào</div></div><div class="abs t-show" style="left:33px;top:119px;--dy:-10px"><div class="sel spill"><div class="li">Nước cam</div><div class="li">Sữa chua</div></div></div>
+        <div class="abs boxx cut" style="left:178px"><div class="t-move" style="--dy:-48px"><div class="li">Cà phê</div><div class="li">Bánh mì</div><div class="li">Trà đào</div><div class="li">Nước cam</div><div class="li">Sữa chua</div></div><i class="t-move thumb" style="--dy:28px"></i></div></div></div><h2>Overflow</h2><p>Nội dung tràn khỏi khung</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Z-index</b><p>Khi hai thứ nằm chồng lên nhau, đây là con số quyết định thứ nào ở trên, thứ nào bị che.</p></div><div><b>Overflow</b><p>Nội dung to hơn cái khung chứa nó nên lòi ra ngoài, bị cắt mất, hoặc phải cuộn mới xem hết.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Z-index</b><p>Các tập giấy trên bàn: tờ trên cùng của tập dưới vẫn nằm dưới cả tập trên.</p></div><div><b>Overflow</b><p>Vali nhỏ mà đồ nhiều: hoặc để áo thò ra ngoài, hoặc cắt bớt, hoặc đổi cách xếp.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Z-index</b><p>Menu xổ xuống bị ảnh che, popup chui ra sau thanh đầu trang.</p></div><div><b>Overflow</b><p>Tên khách quá dài, bản dịch dài hơn bản gốc, bảng rộng trên điện thoại, danh sách ngày càng nhiều.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@ const base = `.cd{display:block;font:500 10.5px/1.5 ui-monospace,Menlo,monospace
 G({
   id: 'g-bo-dung-san',
   vi: { name: 'Bộ giao diện dựng sẵn', note: 'Nút, ô nhập, bảng, hộp thoại đã có người làm và thử kỹ, bạn lấy về dùng. AI rất hay chọn một bộ thay bạn mà không nói. Biết tên từng bộ thì bạn hiểu vì sao trang trông như vậy, và chọn được trước khi AI bắt đầu, vì đổi bộ giữa chừng gần như làm lại phần giao diện.' },
-  en: { name: 'Ready-made interface kits', note: 'Buttons, fields, tables and dialogs that someone has already built and tested, ready for you to use. AI often picks one for you without saying so. Knowing the names tells you why your site looks the way it does and lets you choose before the AI starts, because switching halfway means redoing most of the interface.' },
+  en: { slug: 'interface-kits', name: 'Ready-made interface kits', note: 'Buttons, fields, tables and dialogs that someone has already built and tested, ready for you to use. AI often picks one for you without saying so. Knowing the names tells you why your site looks the way it does and lets you choose before the AI starts, because switching halfway means redoing most of the interface.' },
   terms: [
     {
       id: 'component-library', name: 'Component library',

@@ -28,9 +28,9 @@ Gọi đúng tên thì AI hiểu đúng ý. HowtoVibe giúp bạn đi từ lời
 [![Trang của mục Modal: tên, lời giải thích và hình minh hoạ hộp hỏi xoá đơn](docs/images/mot-muc.png)](https://howtovibe.vercel.app/vi/modal/)
 
 ## Phân vân giữa hai thứ giống nhau
-Đặt cạnh nhau để thấy chỗ khác, ví dụ [Modal hay Popover](https://howtovibe.vercel.app/#modal-vs-popover).
+Đặt cạnh nhau để thấy chỗ khác, ví dụ [Modal hay Popover](https://howtovibe.vercel.app/vi/modal-vs-popover/).
 
-[![Trang so sánh Modal và Popover đặt cạnh nhau](docs/images/so-sanh.png)](https://howtovibe.vercel.app/#modal-vs-popover)
+[![Trang so sánh Modal và Popover đặt cạnh nhau](docs/images/so-sanh.png)](https://howtovibe.vercel.app/vi/modal-vs-popover/)
 
 ## 275 mục trong 18 chủ đề
 | Chủ đề | Số mục | Ví dụ |

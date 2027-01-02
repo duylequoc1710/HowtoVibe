@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Tool use hay MCP (Model Context Protocol)? | HowtoVibe</title>
+<meta name="description" content="Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào. Tool use là việc nhờ và nhận kết quả. MCP là một chuẩn chung để cắm công cụ vào ứng dụng AI.">
+<meta property="og:title" content="Tool use hay MCP (Model Context Protocol)?">
+<meta property="og:description" content="Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào. Tool use là việc nhờ và nhận kết quả. MCP là một chuẩn chung để cắm công cụ vào ứng dụng AI.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/tool-use-vs-mcp/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/tool-use-vs-mcp/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/tool-use-vs-mcp/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/tool-use-vs-mcp/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-tool-use{.uq,.uans{height:28px;padding:0 11px;display:flex;align-items:center;border-radius:10px;white-space:nowrap}.uq{background:var(--d-fill)}.uans{border:1px solid var(--d-line)}.ubox{width:92px;height:74px;border:1px solid var(--d-line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;white-space:nowrap}.uslip{width:88px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:var(--d-key);color:var(--d-onkey);font-size:10.5px;font-weight:600;white-space:nowrap}.uback{background:var(--d-bg);color:var(--d-ink);border:1px solid var(--d-mute)}.w1{animation-delay:.4s;animation-fill-mode:backwards}.w2{animation-delay:.8s;animation-fill-mode:backwards}}.d-mcp{.xapp{width:80px;height:76px;border:1px solid var(--d-line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;white-space:nowrap;font-size:11px}.xhub{width:44px;height:140px;border-radius:10px;background:var(--d-fill);display:grid;place-items:center}.xw{border-top:1.5px solid var(--d-mute)}.xtool{width:94px;height:32px;border:1px solid var(--d-line);border-radius:8px;display:flex;align-items:center;gap:7px;padding:0 9px;white-space:nowrap}.xpin{width:10px;height:13px;border-radius:3px;background:var(--d-key)}.x1{animation-delay:.3s;animation-fill-mode:backwards}.x2{animation-delay:.6s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/tool-use-vs-mcp/">VI</a> <a lang="en" href="/en/tool-use-vs-mcp/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/tool-use/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tool use</a></p><h1 tabindex="-1">Tool use hay MCP (Model Context Protocol)?</h1>
+<div class="pg-why"><p>Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào.</p><p>Tool use là việc nhờ và nhận kết quả. MCP là một chuẩn chung để cắm công cụ vào ứng dụng AI.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/tool-use/"><div class="pic" aria-hidden="true"><div class="d d-tool-use"><div class="abs uq" style="left:14px;top:14px">Còn áo len không?</div><div class="abs ubox" style="left:14px;top:60px"><b>AI</b><span class="small mute">chỉ viết chữ</span></div><div class="abs ubox" style="left:214px;top:60px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><span class="small mute">Chương trình</span></div><div class="abs uslip sel t-show" style="left:116px;top:58px;--dx:-40px">Tra kho: áo len</div><div class="abs uslip uback t-show w1" style="left:116px;top:100px;--dx:40px">Còn 3 cái</div><div class="abs uans t-show w2" style="left:14px;top:150px">Dạ còn 3 cái ạ.</div></div></div><h2>Tool use</h2><p>AI nhờ chương trình làm hộ</p></a></div><div><a href="/vi/mcp/"><div class="pic" aria-hidden="true"><div class="d d-mcp"><div class="abs xapp" style="left:14px;top:62px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><b>Ứng dụng AI</b></div><i class="abs xw" style="left:94px;top:99px;width:24px"></i><div class="abs sel xhub" style="left:118px;top:30px"><b>MCP</b></div><i class="abs xw" style="left:162px;top:46px;width:48px"></i><i class="abs xpin t-show x0" style="left:162px;top:40px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:30px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 11h16M8 3v5M16 3v5"/></svg>Lịch</div><i class="abs xw" style="left:162px;top:100px;width:48px"></i><i class="abs xpin t-show x1" style="left:162px;top:94px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:84px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>File</div><i class="abs xw" style="left:162px;top:154px;width:48px"></i><i class="abs xpin t-show x2" style="left:162px;top:148px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:138px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Dữ liệu</div></div></div><h2>MCP (Model Context Protocol)</h2><p>Ổ cắm chung cho công cụ AI</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Tool use</b><p>Giữa câu trả lời, AI đưa ra một yêu cầu như &quot;tra tồn kho áo len&quot;, chương trình chạy việc đó và đưa kết quả lại cho nó.</p></div><div><b>MCP (Model Context Protocol)</b><p>Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, cơ sở dữ liệu.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Tool use</b><p>Quản lý ngồi văn phòng viết phiếu &quot;kiểm kho giúp&quot;, thủ kho đi kiểm rồi báo số.</p></div><div><b>MCP (Model Context Protocol)</b><p>Cổng USB-C: một kiểu cắm cho nhiều thiết bị, khỏi mỗi máy một loại dây.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Tool use</b><p>Khi muốn chatbot trả lời bằng số liệu thật, đặt lịch, gửi thư hay tìm trên web.</p></div><div><b>MCP (Model Context Protocol)</b><p>Khi muốn AI đọc thẳng dữ liệu hay thao tác trong công cụ bạn đang dùng.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

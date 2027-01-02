@@ -1,7 +1,7 @@
 G({
   id: 'g-ai-cung-dung',
   vi: { name: 'Ai cũng dùng được', note: 'Sản phẩm chạy tốt trên máy bạn vẫn có thể làm khó người nhìn kém, người chỉ dùng bàn phím, người không nghe được hay ngón tay to. Nhóm này giúp bạn gọi đúng tên từng chỗ vướng để nhờ AI sửa.' },
-  en: { name: 'Usable by everyone', note: 'A product that works fine for you can still stop someone who sees poorly, uses only a keyboard, cannot hear, or has large fingers. These entries name each of those snags so you can ask AI to fix it.' },
+  en: { slug: 'usable-by-everyone', name: 'Usable by everyone', note: 'A product that works fine for you can still stop someone who sees poorly, uses only a keyboard, cannot hear, or has large fingers. These entries name each of those snags so you can ask AI to fix it.' },
   terms: [
     {
       id: 'accessibility', name: 'Accessibility (a11y)',

@@ -5,6 +5,10 @@ let LANG = 'vi';
 const _ = (...texts) => texts[LANGS.indexOf(LANG)] ?? texts[1] ?? texts[0]; // chữ trong hình: _('Xoá', 'Delete')
 const GROUPS = [];
 const G = group => GROUPS.push(group);
+// Địa chỉ trang chủ đề: khai báo slug, không có thì lấy id bỏ "g-". Là link đã chia sẻ, đừng đổi.
+const slugOf = (g, l) => g[l].slug || g.id.slice(2);
+// Chỉ cặp mà cả hai mục cùng nhắc nhau ở "dễ nhầm với" mới có trang so sánh riêng (tools/pages.mjs).
+const isTwin = (a, b) => !!(a[LANGS[0]].not[b.id] && b[LANGS[0]].not[a.id]);
 
 const PATHS = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', check: '<path d="m5 12 5 5 9-10"/>',
