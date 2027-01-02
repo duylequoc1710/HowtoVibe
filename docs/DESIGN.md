@@ -20,7 +20,7 @@
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
 | Một mục | `/vi/id/`, `/en/id/` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
 | Sai địa chỉ | `404.html` | Nói không có trang, một nút về trang chủ, và tên của chính thứ đang thấy (Error page). Biết ngôn ngữ từ địa chỉ hoặc lựa chọn cũ thì hiện một tiếng, không biết thì hiện cả hai. Không tải từ điển nên mở nhanh |
-| So sánh | `/vi/id-vs-id/` hoặc `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Dễ nhầm với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
+| So sánh | `/vi/id-vs-id/` hoặc `#id-vs-id` | Hai hình lớn cạnh nhau, mở bằng câu nói rõ chỗ khác. Chỉ ghép chữ đã có trong hai mục, không viết thêm kiến thức ở đây. Hàng "Phân biệt với" dẫn tới trang này, vì người đang phân vân cần thấy cả hai |
 
 - Mỗi mục có địa chỉ thật vì máy chủ và Google không thấy phần sau dấu `#`. Địa chỉ cũ `#id` tự đổi sang địa chỉ thật. Link nói rõ ngôn ngữ thì mở đúng ngôn ngữ đó, không ghi đè lựa chọn người xem đã bấm.
 - Chủ đề có trang riêng; `slug` trong tệp dữ liệu là địa chỉ đã chia sẻ, không đổi. Tiếng Việt không khai báo thì lấy `id` bỏ `g-`.

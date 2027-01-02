@@ -39,6 +39,7 @@ Mục mới nhất ở trên cùng.
 - **Thuật ngữ:** đổi khoảng 600 chỗ tiếng Việt (máy chủ thành server, tệp thành file, biểu tượng thành icon, nhánh thành branch...). Giữ tiếng Việt ở dòng chú nghĩa dưới tên mục, phần "Giống như", lời tìm kiếm, tên triệu chứng. Quy tắc ghi ở `CLAUDE.md` và `tools/HUONG-DAN.md`.
 - **Kiểm chứng:** một phiên khác người viết đọc đoạn chọn công cụ và mở đủ nguồn, nêu 4 điểm và 1 nguồn yếu, đã sửa hết. Nặng nhất: không nói rằng hết tiền thì ứng dụng đang chạy có thể bị dừng, và file ở máy mình vẫn được gửi cho hãng AI. Phần đổi thuật ngữ chỉ thay từ, không đổi ý, nên rà bằng danh sách thay đổi, không kiểm chứng lại.
 - **Kiểm tra:** `check.mjs --links` ổn. Trong 4 kết quả đầu 99% (vi), 97% (en); bộ câu kể chuyện hỏng đúng ngay đầu 80% (vi), 90% (en). Đã xem sáng, tối, 1280 và 375px, bản tắt script.
+- **Đổi tên mục:** "Dễ nhầm với" thành "Phân biệt với" ("How it differs from"). Chủ dự án xem các trang so sánh thì thấy nhiều cặp chỉ hay đi cùng nhau, không hẳn dễ nhầm. Không dùng "Có thể liên quan đến" vì chữ bên trong đều nói chỗ khác nhau.
 - **Còn để ngỏ:** "Thư viện", "trình duyệt", "tên miền", "mã hoá" vẫn để tiếng Việt vì là từ phổ thông.
 - **Đo:** không đo. Giao việc: đọc nguồn 1, Opus kiểm chứng 1.
 
