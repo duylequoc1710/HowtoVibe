@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Password hashing: Lưu mật khẩu dạng băm | HowtoVibe</title>
+<meta name="description" content="Trang không lưu mật khẩu, chỉ lưu một chuỗi tính ra từ mật khẩu. Lúc đăng nhập, trang tính lại rồi so hai chuỗi.">
+<meta property="og:title" content="Password hashing: Lưu mật khẩu dạng băm">
+<meta property="og:description" content="Trang không lưu mật khẩu, chỉ lưu một chuỗi tính ra từ mật khẩu. Lúc đăng nhập, trang tính lại rồi so hai chuỗi.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/password-hashing/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/password-hashing/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/password-hashing/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/password-hashing/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-password-hashing{.pwd{width:112px;height:34px;display:flex;align-items:center;padding:0 10px}.vault{width:118px;height:76px;justify-content:center;gap:22px;padding:8px 14px}.mono{font-family:ui-monospace,monospace}.back{display:flex;align-items:center;gap:7px;padding:8px 14px;white-space:nowrap}.bad{color:var(--d-bad)}.w1{animation-delay:.4s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/password-hashing/">VI</a> <a lang="en" href="/en/password-hashing/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-an-toan"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Password hashing</h1><p>Lưu mật khẩu dạng băm</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-password-hashing"><span class="abs small mute" style="left:20px;top:24px">Hai khách gõ</span><span class="abs small mute" style="left:182px;top:24px">Database chỉ giữ</span><div class="abs panel pwd" style="left:20px;top:50px"><span>An</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:58px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel pwd" style="left:20px;top:92px"><span>Bình</span><b class="push">cat123</b></div><div class="abs mute" style="left:146px;top:100px"><svg class="ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs panel sel col vault" style="left:180px;top:50px"><div class="row t-show w0"><b class="mono">Qe7f…c1</b></div><div class="row t-show w1"><b class="mono">m02K…9a</b></div></div><div class="abs panel back" style="left:62px;top:146px"><span class="bad"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Không giải ngược được</div></div></div>
+<div class="pg-def"><p>Trang không lưu mật khẩu, chỉ lưu một chuỗi tính ra từ mật khẩu. Lúc đăng nhập, trang tính lại rồi so hai chuỗi.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Băm đi một chiều: từ chuỗi đã lưu không giải ngược ra mật khẩu, khác với mã hoá là thứ có khoá thì mở được. Mỗi người được trộn thêm một đoạn ngẫu nhiên riêng, gọi là salt, nên hai người cùng mật khẩu vẫn ra hai chuỗi khác nhau. Cách băm cố ý chậm để kẻ lấy được database khó đoán thử hàng loạt.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Dấu vân tay. Đối chiếu được đúng người, nhưng từ dấu vân tay không dựng lại được con người.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Mỗi khi trang có đăng nhập bằng mật khẩu. Dùng dịch vụ đăng nhập có sẵn thì thường họ làm phần này.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tự viết cách lưu, hoặc dùng hàm băm nhanh như MD5, SHA-256. Database lộ là mật khẩu yếu bị dò ra rất nhanh, và khách hay dùng lại mật khẩu đó ở nơi khác.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/encryption/">Encryption</a></b>: Mã hoá giải lại được bằng khoá. Băm thì không giải lại.</p><p><b><a href="/vi/authentication/">Authentication</a></b>: Authentication là việc xác nhận bạn là ai. Băm mật khẩu là cách cất mật khẩu để làm việc đó.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Password hashing (lưu mật khẩu dạng băm).
+Mong muốn:
+- Ai lo: dùng dịch vụ hoặc thư viện đăng nhập có sẵn
+- Quên mật khẩu: gửi liên kết đặt lại, có hạn dùng và dùng một lần
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP: Password Storage</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/https/"><small>← Mục trước</small>HTTPS<span>Đường truyền web được khoá</span></a><a href="/vi/two-factor/"><small>Mục tiếp theo →</small>Two-factor authentication<span>Đăng nhập hai bước</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -858,5 +858,245 @@
  "daisyui": {
   "vi": "đồ cài thêm cho tailwind, gõ một chữ btn là ra nút, nhiều theme màu",
   "en": "tailwind add on with short button class and lots of colour themes"
+ },
+ "accessibility": {
+  "vi": "người mù hay tay yếu vào web mình thì có xài được không",
+  "en": "can disabled people actually use my site the way it is"
+ },
+ "semantic-html": {
+  "vi": "nút bấm toàn làm bằng ô div vậy có sao không",
+  "en": "ai built my buttons out of plain boxes, is that bad"
+ },
+ "alt-text": {
+  "vi": "ảnh bị lỗi thì hiện dòng chữ thay thế, viết gì vào đó",
+  "en": "what do i write so blind people know what a photo shows"
+ },
+ "screen-reader": {
+  "vi": "phần mềm nào đọc chữ trên màn hình thành tiếng cho người mù",
+  "en": "how do blind people hear what is on my page"
+ },
+ "aria-label": {
+  "vi": "nút chỉ có hình kính lúp, máy đọc không biết là nút gì",
+  "en": "my icon only button is announced as just button"
+ },
+ "keyboard-navigation": {
+  "vi": "không có chuột thì bấm tab có đi hết trang được không",
+  "en": "my mouse died and i can't get around my own site"
+ },
+ "focus-trap": {
+  "vi": "mở hộp thoại rồi bấm tab nó chạy ra trang phía sau",
+  "en": "pressing tab in the popup keeps going to stuff behind it"
+ },
+ "skip-link": {
+  "vi": "bấm tab lần đầu hiện ra dòng nhảy thẳng tới nội dung",
+  "en": "keyboard users have to tab through the whole menu every page"
+ },
+ "touch-target": {
+  "vi": "nút nhỏ quá, ngón tay bấm trượt hoài trên điện thoại",
+  "en": "people keep missing the tiny close x with their thumb"
+ },
+ "color-only": {
+  "vi": "ô nhập sai chỉ viền đỏ, người mù màu không nhận ra",
+  "en": "my colorblind friend can't tell which items are in stock"
+ },
+ "reduced-motion": {
+  "vi": "người dùng bật giảm chuyển động mà web vẫn bay nhảy",
+  "en": "animations make some people dizzy, can my site respect their phone setting"
+ },
+ "captions": {
+  "vi": "muốn video có chữ chạy bên dưới theo lời nói",
+  "en": "people watch my video on mute and miss what is said"
+ },
+ "native-app": {
+  "vi": "làm riêng cho iphone rồi tải trên app store thì gọi là gì",
+  "en": "should i build a real iphone app written just for apple"
+ },
+ "pwa": {
+  "vi": "thêm web vào màn hình chính, mở ra y như app",
+  "en": "can my website be installed on a phone without any store"
+ },
+ "cross-platform": {
+  "vi": "viết một lần mà chạy được cả iphone lẫn android",
+  "en": "i don't want to pay twice to build for apple and android"
+ },
+ "webview": {
+  "vi": "app mở ra thật chất chỉ là trang web nhét bên trong",
+  "en": "the app just shows my website inside a window, is that allowed"
+ },
+ "app-icon": {
+  "vi": "cái hình vuông của app trên điện thoại bị mờ, đổi ở đâu",
+  "en": "i need the little square picture people tap to open my app"
+ },
+ "splash-screen": {
+  "vi": "mở app thấy logo hiện lên một lúc rồi mới vào",
+  "en": "the logo flashes full screen while my app is starting"
+ },
+ "safe-area": {
+  "vi": "nút dưới cùng bị thanh gạch ngang của iphone đè lên",
+  "en": "my header is hidden behind the notch at the top"
+ },
+ "push-notification": {
+  "vi": "tắt app rồi vẫn muốn báo tin cho khách trên điện thoại",
+  "en": "i want to ping users on their lock screen when orders ship"
+ },
+ "deep-link": {
+  "vi": "bấm link trong tin nhắn mở thẳng đúng trang sản phẩm trong app",
+  "en": "tapping my email link should open that exact page inside the app"
+ },
+ "haptic-feedback": {
+  "vi": "bấm nút thì điện thoại rung nhẹ một cái",
+  "en": "my phone gives a tiny buzz when i flip a switch, want that"
+ },
+ "app-review": {
+  "vi": "nộp app lên mà apple từ chối, phải chờ họ xét duyệt",
+  "en": "how long until apple approves my app so it goes live"
+ },
+ "in-app-purchase": {
+  "vi": "bán gói nâng cấp trong app thì apple có ăn phần trăm không",
+  "en": "can i charge for premium inside the app without my own card form"
+ },
+ "backup": {
+  "vi": "lỡ xoá nhầm hết dữ liệu khách thì lấy lại kiểu gì",
+  "en": "what if the database gets wiped, do i have a copy"
+ },
+ "migration": {
+  "vi": "thêm cột mới vào bảng dữ liệu mà không mất dữ liệu cũ",
+  "en": "ai says it must run a file to change my database tables"
+ },
+ "encryption": {
+  "vi": "lỡ ai trộm được dữ liệu cũng không đọc nổi thì làm sao",
+  "en": "how to scramble private messages so only the owner can read them"
+ },
+ "https": {
+  "vi": "trình duyệt báo không bảo mật, không có ổ khoá cạnh địa chỉ",
+  "en": "chrome says not secure next to my web address"
+ },
+ "password-hashing": {
+  "vi": "xem trong bảng thấy mật khẩu khách lưu nguyên chữ",
+  "en": "i can see everyone's passwords in plain text in my database"
+ },
+ "two-factor": {
+  "vi": "đăng nhập xong còn phải nhập mã gửi về điện thoại",
+  "en": "want a six digit code from their phone when people log in"
+ },
+ "leaked-secret": {
+  "vi": "lỡ đẩy khoá api lên github công khai rồi làm sao",
+  "en": "my secret key is sitting in public code and i got charged"
+ },
+ "row-level-security": {
+  "vi": "khách này đăng nhập lại xem được đơn hàng của khách khác",
+  "en": "supabase warns anyone can read every row of my table"
+ },
+ "input-validation": {
+  "vi": "người ta nhập tuổi âm với email bậy mà máy chủ vẫn nhận",
+  "en": "someone skipped my form checks and sent garbage to the server"
+ },
+ "injection": {
+  "vi": "gõ câu lệnh vào ô tìm kiếm mà xoá được cả bảng",
+  "en": "a hacker typed code into my login box and got in"
+ },
+ "cookie": {
+  "vi": "web lưu gì trong trình duyệt để lần sau vẫn nhớ mình",
+  "en": "what is that accept or reject popup actually storing in my browser"
+ },
+ "personal-data": {
+  "vi": "thu số điện thoại với địa chỉ khách thì phải giữ gìn sao",
+  "en": "what rules apply if i collect names and emails of customers"
+ },
+ "vibe-coding": {
+  "vi": "không biết code, chỉ tả cho ai làm ra app",
+  "en": "making an app by just chatting with ai, never reading code"
+ },
+ "ai-model": {
+  "vi": "cái bộ não đứng sau chatbot, chọn bản nào cho khỏi tốn",
+  "en": "the app asks me to pick sonnet or opus, what are those"
+ },
+ "ai-agent": {
+  "vi": "ai tự làm một mạch nhiều bước, mình chỉ giao mục tiêu",
+  "en": "i give it a goal and it keeps working on its own for ages"
+ },
+ "tool-use": {
+  "vi": "làm sao chatbot tự gọi được api thời tiết rồi trả lời",
+  "en": "can the chatbot actually run a calculator or check my calendar itself"
+ },
+ "mcp": {
+  "vi": "cắm ai vào drive với notion bằng một chuẩn chung",
+  "en": "what is that plug standard for connecting claude to my other apps"
+ },
+ "rules-file": {
+  "vi": "mỗi lần mở lại phải dặn ai y chang, có chỗ ghi sẵn không",
+  "en": "i keep repeating the same instructions every new chat with the ai"
+ },
+ "plan-mode": {
+  "vi": "muốn ai trình bày cách làm trước, đừng sửa code vội",
+  "en": "stop the ai changing files before i agree to what it will do"
+ },
+ "subagent": {
+  "vi": "ai tự đẻ ra thêm trợ lý phụ đi làm việc riêng rồi báo lại",
+  "en": "it says it launched a helper to search while the main chat waits"
+ },
+ "hallucination": {
+  "vi": "ai bịa ra thông tin không có thật mà nói chắc nịch",
+  "en": "it invented a function that doesn't exist and sounded so sure"
+ },
+ "knowledge-cutoff": {
+  "vi": "sao hỏi chuyện mới xảy ra gần đây ai không biết gì",
+  "en": "the ai thinks the newest phone hasn't come out yet"
+ },
+ "rag": {
+  "vi": "muốn chatbot trả lời dựa trên tài liệu công ty mình",
+  "en": "make a bot that looks through my pdfs before answering"
+ },
+ "prompt-injection": {
+  "vi": "trang web giấu chữ sai khiến ai làm bậy sau lưng mình",
+  "en": "an email had secret text telling my assistant to send data away"
+ },
+ "seo": {
+  "vi": "làm sao để tìm trên google thì web mình lên đầu",
+  "en": "my competitor shows up above me on google, how to climb"
+ },
+ "indexing": {
+  "vi": "gõ tên web trên google mà không thấy ra luôn",
+  "en": "my site is a week old and google doesn't know it exists"
+ },
+ "meta-description": {
+  "vi": "dòng chữ nhỏ dưới tiêu đề trên google sửa ở đâu",
+  "en": "google shows random text under my page title in results"
+ },
+ "sitemap": {
+  "vi": "google search console bảo nộp file liệt kê các trang",
+  "en": "how do i hand search engines a list of all my pages"
+ },
+ "robots-txt": {
+  "vi": "không muốn bot google mò vào trang quản trị",
+  "en": "tell crawlers to stay out of my admin folder"
+ },
+ "redirect": {
+  "vi": "đổi địa chỉ trang rồi, link cũ bấm vào báo lỗi",
+  "en": "i moved to a new domain and old links should forward there"
+ },
+ "open-graph": {
+  "vi": "gửi link qua zalo không hiện ảnh xem trước",
+  "en": "pasting my link in facebook shows no picture or headline"
+ },
+ "favicon": {
+  "vi": "cái hình tí xíu trên tab trình duyệt đang là quả địa cầu",
+  "en": "the tiny logo next to the tab title is still the default"
+ },
+ "page-speed": {
+  "vi": "web load lâu quá, khách chờ không nổi bỏ đi",
+  "en": "my site takes forever to show up on mobile data"
+ },
+ "analytics": {
+  "vi": "muốn biết mỗi ngày bao nhiêu người vào, họ bấm gì",
+  "en": "how do i see how many people visit and where they click"
+ },
+ "conversion-rate": {
+  "vi": "trăm người vào xem mà được có hai người mua",
+  "en": "what percent of visitors actually sign up, is mine low"
+ },
+ "ab-test": {
+  "vi": "chia khách làm hai nhóm xem nút nào được bấm nhiều hơn",
+  "en": "half see the red headline, half blue, which one wins"
  }
 }

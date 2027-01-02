@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Analytics: Counting who visits | HowtoVibe</title>
+<meta name="description" content="A tool that records how many visits you get, where people came from, what they viewed and on what device.">
+<meta property="og:title" content="Analytics: Counting who visits">
+<meta property="og:description" content="A tool that records how many visits you get, where people came from, what they viewed and on what device.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/analytics/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/analytics/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/analytics/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/analytics/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-analytics{.bars{display:flex;align-items:flex-end;gap:8px;height:68px;border-bottom:1px solid var(--d-line)}.bg{width:20px;background:var(--d-key);border-radius:3px 3px 0 0;flex:none}.pill{height:20px}.h1,.g1{animation-delay:.15s}.h2,.g2{animation-delay:.3s}.h3{animation-delay:.45s}.h4{animation-delay:.6s}.bg{animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/analytics/">VI</a> <a lang="en" href="/en/analytics/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-tim-thay"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Getting found and measuring</a></p><h1 tabindex="-1">Analytics</h1><p>Counting who visits</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-analytics"><div class="abs panel col" style="left:14px;top:62px;width:96px;gap:6px"><i class="ln" style="width:50px;"></i><i class="ln" style="width:100%;"></i><i class="ln" style="width:80%;"></i><span class="pill" style="align-self:start"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span></div><span class="abs av guest g0" style="left:18px;top:150px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><span class="abs av guest g1" style="left:48px;top:150px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><span class="abs av guest g2" style="left:78px;top:150px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><div class="abs mute" style="left:118px;top:94px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="panel abs sel col" style="left:142px;top:30px;width:160px;height:144px;gap:6px"><b>Visits this week</b><div class="bars"><i class="bg t-show h0" style="height:24px"></i><i class="bg t-show h1" style="height:40px"></i><i class="bg t-show h2" style="height:32px"></i><i class="bg t-show h3" style="height:52px"></i><i class="bg t-show h4" style="height:68px"></i></div><span class="small mute">From search, chat...</span></div></div></div>
+<div class="pg-def"><p>A tool that records how many visits you get, where people came from, what they viewed and on what device.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>A small piece of measurement code on each page reports to a service whenever someone views it, and the service adds it all up. The numbers are approximate: people who block the code or decline cookies are not fully counted. Depending on where visitors live, the law may require you to tell them and ask consent before measuring.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Someone at the door with a clicker, noting which shelf each visitor stops at.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You want to know whether anyone uses it, where they come from and which pages get ignored.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Adding the code without checking consent and privacy rules, or letting your own visits mix into the figures.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/cookie/">Cookie</a></b>: A cookie is a bit of data stored on the visitor device. Analytics may use one to recognize a return visit.</p><p><b><a href="/en/conversion-rate/">Conversion rate</a></b>: Conversion rate is one figure drawn from it: the share of visitors who do what you want.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Analytics (counting who visits).
+What I want:
+- Privacy: ask consent before measuring where the law requires it, and say so in the policy
+- Measure: a few key actions such as orders and form sends
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://support.google.com/analytics/answer/12159447" target="_blank" rel="noopener">Google Analytics: How it works</a><a href="https://support.google.com/analytics/answer/6004245" target="_blank" rel="noopener">Google Analytics: Safeguarding your data</a></p></div></section>
+<nav class="pg-turn"><a href="/en/page-speed/"><small>← Previous</small>Page speed<span>How fast the page feels</span></a><a href="/en/conversion-rate/"><small>Next →</small>Conversion rate<span>Share of visitors who act</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

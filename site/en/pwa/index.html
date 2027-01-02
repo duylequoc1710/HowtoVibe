@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>PWA: Website installed like an app | HowtoVibe</title>
+<meta name="description" content="A website added to the home screen, with its own icon and its own window like an app, with no address bar.">
+<meta property="og:title" content="PWA: Website installed like an app">
+<meta property="og:description" content="A website added to the home screen, with its own icon and its own window like an app, with no address bar.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/pwa/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/pwa/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/pwa/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/pwa/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-pwa{.apps{display:grid;grid-template-columns:repeat(3,26px);gap:14px;justify-content:center;margin-top:8px}.app{width:26px;height:26px;border-radius:7px;background:var(--d-fill)}.own .app{display:grid;place-items:center;background:var(--d-key);color:var(--d-onkey)}.own-name{align-self:flex-end;margin-right:2px;font-weight:600}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/pwa/">VI</a> <a lang="en" href="/en/pwa/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-dien-thoai"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phone apps</a></p><h1 tabindex="-1">PWA</h1><p>Website installed like an app</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-pwa"><div class="abs panel col" style="left:10px;top:30px;width:150px;gap:7px"><div class="fld small"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>example.com</div><b>Bakery</b><i class="ln" style="width:90%;"></i><i class="ln" style="width:70%;"></i><span class="btn t-press">Add to home</span></div><div class="abs mute" style="left:168px;top:92px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="phone" style="left:188px"><div class="apps"><i class="app"></i><i class="app"></i><i class="app"></i><i class="app"></i><i class="app"></i><span class="own t-show" style="--s:.4"><i class="app sel"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.5 5.2 5.5.8-4 4 1 5.7-5-2.7-5 2.7 1-5.7-4-4 5.5-.8z"/></svg></i></span></div><span class="small own-name t-show">Bakery</span></div><i class="hand" style="left:146px;top:150px;"></i></div></div>
+<div class="pg-def"><p>A website added to the home screen, with its own icon and its own window like an app, with no address bar.</p></div></div>
+<section class="pg-part"><h2>What is really going on</h2><div><p>It is still a website, plus a file that declares its name, icon and how it opens (the web app manifest). Android browsers can usually offer to install it, while iPhone shows no prompt: people must open the Share menu and choose Add to Home Screen. On iPhone, push notifications also work only after that step.</p></div></section>
+<section class="pg-part"><h2>It is like</h2><div><p>Your favorite restaurant's number stuck on the fridge. One tap reaches them, and it is still the same restaurant.</p></div></section>
+<section class="pg-part"><h2>You run into it when</h2><div><p>You already have a website and want people to open it like an app, without building and submitting one to a store.</p></div></section>
+<section class="pg-part"><h2>Common mistake</h2><div><p>Testing only on Android and assuming iPhone shows an install button too. iPhone users see nothing and never add it unless the page tells them how.</p></div></section>
+<section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/native-app/">Native app</a></b>: A native app is written for one system and usually comes from a store.</p><p><b><a href="/en/responsive/">Responsive design</a></b>: Responsive only means the page fits the screen. Nothing is installed.</p><p><b><a href="/en/webview/">WebView</a></b>: A webview is a web page inside an app that is already installed.</p></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about PWA (website installed like an app).
+What I want:
+- Install help: show steps for iPhone and an install button for Android
+- When offline: show a no connection page
+Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://web.dev/learn/pwa/installation" target="_blank" rel="noopener">web.dev: Installation</a><a href="https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/" target="_blank" rel="noopener">WebKit: Web Push for Web Apps on iOS and iPadOS</a></p></div></section>
+<nav class="pg-turn"><a href="/en/native-app/"><small>← Previous</small>Native app<span>App built for one system</span></a><a href="/en/cross-platform/"><small>Next →</small>Cross-platform<span>One codebase for both phones</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -497,7 +497,7 @@ G({
         like: 'A leaking ceiling. The stain is in the living room, but you follow the pipe up to the roof to find the crack.',
         when: 'There is a fault and you know how to make it happen again.',
         trap: 'Letting an AI guess and patch over and over without finding the cause. Each guess adds a change, sometimes a new fault.',
-        say: ['find why it breaks', 'the AI keeps fixing but it still fails', 'no idea where the problem is', 'track down an error', 'figure out what is wrong', 'fixed it again and still broken', 'debug', 'troubleshoot'],
+        say: ['find why it breaks', 'the AI keeps fixing but it still fails', 'no idea where the problem is', 'track down an error', 'figure out what is wrong', 'fixed it again and still broken', 'debug', 'troubleshoot', 'investigate a bug', 'go through the code line by line'],
         not: { bug: 'The bug is the fault. Debugging is finding and removing it.', 'console-log': 'A console log is just one way to look inside while debugging.', 'automated-test': 'An automated test tells you something is wrong. Debugging finds out why.' },
         knobs: [['Approach', ['reproduce it, name the cause, then fix', 'only find and explain, change nothing yet']], ['Size of the fix', ['the smallest change at the cause', 'also fix other places with the same mistake']]],
       },

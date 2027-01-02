@@ -32,7 +32,7 @@ Gọi đúng tên thì AI hiểu đúng ý. HowtoVibe giúp bạn đi từ lời
 
 [![Trang so sánh Modal và Popover đặt cạnh nhau](docs/images/so-sanh.png)](https://howtovibe.vercel.app/#modal-vs-popover)
 
-## 215 mục trong 13 chủ đề
+## 275 mục trong 18 chủ đề
 | Chủ đề | Số mục | Ví dụ |
 |---|---|---|
 | Bố cục | 17 | Grid, Padding, Sticky |
@@ -45,9 +45,14 @@ Gọi đúng tên thì AI hiểu đúng ý. HowtoVibe giúp bạn đi từ lời
 | Thứ hiện lên | 12 | Modal, Tooltip, Toast |
 | Trạng thái | 14 | Hover, Disabled, Skeleton |
 | Chuyển động và cử chỉ | 18 | Fade, Easing, Swipe |
+| Ai cũng dùng được | 12 | Alt text, Screen reader, Touch target |
 | Luồng thường gặp | 14 | Onboarding, Checkout, Paywall |
+| Ứng dụng điện thoại | 12 | Push notification, Deep link, Safe area |
 | Phía sau màn hình | 24 | API, Database, Cache |
+| An toàn và dữ liệu | 12 | Backup, HTTPS, Leaked secret |
 | Cách làm ra sản phẩm | 27 | Commit, Deploy, Bug |
+| Làm việc với AI | 12 | AI agent, MCP, Hallucination |
+| Được tìm thấy và đo lường | 12 | SEO, Sitemap, Analytics |
 
 ## Miễn phí và riêng tư
 - Dùng miễn phí, không cần tài khoản, không quảng cáo.

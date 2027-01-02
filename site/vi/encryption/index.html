@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="term">
+<head>
+<meta charset="utf-8">
+<title>Encryption: Xáo dữ liệu, có khoá mới đọc | HowtoVibe</title>
+<meta name="description" content="Biến thông tin đọc được thành một chuỗi vô nghĩa. Ai có đúng khoá thì biến ngược lại được.">
+<meta property="og:title" content="Encryption: Xáo dữ liệu, có khoá mới đọc">
+<meta property="og:description" content="Biến thông tin đọc được thành một chuỗi vô nghĩa. Ai có đúng khoá thì biến ngược lại được.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/encryption/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/encryption/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/encryption/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/encryption/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}@media(min-width:861px){.pg-lead .pic{--z:1.5}}@media(min-width:1081px){.pg-lead .pic{--z:1.87}}@media(min-width:1216px){.pg-lead .pic{--z:2.26}}.d-encryption{.plain{width:120px;height:54px;display:flex;flex-direction:column;justify-content:center;gap:2px;white-space:nowrap}.mono{font-family:ui-monospace,monospace;letter-spacing:.5px}.keyb{display:flex;align-items:center;gap:7px;padding:8px 12px;white-space:nowrap}.w1{animation-delay:.5s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/encryption/">VI</a> <a lang="en" href="/en/encryption/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/#g-an-toan"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>An toàn và dữ liệu</a></p><h1 tabindex="-1">Encryption</h1><p>Xáo dữ liệu, có khoá mới đọc</p></div>
+<div class="pic" aria-hidden="true"><div class="d d-encryption"><div class="panel abs plain" style="left:16px;top:70px"><span class="small mute">Đọc được</span><b>Mã cửa 4821</b></div><div class="abs mute" style="left:146px;top:62px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="abs mute" style="left:146px;top:88px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs t-show" style="left:184px;top:70px"><div class="panel sel plain"><span class="small mute">Đã mã hoá</span><b class="mono">q7#Lx9!vR2</b></div></div><div class="abs panel keyb t-show w1" style="left:72px;top:140px"><span class="mute"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/></svg></span><span>Có khoá thì đọc lại được</span></div></div></div>
+<div class="pg-def"><p>Biến thông tin đọc được thành một chuỗi vô nghĩa. Ai có đúng khoá thì biến ngược lại được.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mã hoá khi truyền che dữ liệu trên đường đi, ví dụ HTTPS giữa điện thoại khách và máy chủ. Mã hoá khi lưu che dữ liệu nằm trong ổ đĩa hay database. Hai việc che hai nguy cơ khác nhau: ổ đĩa được mã hoá giúp khi ổ bị lấy trộm, nhưng không cản kẻ đã đăng nhập được vào hệ thống.</p></div></section>
+<section class="pg-part"><h2>Giống như</h2><div><p>Hộp có khoá. Người chở hộp không đọc được thư bên trong, nhưng ai cầm được chìa thì mở được.</p></div></section>
+<section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi lưu hoặc gửi thứ nhạy cảm. Tốt hơn nữa là đừng lưu thứ mình không cần.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Để khoá giải mã ngay cạnh dữ liệu hoặc viết thẳng trong mã. Lấy được một là lấy được cả hai, còn mất khoá thì chính bạn cũng không đọc lại được.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/password-hashing/">Password hashing</a></b>: Băm mật khẩu đi một chiều, không giải lại được. Mã hoá thì giải lại được bằng khoá.</p><p><b><a href="/vi/https/">HTTPS</a></b>: HTTPS là mã hoá trên đường truyền của web, một trường hợp của mã hoá.</p></div></section>
+<section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Việc này liên quan đến Encryption (xáo dữ liệu, có khoá mới đọc).
+Mong muốn:
+- Mã hoá gì: đường truyền bằng HTTPS và bật mã hoá khi lưu của dịch vụ
+- Khoá giải mã: cất trong kho bí mật của nơi chạy, tách khỏi dữ liệu
+Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.</output></div></section>
+<section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP: Cryptographic Storage</a><a href="https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security" target="_blank" rel="noopener">MDN: Transport Layer Security</a></p></div></section>
+<nav class="pg-turn"><a href="/vi/migration/"><small>← Mục trước</small>Database migration<span>Sổ ghi thay đổi database</span></a><a href="/vi/https/"><small>Mục tiếp theo →</small>HTTPS<span>Đường truyền web được khoá</span></a></nav></article></div>
+  <div id="pair" hidden></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

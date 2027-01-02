@@ -87,7 +87,7 @@ const ASK = {
     kitEnd: 'First check which interface kit this project already uses. If there is a different one, stop and ask me, and do not mix the two. Follow the official docs for the exact version. Show me one screen first, before doing the rest.' },
 };
 // Khái niệm hoặc sự cố thì không "thêm mới" được, nên câu yêu cầu mở đầu khác.
-const isConcept = t => ['layout-shift', 'overflow'].includes(t.id) || GROUPS.some(g => ['g-phia-sau', 'g-lam-san-pham'].includes(g.id) && g.terms.includes(t));
+const isConcept = t => ['layout-shift', 'overflow', 'accessibility', 'semantic-html', 'screen-reader', 'color-only', 'native-app', 'pwa', 'cross-platform', 'webview', 'app-review'].includes(t.id) || GROUPS.some(g => ['g-phia-sau', 'g-lam-san-pham', 'g-an-toan', 'g-voi-ai', 'g-tim-thay'].includes(g.id) && g.terms.includes(t));
 // Phong cách áp dụng cho cả màn hình, không phải một món để sửa hay thêm.
 const isStyle = t => GROUPS.some(g => g.id === 'g-phong-cach' && g.terms.includes(t));
 // Bộ dựng sẵn là lựa chọn cho cả dự án, chọn trước khi làm.

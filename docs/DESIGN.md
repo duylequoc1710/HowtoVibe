@@ -10,7 +10,7 @@
 ## Màn hình
 | Màn hình | Địa chỉ | Cách bày |
 |---|---|---|
-| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi 13 ô chủ đề, "sáu lớp" lấp phần còn lại của hàng cuối (13 chia 4, 3 hay 2 cột đều dư 1; đổi số chủ đề thì xem lại `.pg-rest`). Lối vào "Xem cả màn hình qua 10 phong cách" đứng trước các ô chủ đề, cho người đến để tham khảo thiết kế. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
+| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi 18 ô chủ đề, "sáu lớp" lấp phần còn lại của hàng cuối (18 chia 4 cột dư 2, chia 3 hay 2 cột thì vừa hết nên "sáu lớp" chiếm một hàng riêng; đổi số chủ đề thì xem lại `.pg-rest`). Lối vào "Xem cả màn hình qua 10 phong cách" đứng trước các ô chủ đề, cho người đến để tham khảo thiết kế. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Phong cách giao diện | `#g-phong-cach` | Một màn hình lớn đổi theo phong cách được chọn, sáu dạng mỗi dạng một ngành: bán hàng, quản lý (quán cà phê), giới thiệu sản phẩm (học ngoại ngữ), chat với AI, bài viết (tạp chí du lịch), ứng dụng cá nhân (sức khoẻ). Dừng ở sáu, nhiều hơn người xem bị ngợp. Hai hàng nút phải trông khác hẳn nhau: dạng màn hình là một thanh viền bo tròn có biểu tượng, tên phong cách là hàng chữ trơn. Thanh dạng nằm cạnh tên trang, dưới 1160px thành hàng riêng, trên điện thoại thành lưới 3 × 2 để thấy đủ sáu. Tên trang này nhỏ hơn trang khác (36px) để màn hình mẫu lên cao. Nhìn trước, đọc sau: lời dẫn và lưới 10 mục nằm bên dưới. Lý do: người tìm kiểu thiết kế cần thấy tổng thể, không cần tra chữ. Mỗi mục phong cách cũng có màn hình này, nên link của mục là link để gửi cho người khác |
@@ -44,7 +44,7 @@ Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
 - Lớp của trang mang tiền tố `pg-` vì hình minh hoạ dùng tên lớp ngắn; `check.mjs` chặn trùng.
 - Khung xám của hình nhỏ có thêm viền mảnh màu nền, nếu bỏ thì khung chìm mất trên nền tối của Modal, Drawer.
 - `id` trong trang không được trùng `id` của mục (đã gặp với `hero` và `tabs`), nếu không trình duyệt tự cuộn tới đó.
-- Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 215 mục phải chia đôi.
+- Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 275 mục phải chia đôi.
 - Hình thu nhỏ bằng `transform: scale`, không bằng `zoom`: Safari không vẽ chữ dưới `zoom` nhỏ hơn 9px, nên chữ trong hình nhỏ phình ra và bị cắt.
 - Sáu màn hình mẫu: HTML ở `site/screens.js`, mười bộ áo ở `site/screens.css`. Bố cục dùng chung, mỗi phong cách đổi biến `--x-*` và thêm vài nét riêng. Bento, Tối giản và Kính lỏng có bố cục riêng cho từng màn hình. Ảnh phong cảnh là SVG dùng năm màu `--v0` tới `--v4`, mỗi phong cách đặt lại. Luật riêng của một phong cách thắng luật `.narrow` cùng độ dài, nên sửa khổ máy tính xong phải xem lại khổ điện thoại. Thêm phong cách thì thêm một khối `.s-<id>`, chụp đủ các mẫu bằng `tools/screens.sh`, cả khổ máy tính và điện thoại. `drawLook` phải chạy sau khi trang đã hiện ra, vì cần đo bề rộng.
 - Hình của chủ đề Phong cách giao diện được dùng màu riêng, vì màu là một phần của phong cách. Ô đại diện ở trang chủ vẫn phải gần đơn sắc.

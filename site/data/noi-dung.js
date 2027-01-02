@@ -418,7 +418,7 @@ G({
         like: 'Stacks of coins side by side on a table. You know the tallest before counting.',
         when: 'Bars for comparing groups, a line for change over time.',
         trap: 'A bar chart whose axis does not start at 0. A difference of a few percent can look like double.',
-        say: ['bar graph', 'revenue graph', 'line going up and down by day', 'circle split into percentages', 'show my numbers visually', 'numbers appear when I hover a bar', 'graph'],
+        say: ['bar graph', 'revenue graph', 'line going up and down by day', 'circle split into percentages', 'show my numbers visually', 'numbers appear when I hover a bar', 'graph', 'pie chart of monthly sales', 'graph with bars'],
         not: { dashboard: 'A dashboard is a whole overview page that contains several charts.', table: 'A table gives exact numbers to look up. A chart shows the trend.', 'progress-bar': 'A progress bar only shows how much of one task is done.' },
         knobs: [['Type', ['bars for comparing', 'line for change over time', 'pie for a few parts of one total']], ['Number axis', ['starts at 0', 'zoomed to the data, for line charts only']], ['Exact values', ['shown on hover or tap', 'printed on every bar']]],
       },
