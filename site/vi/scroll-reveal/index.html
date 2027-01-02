@@ -42,13 +42,14 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/chuyen-dong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Chuyển động và cử chỉ</a></p><h1 tabindex="-1">Scroll reveal</h1><p>Cuộn tới đâu hiện tới đó</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-scroll-reveal"><div class="abs glassy"></div><div class="abs clip"><div class="roll"><div class="slot" style="top:6px"><div class="was"><div class="panel row "><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng đôi</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:70px"><div class="was"><div class="panel row "><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng gia đình</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:134px"><div class="now"><div class="panel row sel"><div class="img"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div><b>Phòng nhìn ra biển</b><i class="ln" style="width:80px;"></i></div></div></div></div><div class="slot" style="top:198px"><span class="mute small">Chưa tới, vẫn đang ẩn</span></div></div></div><i class="abs edge"></i><span class="abs small mute" style="left:238px;top:104px;width:76px">Mép dưới màn hình</span></div></div>
 <div class="pg-def"><p>Nội dung ẩn sẵn, khi bạn cuộn tới gần thì nó mới hiện dần hoặc trồi lên.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Trang canh xem một phần đã lọt vào khung nhìn chưa, vừa lọt vào thì cho chạy hiệu ứng. Chỗ của phần đó vẫn được chừa sẵn, chỉ là nó đang trong suốt.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Trang canh xem một phần đã lọt vào viewport chưa, vừa lọt vào thì cho chạy hiệu ứng. Chỗ của phần đó vẫn được chừa sẵn, chỉ là nó đang trong suốt.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Đèn hành lang cảm ứng: bạn bước tới đoạn nào thì đoạn đó sáng.</p></div></section>
 <section class="pg-part"><h2>Dùng khi</h2><div><p>Trang giới thiệu dài, muốn dẫn người xem qua từng ý.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Giấu hết nội dung rồi chờ hiệu ứng. Nếu đoạn code đó lỗi thì trang trắng trơn, còn người cuộn nhanh thì phải chờ từng khối. Người đã bật giảm chuyển động nên thấy nội dung ngay.</p></div></section>
@@ -80,6 +81,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

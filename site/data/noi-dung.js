@@ -177,12 +177,12 @@ G({
       vi: {
         title: 'Ảnh thu nhỏ xem trước',
         def: 'Bản nhỏ của một ảnh, video hay tài liệu, để bạn biết bên trong có gì trước khi mở.',
-        root: 'Làm đúng thì đó là một tệp riêng, nhẹ hơn hẳn, được tạo ra từ ảnh gốc. Trang chỉ tải bản nhẹ cho cả danh sách, ai bấm vào mới tải bản lớn.',
+        root: 'Làm đúng thì đó là một file riêng, nhẹ hơn hẳn, được tạo ra từ ảnh gốc. Trang chỉ tải bản nhẹ cho cả danh sách, ai bấm vào mới tải bản lớn.',
         like: 'Bìa đĩa phim ngoài tiệm: nhìn bìa để chọn, về nhà mới xem cả phim.',
-        when: 'Danh sách video, thư viện ảnh, danh sách tệp, ảnh trong bảng sản phẩm.',
-        trap: 'Lấy ảnh gốc nặng rồi ép hiển thị nhỏ. Nhìn thì nhỏ nhưng máy vẫn tải đủ cả tệp, trang chậm và tốn dữ liệu di động.',
+        when: 'Danh sách video, thư viện ảnh, danh sách file, ảnh trong bảng sản phẩm.',
+        trap: 'Lấy ảnh gốc nặng rồi ép hiển thị nhỏ. Nhìn thì nhỏ nhưng máy vẫn tải đủ cả file, trang chậm và tốn dữ liệu di động.',
         say: ['ảnh nhỏ xem trước', 'ảnh bìa video', 'hình thu nhỏ', 'ảnh nhỏ cạnh tên tệp', 'ảnh trong danh sách bị méo', 'trang nhiều ảnh tải chậm', 'preview image'],
-        not: { avatar: 'Avatar đại diện cho người hay tài khoản, không phải bản xem trước.', lightbox: 'Lightbox là khung xem ảnh lớn, mở ra sau khi bấm thumbnail.', icon: 'Icon dùng chung cho mọi tệp cùng loại. Thumbnail cho thấy nội dung thật của từng tệp.' },
+        not: { avatar: 'Avatar đại diện cho người hay tài khoản, không phải bản xem trước.', lightbox: 'Lightbox là khung xem ảnh lớn, mở ra sau khi bấm thumbnail.', icon: 'Icon dùng chung cho mọi file cùng loại. Thumbnail cho thấy nội dung thật của từng file.' },
         knobs: [['Tỉ lệ khung', ['vuông 1:1', 'ngang 16:9']], ['Ảnh khác tỉ lệ', ['cắt bớt cho đầy khung, không bóp méo', 'giữ nguyên cả ảnh, chừa viền trống']], ['Khi bấm', ['mở ảnh lớn', 'vào trang chi tiết']]],
       },
       en: {
@@ -240,7 +240,7 @@ G({
         trap: 'Ảnh hoặc video phủ kín cả màn hình đầu. Nhiều người tưởng trang chỉ có vậy nên không cuộn xuống.',
         say: ['phần đầu trang có chữ to', 'ảnh lớn đầu trang chủ', 'khối đầu tiên khi mở web', 'banner to có nút bấm', 'câu giới thiệu to ở trên cùng', 'hero banner', 'ảnh che hết màn hình đầu'],
         not: { banner: 'Banner thông báo là dải mỏng báo tin. Hero là phần giới thiệu lớn của trang.', 'above-the-fold': 'Above the fold là vùng nhìn thấy khi chưa cuộn. Hero là khối nội dung thường nằm ở đó.', navbar: 'Navbar là thanh menu nằm phía trên hero.' },
-        knobs: [['Bố cục', ['chữ bên trái, ảnh bên phải', 'chữ ở giữa, không ảnh', 'chữ đè lên ảnh nền, có lớp phủ cho dễ đọc']], ['Chiều cao', ['để lộ một phần khối tiếp theo', 'cao hết màn hình, có dấu hiệu cuộn xuống']], ['Nút', ['một nút chính', 'một nút chính và một liên kết phụ']]],
+        knobs: [['Bố cục', ['chữ bên trái, ảnh bên phải', 'chữ ở giữa, không ảnh', 'chữ đè lên ảnh nền, có overlay cho dễ đọc']], ['Chiều cao', ['để lộ một phần khối tiếp theo', 'cao hết màn hình, có dấu hiệu cuộn xuống']], ['Nút', ['một nút chính', 'một nút chính và một link phụ']]],
       },
       en: {
         title: 'Big opening block',
@@ -262,7 +262,7 @@ G({
       vi: {
         title: 'Nút kêu gọi hành động',
         def: 'Nút nổi bật nhất trang, nói rõ việc trang muốn bạn làm: Đặt bàn, Mua ngay, Dùng thử.',
-        root: 'Người xem không đọc hết, họ liếc tìm bước tiếp theo. Khi chỉ một nút được tô đậm, mắt đến đó trước. Tên gọi nói về mục đích của nút, còn về mặt kỹ thuật nó vẫn là một nút hoặc liên kết bình thường.',
+        root: 'Người xem không đọc hết, họ liếc tìm bước tiếp theo. Khi chỉ một nút được tô đậm, mắt đến đó trước. Tên gọi nói về mục đích của nút, còn về mặt kỹ thuật nó vẫn là một nút hoặc link bình thường.',
         like: 'Trong quán đông, chỉ quầy "Gọi món tại đây" bật đèn sáng, ai vào cũng biết đi đâu trước.',
         when: 'Mỗi trang hoặc mỗi khu vực có một việc quan trọng nhất cần người xem làm.',
         trap: 'Ba nút cùng đậm như nhau, hoặc chữ chung chung như "Bắt đầu". Người xem không biết bấm vào sẽ ra gì nên bỏ qua hoặc bấm nhầm.',
@@ -318,7 +318,7 @@ G({
       vi: {
         title: 'Dòng thời gian',
         def: 'Các sự kiện nối nhau bằng một đường dọc, mỗi điểm ghi việc gì đã xảy ra và lúc nào.',
-        root: 'Mỗi lần có việc xảy ra, hệ thống ghi thêm một dòng nhật ký kèm giờ và người làm. Timeline chỉ bày các dòng đó theo thứ tự thời gian, nên muốn có nó thì phải ghi lại ngay từ đầu.',
+        root: 'Mỗi lần có việc xảy ra, hệ thống ghi thêm một dòng log kèm giờ và người làm. Timeline chỉ bày các dòng đó theo thứ tự thời gian, nên muốn có nó thì phải ghi lại ngay từ đầu.',
         like: 'Sổ theo dõi ở phòng bệnh: mấy giờ, ai làm gì, ghi nối tiếp nhau.',
         when: 'Theo dõi đơn hàng, lịch sử chỉnh sửa, quá trình xử lý hồ sơ.',
         trap: 'Chỉ ghi "Đã cập nhật" mà thiếu giờ, thiếu người làm. Khi có chuyện thì không tra ra được gì.',
@@ -376,7 +376,7 @@ G({
         def: 'Danh sách thụt vào theo từng cấp, có mũi tên nhỏ để mở ra hoặc gập lại, như cây thư mục trong máy tính.',
         root: 'Mỗi mục có thể chứa các mục con, mục con lại chứa mục con nữa, sâu bao nhiêu tuỳ dữ liệu. Độ thụt vào cho biết cái gì nằm trong cái gì, còn gập lại giúp cây dài vừa một màn hình.',
         like: 'Mục lục sách có phần, chương, rồi tới bài: mỗi cấp lùi vào thêm một chút.',
-        when: 'Thư mục và tệp, danh mục hàng nhiều cấp, sơ đồ phòng ban.',
+        when: 'Thư mục và file, danh mục hàng nhiều cấp, sơ đồ phòng ban.',
         trap: 'Dùng cho dữ liệu chỉ có một cấp. Người xem phải bấm mở từng cái trong khi một danh sách thường là đủ.',
         say: ['cây thư mục', 'mũi tên bấm để mở ra', 'danh sách thụt vào', 'mục con nằm trong mục cha', 'danh mục nhiều cấp', 'giống thanh thư mục bên trái', 'folder tree'],
         not: { accordion: 'Accordion chỉ mở một tầng để đọc nội dung. Tree view lồng nhiều tầng.', 'side-nav': 'Side nav là menu chính của ứng dụng, thường nông và ít mục.', breadcrumb: 'Breadcrumb chỉ hiện đường dẫn tới chỗ bạn đang đứng, không hiện cả cây.' },

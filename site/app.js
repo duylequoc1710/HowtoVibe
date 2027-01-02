@@ -58,11 +58,11 @@ const ROOT = location.protocol.startsWith('http') && !window.claude && document.
 // Cặp có trang riêng luôn xếp theo thứ tự trong từ điển, để mỗi cặp chỉ có một địa chỉ.
 const pair = id => { const [a, b] = id.split(VS).map(x => byId[x]); return !a || !b || a === b ? null : isTwin(a, b) && all.indexOf(a) > all.indexOf(b) ? [b, a] : [a, b]; };
 const signOf = id => signs().find(s => s.id === id);
-const pageOf = id => { const s = signOf(id); if (s) return signSlug(s, LANG); if (id === SIGNS_PAGE) return SIGNS_SLUG[LANG]; const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
+const pageOf = id => { const s = id === START.id ? START : signOf(id); if (s) return signSlug(s, LANG); if (id === SIGNS_PAGE) return SIGNS_SLUG[LANG]; const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
 const addr = id => !ROOT ? `#${id || HOME}` : pageOf(id) ? `${ROOT}${LANG}/${pageOf(id)}/` : id ? `${ROOT}#${id}` : `${ROOT}${LANG}/`;
-const viewOf = id => byId[id] ? 'term' : signOf(id) ? 'sign' : id === SIGNS_PAGE ? 'signs' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
+const viewOf = id => byId[id] ? 'term' : signOf(id) ? 'sign' : id === SIGNS_PAGE ? 'signs' : id === START.id ? 'begin' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
 const inPath = () => ROOT && location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length).split('/') : [];
-const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : Object.values(SIGNS_SLUG).includes(own) ? SIGNS_PAGE : signs().find(s => LANGS.some(x => signSlug(s, x) === own))?.id || GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
+const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : Object.values(SIGNS_SLUG).includes(own) ? SIGNS_PAGE : [START, ...signs()].find(s => LANGS.some(x => signSlug(s, x) === own))?.id || GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
 
 document.head.append(Object.assign(document.createElement('style'), { textContent: all.map(t => (t.css ? `.d-${t.id}{${t.css}}` : '') + (t.frames || '')).join('\n') }));
 const fit = new ResizeObserver(list => { for (const e of list) { const w = e.contentRect.width; if (e.target.classList.contains('sx')) { const narrow = w < 600 && !e.target.closest('.pic'); e.target.classList.toggle('narrow', narrow); e.target.style.setProperty('--z', w / (narrow ? 390 : 1040)); continue; } e.target.style.setProperty('--z', e.target.classList.contains('fit') ? Math.min(w / (w <= 600 ? 380 : 760), 1.35) : w / 320); } });
@@ -89,7 +89,9 @@ const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 
 const LENS = 'sau-lop', SIGNS_PAGE = 'trieu-chung';
 // Hình chung cho mọi triệu chứng: một màn hình có chỗ không ổn.
 const broken = `<div class="pic" aria-hidden="true"><svg viewBox="0 0 320 200" fill="none" stroke="var(--edge)" stroke-width="3" stroke-linecap="round"><rect x="70" y="38" width="180" height="124" rx="10" fill="var(--bg)"/><path d="M70 64h180M84 51h.01M95 51h.01M106 51h.01"/><path d="M160 88v28M160 134h.01" stroke="var(--ink)" stroke-width="7"/></svg></div>`;
-const row = (t, title, text, to = t.id, more = '') => `<a class="pg-row pg-mini" href="${addr(to)}">${isSign(t) ? broken : pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p>${more && `<p class="pg-more">${more} →</p>`}</div></a>`;
+// Hình của trang Mới bắt đầu: năm chặng trên một con đường.
+const trail = `<div class="pic" aria-hidden="true"><svg viewBox="0 0 320 200" fill="var(--bg)" stroke="var(--edge)" stroke-width="3"><path d="M52 148 106 124 160 100 214 76 268 52"/>${[0, 1, 2, 3, 4].map(n => `<circle cx="${52 + n * 54}" cy="${148 - n * 24}" r="11"${n ? '' : ' fill="var(--ink)" stroke="var(--ink)"'}/>`).join('')}</svg></div>`;
+const row = (t, title, text, to = t.id, more = '') => `<a class="pg-row pg-mini" href="${addr(to)}">${t === START ? trail : isSign(t) ? broken : pic(t)}<div><h3>${t.name}</h3>${title ? `<p class="pg-ink">${title}</p>` : ''}<p>${text}</p>${more && `<p class="pg-more">${more} →</p>`}</div></a>`;
 const part = (title, body, id = '') => `<section class="pg-part"${id && ` id="${id}"`}><h2>${title}</h2><div>${body}</div></section>`;
 const STYLES = 'g-phong-cach';
 const sheets = `<svg viewBox="0 0 320 200" fill="var(--d-bg)" stroke="var(--d-mute)" stroke-width="1.5" stroke-linejoin="round">${[5, 4, 3, 2, 1, 0].map(n => `<path d="m160 ${24 + n * 19} 84 28-84 28-84-28z"${n ? '' : ' fill="var(--d-key)" stroke="var(--d-key)"'}/>`).join('')}</svg>`;
@@ -101,7 +103,8 @@ const live = (e, n) => {
   <div>${step(1)}<a href="${addr(t.id)}">${pic(t)}<h3>${t.name}</h3><p>${t[LANG].title}</p></a></div>
   <div>${step(2)}<p class="pg-say"><span>${buildRequest(t, { where, now, picks: firstPicks(t) })}</span></p></div></div>`;
 };
-const homeHtml = () => `<section id="live">${u('tries').map(live).join('')}</section>
+const homeHtml = () => `<p class="pg-begin"><a href="${addr(START.id)}"><b>${START.name}</b> <span>${START[LANG].lead}</span> →</a></p>
+  <section id="live">${u('tries').map(live).join('')}</section>
   <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>
   <a class="pg-row pg-peel pg-mini" href="${addr(SIGNS_PAGE)}">${broken}<div><h3>${u('signs')}</h3><p>${u('signsNote')}</p></div></a>
   <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
@@ -109,6 +112,10 @@ const homeHtml = () => `<section id="live">${u('tries').map(live).join('')}</sec
 // Trang theo triệu chứng: việc cần làm ngay, cách tự xem, nguyên nhân hay gặp, câu cho AI.
 const signsHtml = () => `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p><h1 tabindex="-1">${u('signs')}</h1><p class="pg-note">${u('signsNote')}</p>
   <div class="pg-signs">${signs().map(s => `<a href="${addr(s.id)}"><h2>${s.name}</h2><p>${s[LANG].def}</p></a>`).join('')}</div>`;
+// Trang cho người mới: chọn công cụ, rồi năm chặng ghép từ mục có sẵn.
+const startHtml = () => { const tr = START[LANG]; return `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p><div class="pg-head"><h1 tabindex="-1">${tr.name}</h1><p>${tr.def}</p></div>
+  ${part(tr.tool, `<div class="pg-tool">${tr.pick.map(x => `<p>${x}</p>`).join('')}<ol class="pg-steps">${tr.asks.map(x => `<li>${x}</li>`).join('')}</ol><p>${tr.end}</p></div><p class="pg-srcs">${START.src.map(([n, url]) => `<a href="${url}" target="_blank" rel="noopener">${n}</a>`).join('')}</p>`)}
+  ${tr.steps.map(([name, note], i) => part(`${i + 1}. ${name}`, `<p>${note}</p>${START.path[i].map(id => row(byId[id], '', byId[id][LANG].def)).join('')}${i === 2 ? `<a class="pg-open" href="${addr(SIGNS_PAGE)}">${u('signs')}</a>` : ''}`)).join('')}`; };
 const signHtml = s => { const tr = s[LANG]; return `<article><div class="pg-head"><p class="pg-crumb"><a href="${addr(SIGNS_PAGE)}">${ic('back', 16)}${u('signs')}</a></p><h1 tabindex="-1">${s.name}</h1><p>${tr.def}</p><button class="pg-key" id="jump">${u('huntJump')}</button></div>
   ${tr.now ? part(u('first'), `<p><b>${tr.now}</b></p>`) : ''}
   ${part(u('look'), `<ol class="pg-steps">${tr.look.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`)}
@@ -185,7 +192,7 @@ $('layers').addEventListener('click', e => {
 });
 setInterval(() => { if (touring && !calm.matches && !root.classList.contains('still') && !$('layers').hidden) point(spot + 1); }, 2200);
 
-const show = view => { for (const v of ['home', 'results', 'topic', 'signs', 'sign', 'layers', 'term', 'pair']) $(v).hidden = v !== view; $('intro').hidden = view !== 'home'; root.dataset.view = view; refit(); };
+const show = view => { for (const v of ['home', 'results', 'topic', 'begin', 'signs', 'sign', 'layers', 'term', 'pair']) $(v).hidden = v !== view; $('intro').hidden = view !== 'home'; root.dataset.view = view; refit(); };
 const tries = () => `<div class="pg-tries"><span>${u('eg')}</span>${u('tries').map(e => `<button data-try>${e}</button>`).join('')}</div>`;
 document.addEventListener('click', e => { const b = e.target.closest('[data-try]'); if (b) { $('q').value = b.textContent; seek(); $('q').focus(); } });
 function seek() {
@@ -255,7 +262,7 @@ for (const v of ['term', 'sign']) $(v).addEventListener('click', async e => {
 });
 
 // Vào sâu thì lên đầu trang; quay ra thì về đúng chỗ vừa rời.
-const DEPTH = { home: 0, topic: 1, signs: 1, layers: 1, term: 2, sign: 2, pair: 3 };
+const DEPTH = { home: 0, topic: 1, begin: 1, signs: 1, layers: 1, term: 2, sign: 2, pair: 3 };
 let from = '';
 function route() {
   const id = here(), g = GROUPS.find(x => x.id === id), [a, b] = pair(id) || [], was = at;
@@ -270,13 +277,14 @@ function route() {
     $(at === 'term' ? 'sign' : 'term').innerHTML = ''; // hai trang dùng chung tên ô nhập
     if (at === 'term') renderTerm(); else { $('sign').innerHTML = signHtml(signOf(id)); $('now').value = state.now; sync(); }
   }
+  if (at === 'begin') $('begin').innerHTML = startHtml();
   if (at === 'signs') $('signs').innerHTML = signsHtml();
   if (at === 'topic') renderTopic(g);
   if (at === 'pair') renderPair(a, b);
   state.q = $('q').value = ''; show(at);
   if (at === 'layers') setLayer(layer);
   if ($(at).querySelector('.pg-see')) drawLook(); // cần trang đã hiện ra để đo bề rộng
-  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'signs' ? `${u('signs')} | HowtoVibe` : at === 'sign' ? `${signOf(id).name} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : `${u('title')} | HowtoVibe`;
+  document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'begin' ? `${START.name} ${START[LANG].lead} | HowtoVibe` : at === 'signs' ? `${u('signs')} | HowtoVibe` : at === 'sign' ? `${signOf(id).name} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : `${u('title')} | HowtoVibe`;
   if (was) $(at).querySelector('h1')?.focus({ preventScroll: true });
   scrollTo(0, was && DEPTH[at] < DEPTH[was] ? scrolled[from] || 0 : 0);
 }

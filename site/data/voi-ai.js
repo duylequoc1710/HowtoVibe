@@ -1,20 +1,20 @@
 G({
   id: 'g-voi-ai',
-  vi: { name: 'Làm việc với AI', note: 'Bạn nhờ AI viết phần mềm, rồi gặp những từ như agent, MCP, ảo giác mà không rõ chúng làm gì. Nhóm này giải thích AI đang làm gì phía sau, vì sao đôi khi nó sai, và bạn giữ tay lái ở đâu.' },
+  vi: { name: 'Làm việc với AI', note: 'Bạn nhờ AI viết phần mềm, rồi gặp những từ như agent, MCP, hallucination mà không rõ chúng làm gì. Nhóm này giải thích AI đang làm gì phía sau, vì sao đôi khi nó sai, và bạn giữ tay lái ở đâu.' },
   en: { slug: 'working-with-ai', name: 'Working with AI', note: 'You ask an AI to build software, then meet words like agent, MCP and hallucination without knowing what they do. These entries explain what the AI is doing, why it is sometimes wrong, and where you stay in control.' },
   terms: [
     {
       id: 'vibe-coding', name: 'Vibe coding',
       vi: {
         title: 'Làm phần mềm bằng lời tả',
-        def: 'Bạn tả điều mình muốn bằng lời thường, AI viết mã, bạn nhìn kết quả chạy rồi nhờ sửa tiếp, hầu như không đọc mã.',
-        root: 'Mã được AI tạo ra từ lời tả, còn bạn đánh giá bằng cách dùng thử. Nhờ vậy người không biết lập trình cũng làm được bản chạy thử rất nhanh. Cái khó là lỗi ẩn, bảo mật và việc sửa về sau: những thứ đó thường không lộ ra khi bấm thử, nên sản phẩm thật cần được kiểm tra lại. Cũng có người dùng từ này rộng hơn, cho cả cách làm có người đọc và rà lại mã.',
+        def: 'Bạn tả điều mình muốn bằng lời thường, AI viết code, bạn nhìn kết quả chạy rồi nhờ sửa tiếp, hầu như không đọc code.',
+        root: 'Code được AI tạo ra từ lời tả, còn bạn đánh giá bằng cách dùng thử. Nhờ vậy người không biết lập trình cũng làm được bản chạy thử rất nhanh. Cái khó là lỗi ẩn, bảo mật và việc sửa về sau: những thứ đó thường không lộ ra khi bấm thử, nên sản phẩm thật cần được kiểm tra lại. Cũng có người dùng từ này rộng hơn, cho cả cách làm có người đọc và rà lại code.',
         like: 'Thuê thợ đóng tủ theo lời tả rồi chỉ mở thử cánh. Tủ dùng được ngay, nhưng bạn không biết bên trong bắt vít có chắc không.',
         when: 'Hợp để thử ý tưởng, làm công cụ dùng riêng, dựng bản mẫu cho khách xem.',
         trap: 'Đem nguyên bản thử lên cho khách thật dùng. Bấm thử thấy ổn nhưng dữ liệu của khách có thể bị người khác xem được.',
         say: ['code bằng cách nói chuyện với ai', 'không biết lập trình mà vẫn làm app', 'tả ý tưởng cho ai viết', 'chỉ nhìn kết quả không đọc code', 'nhờ ai làm web', 'vibe code', 'lập trình kiểu cảm giác'],
         not: { prompt: 'Prompt là một lời yêu cầu. Vibe coding là cả cách làm: yêu cầu, xem kết quả, yêu cầu tiếp.', 'ai-agent': 'AI agent là công cụ tự làm nhiều bước. Vibe coding là cách bạn dùng công cụ như vậy.', mvp: 'MVP là bản sản phẩm nhỏ nhất để thử. Vibe coding là một cách để làm ra nó.' },
-        knobs: [['Mục đích', ['bản thử để xem ý tưởng, dữ liệu giả', 'sản phẩm cho người thật dùng, cần kiểm tra bảo mật trước khi đưa lên']], ['Mức kiểm tra', ['giải thích bằng lời thường những gì vừa đổi', 'viết thêm bài kiểm tra tự động cho phần quan trọng']]],
+        knobs: [['Mục đích', ['bản thử để xem ý tưởng, dữ liệu giả', 'sản phẩm cho người thật dùng, cần kiểm tra bảo mật trước khi đưa lên']], ['Mức kiểm tra', ['giải thích bằng lời thường những gì vừa đổi', 'viết thêm automated test cho phần quan trọng']]],
       },
       en: {
         title: 'Building software by describing it',
@@ -31,7 +31,7 @@ G({
       demo: () => `<div class="abs sel vloop" style="left:14px;top:14px"></div><div class="abs vsay" style="left:24px;top:56px"><span class="t-type" style="--w:127px">${_('Thêm nút đặt lịch', 'Add a booking button')}</span></div>`
         + `<div class="abs mute t-show" style="left:168px;top:64px;--dx:-8px">${ic('arrow', 18)}</div>`
         + `<div class="abs panel col vapp" style="left:192px;top:22px"><b>${_('Tiệm tóc', 'Hair salon')}</b><div class="img" style="height:32px">${ic('image', 16)}</div><span class="btn t-show vb">${_('Đặt lịch', 'Book')}</span></div>`
-        + `<div class="abs vshut" style="left:14px;top:150px">${ic('file', 13)}<b>${_('Mã', 'Code')}</b>${ln(60)}${ln(40)}<span class="small mute">${_('Chưa ai đọc', 'Nobody reads it')}</span></div>`,
+        + `<div class="abs vshut" style="left:14px;top:150px">${ic('file', 13)}<b>${_('Code', 'Code')}</b>${ln(60)}${ln(40)}<span class="small mute">${_('Chưa ai đọc', 'Nobody reads it')}</span></div>`,
       css: `.vloop{width:292px;height:118px}.vsay{width:140px;height:34px;padding:0 6px;font-size:11.5px;display:flex;align-items:center;background:var(--d-fill);border-radius:10px 10px 10px 3px}.vapp{width:106px;height:102px;padding:9px;gap:7px}.vshut{width:292px;height:34px;padding:0 10px;display:flex;align-items:center;gap:8px;font-size:11px;border:1px dashed var(--d-line);border-radius:8px}.vshut .small{margin-left:auto;white-space:nowrap}.vb{animation-delay:.5s;animation-fill-mode:backwards}`,
     },
     {
@@ -75,7 +75,7 @@ G({
         trap: 'Giao mục tiêu mơ hồ rồi bỏ đi. Nó vẫn làm, theo cách nó tự hiểu, và có thể sửa cả những chỗ bạn không muốn đụng.',
         say: ['ai tự làm từ đầu đến cuối', 'ai tự sửa file rồi chạy thử', 'giao việc rồi để nó tự làm', 'ai làm mãi không dừng', 'trợ lý ai tự thao tác', 'agentic', 'tác nhân ai'],
         not: { 'ai-model': 'Model là bộ não trả lời. Agent là bộ não đó có thêm công cụ và được chạy lặp lại.', subagent: 'Subagent là agent phụ được agent chính giao một phần việc.', 'cron-job': 'Cron job chạy đúng một việc định sẵn theo giờ, không tự chọn bước.' },
-        knobs: [['Quyền tự làm', ['hỏi tôi trước khi xoá, gửi đi hoặc tốn tiền', 'tự làm trong thư mục dự án, xong mới báo', 'chỉ đề xuất, tôi bấm duyệt từng bước']], ['Điểm dừng', ['xong khi bài kiểm tra chạy đạt', 'thử hai cách không được thì dừng và báo tôi']]],
+        knobs: [['Quyền tự làm', ['hỏi tôi trước khi xoá, gửi đi hoặc tốn tiền', 'tự làm trong thư mục dự án, xong mới báo', 'chỉ đề xuất, tôi bấm duyệt từng bước']], ['Điểm dừng', ['xong khi test chạy đạt', 'thử hai cách không được thì dừng và báo tôi']]],
       },
       en: {
         title: 'AI that takes many steps',
@@ -102,7 +102,7 @@ G({
       vi: {
         title: 'AI nhờ chương trình làm hộ',
         def: 'Giữa câu trả lời, AI đưa ra một yêu cầu như "tra tồn kho áo len", chương trình chạy việc đó và đưa kết quả lại cho nó.',
-        root: 'Bản thân model chỉ tạo ra chữ. Bạn hoặc công cụ khai trước những việc được phép nhờ, model trả về tên việc kèm dữ liệu cần dùng, chương trình mới thật sự chạy rồi gửi kết quả vào cuộc trò chuyện. Có việc chạy ở máy chủ của nhà cung cấp AI, có việc chạy ở ứng dụng của bạn, nên quyền hạn nằm ở chỗ chương trình.',
+        root: 'Bản thân model chỉ tạo ra chữ. Bạn hoặc công cụ khai trước những việc được phép nhờ, model trả về tên việc kèm dữ liệu cần dùng, chương trình mới thật sự chạy rồi gửi kết quả vào cuộc trò chuyện. Có việc chạy ở server của nhà cung cấp AI, có việc chạy ở ứng dụng của bạn, nên quyền hạn nằm ở chỗ chương trình.',
         like: 'Quản lý ngồi văn phòng viết phiếu "kiểm kho giúp", thủ kho đi kiểm rồi báo số.',
         when: 'Khi muốn chatbot trả lời bằng số liệu thật, đặt lịch, gửi thư hay tìm trên web.',
         trap: 'Tin rằng AI "đã làm" chỉ vì nó nói vậy. Xem lại công cụ có thật sự được gọi và trả về thành công không.',
@@ -132,13 +132,13 @@ G({
       id: 'mcp', name: 'MCP (Model Context Protocol)',
       vi: {
         title: 'Ổ cắm chung cho công cụ AI',
-        def: 'Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, cơ sở dữ liệu.',
+        def: 'Một chuẩn mở để ứng dụng AI nối vào dữ liệu và công cụ bên ngoài, như lịch, file, database.',
         root: 'Không có chuẩn thì mỗi ứng dụng AI phải viết riêng cách nối với từng dịch vụ. Với MCP, bên cung cấp công cụ làm một "MCP server" theo chuẩn, các ứng dụng AI hỗ trợ MCP có thể dùng lại. Server là một chương trình thật, có thể đọc dữ liệu và chạy lệnh, nên chỉ cài thứ bạn tin.',
         like: 'Cổng USB-C: một kiểu cắm cho nhiều thiết bị, khỏi mỗi máy một loại dây.',
         when: 'Khi muốn AI đọc thẳng dữ liệu hay thao tác trong công cụ bạn đang dùng.',
         trap: 'Cài MCP server lạ thấy trên mạng cho nhanh. Server chạy trên máy bạn mà không bị giới hạn riêng thì có thể có quyền ngang với ứng dụng AI đang mở nó: đọc file, chạy lệnh.',
         say: ['kết nối ai với lịch và file', 'cho ai đọc database của tôi', 'cắm công cụ vào claude', 'cài thêm khả năng cho ai', 'connector cho chatbot', 'mcp server là gì', 'plugin cho ai'],
-        not: { api: 'API là cửa riêng của từng dịch vụ. MCP là cách chung để ứng dụng AI tìm và dùng những cửa đó.', 'tool-use': 'Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào.', dependency: 'Dependency là mã người khác viết nằm trong sản phẩm của bạn. MCP server là thứ nối vào công cụ AI.' },
+        not: { api: 'API là cửa riêng của từng dịch vụ. MCP là cách chung để ứng dụng AI tìm và dùng những cửa đó.', 'tool-use': 'Tool use là việc AI nhờ làm. MCP là một đường để đưa công cụ vào.', dependency: 'Dependency là code người khác viết nằm trong sản phẩm của bạn. MCP server là thứ nối vào công cụ AI.' },
         knobs: [['Quyền', ['chỉ đọc, đúng phần dữ liệu cần', 'được ghi, hỏi tôi trước mỗi lần']], ['Nguồn server', ['chỉ bản chính thức của dịch vụ đó', 'của bên thứ ba, sau khi đã xem kỹ nó chạy lệnh gì']]],
       },
       en: {
@@ -193,7 +193,7 @@ G({
       vi: {
         title: 'Xem kế hoạch trước khi sửa',
         def: 'Chế độ trong đó AI đọc dự án rồi viết ra định làm gì, bạn duyệt xong nó mới bắt tay sửa.',
-        root: 'Sửa một kế hoạch sai rẻ hơn nhiều so với gỡ một đống mã sai. Ở chế độ này công cụ thường chặn việc sửa file và để AI tìm hiểu, đề xuất. Mức chặn tuỳ công cụ và cài đặt, có trường hợp AI vẫn chạy được lệnh làm đổi file, nên đừng coi đây là lớp bảo vệ chắc chắn.',
+        root: 'Sửa một kế hoạch sai rẻ hơn nhiều so với gỡ một đống code sai. Ở chế độ này công cụ thường chặn việc sửa file và để AI tìm hiểu, đề xuất. Mức chặn tuỳ công cụ và cài đặt, có trường hợp AI vẫn chạy được lệnh làm đổi file, nên đừng coi đây là lớp bảo vệ chắc chắn.',
         like: 'Thợ sơn đưa bản phác màu cho chủ nhà gật đầu rồi mới quét lên tường.',
         when: 'Việc lớn, đụng nhiều file, khó quay lại, hoặc khi bạn chưa chắc mình tả đủ.',
         trap: 'Bấm duyệt mà không đọc. Kế hoạch là lúc rẻ nhất để phát hiện AI hiểu sai ý bạn.',
@@ -223,12 +223,12 @@ G({
       vi: {
         title: 'AI phụ làm một việc riêng',
         def: 'AI chính giao một phần việc cho một AI phụ. AI phụ làm trong khung riêng của nó rồi gửi về bản tóm tắt.',
-        root: 'Đọc hàng loạt file hay log sẽ lấp đầy khung nhìn của cuộc trò chuyện chính. AI phụ có context window riêng và thường không thấy lịch sử trò chuyện, chỉ biết lời giao việc. Chỉ kết quả cuối quay về, nhưng lượng xử lý của nó vẫn tính vào chi phí hay hạn mức của bạn.',
+        root: 'Đọc hàng loạt file hay log sẽ lấp đầy context window của cuộc trò chuyện chính. AI phụ có context window riêng và thường không thấy lịch sử trò chuyện, chỉ biết lời giao việc. Chỉ kết quả cuối quay về, nhưng lượng xử lý của nó vẫn tính vào chi phí hay hạn mức của bạn.',
         like: 'Trưởng nhóm nhờ thực tập sinh lục cả tủ hồ sơ rồi báo lại ba dòng. Bàn trưởng nhóm không bị ngập giấy.',
         when: 'Tìm kiếm rộng, đọc log dài, hoặc rà lại bằng một "cặp mắt" chưa biết bạn đã nghĩ gì.',
         trap: 'Giao việc cụt lủn. AI phụ không biết những gì đã bàn trước đó nên dễ làm lạc đề.',
         say: ['ai con', 'nhiều ai làm cùng lúc', 'ai chính giao việc cho ai khác', 'tách việc ra phiên riêng', 'agent phụ', 'sub agent', 'cuộc trò chuyện đầy quá'],
-        not: { 'ai-agent': 'Subagent cũng là agent, khác ở chỗ được agent chính giao việc và chỉ báo lại cho nó.', 'context-window': 'Context window là sức chứa. Subagent là cách dùng thêm một khung chứa khác.', branch: 'Branch tách mã thành nhánh riêng. Subagent tách việc suy nghĩ ra khung riêng.' },
+        not: { 'ai-agent': 'Subagent cũng là agent, khác ở chỗ được agent chính giao việc và chỉ báo lại cho nó.', 'context-window': 'Context window là sức chứa. Subagent là cách dùng thêm một khung chứa khác.', branch: 'Branch tách code thành branch riêng. Subagent tách việc suy nghĩ ra khung riêng.' },
         knobs: [['Lời giao gồm', ['mục tiêu, file cần đọc và thế nào là xong', 'thêm những điều cấm làm']], ['Trả về', ['tóm tắt ngắn, kèm chỗ chưa chắc', 'danh sách tìm được kèm tên file']]],
       },
       en: {
@@ -258,8 +258,8 @@ G({
         when: 'Hay gặp khi hỏi chi tiết hiếm, phiên bản mới, tên lệnh, điều luật, số liệu.',
         trap: 'Hỏi lại "chắc không?" rồi tin. Hãy mở tài liệu gốc hoặc chạy thử, đó mới là kiểm chứng.',
         say: ['ai bịa ra', 'ai nói sai mà tự tin', 'hàm này không tồn tại', 'link ai đưa bấm vào không có', 'ai chế số liệu', 'ảo giác ai', 'ai nói dối'],
-        not: { 'knowledge-cutoff': 'Knowledge cutoff là thiếu tin mới. Hallucination là điền chỗ trống bằng thứ bịa.', bug: 'Bug là lỗi trong mã. Hallucination là thông tin sai AI đưa ra, có thể tạo thành bug.', rag: 'RAG là một cách giảm bịa bằng cách đưa tài liệu vào trước.' },
-        knobs: [['Khi không chắc', ['nói rõ là không chắc, đừng đoán', 'đoán nhưng đánh dấu chỗ đoán']], ['Kiểm chứng', ['dẫn liên kết tài liệu chính thức', 'chạy thử và cho tôi xem kết quả']]],
+        not: { 'knowledge-cutoff': 'Knowledge cutoff là thiếu tin mới. Hallucination là điền chỗ trống bằng thứ bịa.', bug: 'Bug là lỗi trong code. Hallucination là thông tin sai AI đưa ra, có thể tạo thành bug.', rag: 'RAG là một cách giảm bịa bằng cách đưa tài liệu vào trước.' },
+        knobs: [['Khi không chắc', ['nói rõ là không chắc, đừng đoán', 'đoán nhưng đánh dấu chỗ đoán']], ['Kiểm chứng', ['dẫn link tài liệu chính thức', 'chạy thử và cho tôi xem kết quả']]],
       },
       en: {
         title: 'Made up, said with confidence',

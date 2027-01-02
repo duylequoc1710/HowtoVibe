@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>HTTP request: Một lần hỏi máy chủ | HowtoVibe</title>
-<meta name="description" content="Một lần trang gửi lời yêu cầu tới máy chủ, như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.">
+<meta name="description" content="Một lần trang gửi lời yêu cầu (request) tới server (máy chủ), như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.">
 <meta property="og:title" content="HTTP request: Một lần hỏi máy chủ">
-<meta property="og:description" content="Một lần trang gửi lời yêu cầu tới máy chủ, như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.">
+<meta property="og:description" content="Một lần trang gửi lời yêu cầu (request) tới server (máy chủ), như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,16 +40,17 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/phia-sau/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">HTTP request</h1><p>Một lần hỏi máy chủ</p></div>
-<div class="pic" aria-hidden="true"><div class="d d-http-request"><div class="abs end" style="left:14px"><svg class="ic" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><span class="small">Khách</span></div><div class="abs end" style="right:14px"><svg class="ic" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><span class="small">Máy chủ</span></div><i class="abs way" style="top:63px"></i><i class="abs way" style="top:137px"></i><div class="abs t-move" style="left:76px;top:40px;--dx:64px"><div class="slip sel"><b>Lưu đơn mới</b><span class="small mute">Áo len, 2 cái</span></div></div><div class="abs t-show w1" style="left:76px;top:114px;--dx:64px"><div class="slip"><b class="row" style="gap:4px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Đã lưu</b><span class="small mute">Mã đơn 102</span></div></div></div></div>
-<div class="pg-def"><p>Một lần trang gửi lời yêu cầu tới máy chủ, như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi lời yêu cầu ghi rõ địa chỉ, việc cần làm (GET để lấy, POST để gửi cái mới) và có thể kèm dữ liệu. Máy chủ trả về một mã trạng thái, thường kèm nội dung. Mở một trang là hàng loạt lần hỏi đáp như vậy, nên quá nhiều lần hỏi hoặc máy chủ trả lời lâu thì trang chậm.</p></div></section>
+<div class="pic" aria-hidden="true"><div class="d d-http-request"><div class="abs end" style="left:14px"><svg class="ic" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18H7zM11 18h2"/></svg><span class="small">Khách</span></div><div class="abs end" style="right:14px"><svg class="ic" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><span class="small">Server</span></div><i class="abs way" style="top:63px"></i><i class="abs way" style="top:137px"></i><div class="abs t-move" style="left:76px;top:40px;--dx:64px"><div class="slip sel"><b>Lưu đơn mới</b><span class="small mute">Áo len, 2 cái</span></div></div><div class="abs t-show w1" style="left:76px;top:114px;--dx:64px"><div class="slip"><b class="row" style="gap:4px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Đã lưu</b><span class="small mute">Mã đơn 102</span></div></div></div></div>
+<div class="pg-def"><p>Một lần trang gửi lời yêu cầu (request) tới server (máy chủ), như &quot;cho xem đơn 102&quot; hoặc &quot;lưu đơn này&quot;, rồi chờ trả lời.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Mỗi request ghi rõ địa chỉ, việc cần làm (GET để lấy, POST để gửi cái mới) và có thể kèm dữ liệu. Server trả về một status code, thường kèm nội dung. Mở một trang là hàng loạt lần hỏi đáp như vậy, nên quá nhiều lần hỏi hoặc server trả lời lâu thì trang chậm.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Gửi một lá đơn tới quầy. Trên đơn ghi rõ gửi ai, xin việc gì, kèm giấy tờ, rồi bạn chờ quầy trả kết quả.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Khi trang cần lấy hoặc gửi dữ liệu. Bạn hay gặp từ này lúc tìm lý do bấm nút mà không có gì xảy ra.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Không hiện gì trong lúc chờ. Người dùng tưởng nút hỏng nên bấm thêm, và máy chủ có thể nhận hai đơn.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Không hiện gì trong lúc chờ. Người dùng tưởng nút hỏng nên bấm thêm, và server có thể nhận hai đơn.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/api/">API</a></b>: API là danh sách những gì được phép hỏi. Request là một lần hỏi cụ thể. <a href="/vi/api-vs-http-request/">So sánh với HTTP request</a></p><p><b><a href="/vi/status-code/">HTTP status code</a></b>: Status code là con số trong câu trả lời, không phải lời hỏi.</p><p><b><a href="/vi/webhook/">Webhook</a></b>: Webhook cũng là một request, nhưng do hệ thống khác gửi tới bạn.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về HTTP request (một lần hỏi máy chủ).
 Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.</output></div></section>
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -40,13 +40,14 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/dieu-huong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Điều hướng</a></p><h1 tabindex="-1">Infinite scroll</h1><p>Cuộn tới đâu tải tới đó</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-infinite-scroll"><div class="phone" style=""><div class="feed"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="more"><i class="ring t-spin"></i><div class="new sel"><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7z"/></svg></div></div></div></div></div><div class="abs trk"><i></i></div><div class="abs mute small" style="left:246px;top:78px;width:68px">Thanh cuộn ngắn lại vì trang dài ra</div></div></div>
 <div class="pg-def"><p>Kéo gần hết danh sách thì nội dung mới tự nối thêm bên dưới, không phải bấm sang trang.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Trang theo dõi xem bạn đã cuộn gần đáy chưa, gần tới thì gọi máy chủ xin phần tiếp theo rồi nối vào cuối. Vì danh sách cứ dài ra nên thanh cuộn ngắn lại dần, và cũng không có số trang nào để nhớ chỗ mà quay lại.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Trang theo dõi xem bạn đã cuộn gần đáy chưa, gần tới thì gọi server xin phần tiếp theo rồi nối vào cuối. Vì danh sách cứ dài ra nên thanh cuộn ngắn lại dần, và cũng không có số trang nào để nhớ chỗ mà quay lại.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Đi chợ đêm không đánh số gian hàng: cứ đi là có gian mới, nhưng muốn quay lại đúng gian lúc nãy thì khó.</p></div></section>
 <section class="pg-part"><h2>Dùng khi</h2><div><p>Nội dung xem để giải trí, lướt không mục đích: bảng tin, ảnh, video ngắn.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Dùng cho trang có thông tin quan trọng ở chân trang. Cứ gần tới đáy là nội dung mới đẩy nó xuống, rất khó bấm trúng.</p></div></section>
@@ -78,6 +79,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Server-side rendering: Máy chủ dựng sẵn trang | HowtoVibe</title>
-<meta name="description" content="Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với vòng xoay rồi mới có chữ.">
+<meta name="description" content="Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với spinner rồi mới có chữ.">
 <meta property="og:title" content="Server-side rendering: Máy chủ dựng sẵn trang">
-<meta property="og:description" content="Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với vòng xoay rồi mới có chữ.">
+<meta property="og:description" content="Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với spinner rồi mới có chữ.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="HowtoVibe">
 <meta property="og:locale" content="vi_VN">
@@ -40,17 +40,18 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/phia-sau/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Phía sau màn hình</a></p><h1 tabindex="-1">Server-side rendering</h1><p>Máy chủ dựng sẵn trang</p></div>
-<div class="pic" aria-hidden="true"><div class="d d-server-rendering"><b class="abs hd">Cùng một lúc, ngay sau khi bấm link</b><div class="abs sel mw" style="left:18px"><div class="bar"><i></i><i></i><i></i></div><div class="t-show col in"><div class="img" style="height:32px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Áo len mùa đông</b><i class="ln" style="width:100%;"></i></div></div><div class="abs mw" style="left:170px"><div class="bar"><i></i><i></i><i></i></div><i class="ring t-spin"></i></div><span class="abs small ct" style="left:14px">Máy chủ gửi trang đã dựng</span><span class="abs small mute ct" style="left:166px">Máy khách đang tự dựng</span></div></div>
-<div class="pg-def"><p>Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với vòng xoay rồi mới có chữ.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Có hai cách đưa trang tới bạn. Một là gửi trang gần như trống kèm mã lệnh để máy bạn tự dựng, hai là máy chủ dựng xong nội dung rồi mới gửi. Cách hai giúp thấy chữ sớm và công cụ tìm kiếm dễ đọc, nhưng máy chủ phải làm việc nhiều hơn.</p></div></section>
+<div class="pic" aria-hidden="true"><div class="d d-server-rendering"><b class="abs hd">Cùng một lúc, ngay sau khi bấm link</b><div class="abs sel mw" style="left:18px"><div class="bar"><i></i><i></i><i></i></div><div class="t-show col in"><div class="img" style="height:32px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><b>Áo len mùa đông</b><i class="ln" style="width:100%;"></i></div></div><div class="abs mw" style="left:170px"><div class="bar"><i></i><i></i><i></i></div><i class="ring t-spin"></i></div><span class="abs small ct" style="left:14px">Server gửi trang đã dựng</span><span class="abs small mute ct" style="left:166px">Máy khách đang tự dựng</span></div></div>
+<div class="pg-def"><p>Bấm vào link, trang gửi về đã có sẵn nội dung, thay vì màn hình trắng với spinner rồi mới có chữ.</p></div></div>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Có hai cách đưa trang tới bạn. Một là gửi trang gần như trống kèm code để máy bạn tự dựng, hai là server dựng xong nội dung rồi mới gửi. Cách hai giúp thấy chữ sớm và công cụ tìm kiếm dễ đọc, nhưng server phải làm việc nhiều hơn.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Mua tủ đã ráp sẵn so với mua thùng ván về tự ráp. Tủ ráp sẵn đặt xuống là thấy ngay hình cái tủ.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Bài viết, trang sản phẩm, trang giới thiệu, những nơi cần người lạ tìm thấy qua Google.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Trang hiện ra rồi nhưng bấm chưa ăn, vì mã lệnh cho các nút còn đang tải. Mã càng nặng thì khoảng này càng dài.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/lazy-load/">Lazy loading</a></b>: Lazy loading hoãn tải phần ở xa. Server rendering dựng nội dung trước khi gửi.</p><p><b><a href="/vi/backend/">Backend</a></b>: Backend là toàn bộ phần chạy ở máy chủ. Dựng sẵn trang chỉ là một việc trong đó.</p><p><b><a href="/vi/skeleton/">Skeleton</a></b>: Skeleton là khung xám hiện trong lúc trang chưa có nội dung.</p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Trang hiện ra rồi nhưng bấm chưa ăn, vì code cho các nút còn đang tải. Code càng nặng thì khoảng này càng dài.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/lazy-load/">Lazy loading</a></b>: Lazy loading hoãn tải phần ở xa. Server rendering dựng nội dung trước khi gửi.</p><p><b><a href="/vi/backend/">Backend</a></b>: Backend là toàn bộ phần chạy ở server. Dựng sẵn trang chỉ là một việc trong đó.</p><p><b><a href="/vi/skeleton/">Skeleton</a></b>: Skeleton là khung xám hiện trong lúc trang chưa có nội dung.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về Server-side rendering (máy chủ dựng sẵn trang).
 Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://web.dev/articles/rendering-on-the-web" target="_blank" rel="noopener">web.dev: Rendering on the Web</a></p></div></section>
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

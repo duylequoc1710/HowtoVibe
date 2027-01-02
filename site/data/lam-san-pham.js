@@ -11,10 +11,10 @@ G({
         root: 'Thư mục thường chỉ giữ bản mới nhất, nên người ta phải chép ra "bản mới", "bản mới thật". Repository ghi lại từng lần lưu có chủ đích (commit): ai sửa, sửa gì, lúc nào, nên nhiều người, hoặc bạn và AI, cùng làm mà vẫn lần lại được từng bước. Công cụ ghi lịch sử đó thường là Git, chạy ngay trên máy bạn. GitHub là dịch vụ giữ một bản repository trên mạng để chia sẻ và làm chung.',
         like: 'Cuốn sổ cái của cửa hàng: vừa cho biết con số hôm nay, vừa giữ mọi dòng đã ghi trước đó.',
         when: 'Bắt đầu một dự án, giao code cho người khác, hoặc khi công cụ AI hỏi muốn làm trên repo nào.',
-        trap: 'Để repo công khai trong khi bên trong có mật khẩu hay khoá bí mật. Ai cũng đọc được, kể cả trong lịch sử cũ.',
+        trap: 'Để repo công khai trong khi bên trong có mật khẩu hay secret key. Ai cũng đọc được, kể cả trong lịch sử cũ.',
         say: ['thư mục chứa code', 'chỗ để code trên mạng', 'nơi lưu cả dự án', 'xem lại lịch sử sửa file', 'đưa code lên GitHub', 'repo', 'kho code'],
         not: { commit: 'Commit là một lần lưu. Repository chứa tất cả các lần lưu.', branch: 'Branch là một dòng công việc nằm bên trong repository.', database: 'Database giữ dữ liệu của khách như đơn hàng. Repository giữ code và file làm nên sản phẩm.' },
-        knobs: [['Ai xem được', ['riêng tư, chỉ người được mời', 'công khai cho mọi người']], ['Cách chia', ['một repo cho cả dự án', 'tách riêng phần giao diện và phần máy chủ']]],
+        knobs: [['Ai xem được', ['riêng tư, chỉ người được mời', 'công khai cho mọi người']], ['Cách chia', ['một repo cho cả dự án', 'tách riêng phần giao diện và phần server']]],
       },
       en: {
         title: 'Home of the whole project',
@@ -67,13 +67,13 @@ G({
       vi: {
         title: 'Nhánh làm thử riêng',
         def: 'Một dòng công việc tách ra từ bản chính, để sửa và thử mà không đụng tới bản chính.',
-        root: 'Trong Git, nhánh chỉ là một cái tên trỏ vào commit mới nhất của dòng việc đó, nên tạo ra rất nhanh và nhẹ. Khi chuyển nhánh, các file trong thư mục đổi theo nhánh ấy. Làm xong thì gộp (merge) về nhánh chính, thường tên là "main", không ưng thì bỏ.',
+        root: 'Trong Git, branch chỉ là một cái tên trỏ vào commit mới nhất của dòng việc đó, nên tạo ra rất nhanh và nhẹ. Khi chuyển branch, các file trong thư mục đổi theo branch ấy. Làm xong thì gộp (merge) về branch chính, thường tên là "main", không ưng thì bỏ.',
         like: 'Chép công thức ra tờ khác để thử thêm gia vị. Ngon thì sửa vào bản gốc, dở thì vứt tờ nháp.',
         when: 'Làm tính năng mới, thử ý tưởng, hoặc cho AI sửa nhiều chỗ mà chưa chắc kết quả.',
-        trap: 'Để nhánh sống quá lâu. Bản chính đã đi xa, lúc gộp về dễ đụng nhau ở nhiều chỗ.',
+        trap: 'Để branch sống quá lâu. Bản chính đã đi xa, lúc merge về dễ đụng nhau ở nhiều chỗ.',
         say: ['bản nháp của code', 'làm thử mà không hỏng bản chính', 'tách ra làm riêng', 'nhánh', 'nhánh main', 'hai người cùng làm hai việc khác nhau', 'chuyển nhánh thì file đổi theo'],
-        not: { commit: 'Commit là một mốc lưu. Branch là cả dòng gồm nhiều mốc.', 'pull-request': 'Pull request là lời đề nghị gộp một nhánh vào nhánh khác.', 'staging-production': 'Staging là trang thử đang chạy thật trên mạng. Branch chỉ là một dòng code.' },
-        knobs: [['Tách từ', ['nhánh chính mới nhất', 'một nhánh đang làm dở']], ['Khi xong', ['mở pull request để xem lại rồi gộp', 'gộp thẳng vào nhánh chính']]],
+        not: { commit: 'Commit là một mốc lưu. Branch là cả dòng gồm nhiều mốc.', 'pull-request': 'Pull request là lời đề nghị merge một branch vào branch khác.', 'staging-production': 'Staging là trang thử đang chạy thật trên mạng. Branch chỉ là một dòng code.' },
+        knobs: [['Tách từ', ['branch chính mới nhất', 'một branch đang làm dở']], ['Khi xong', ['mở pull request để xem lại rồi merge', 'merge thẳng vào branch chính']]],
       },
       en: {
         title: 'A separate line of work',
@@ -97,14 +97,14 @@ G({
       id: 'pull-request', name: 'Pull request',
       vi: {
         title: 'Đề nghị gộp thay đổi',
-        def: 'Một trang cho xem các chỗ vừa thêm, vừa bớt trên một nhánh, để người khác đọc, góp ý và đồng ý trước khi gộp.',
-        root: 'Code gộp vào bản chính sẽ ảnh hưởng tới mọi người, nên cần một trạm dừng để kiểm tra. Pull request so sánh nhánh của bạn với nhánh sẽ nhận thay đổi, thường là nhánh chính, bày ra phần khác nhau, gom lời bàn và kết quả kiểm tra vào một chỗ. GitLab gọi thứ này là merge request.',
+        def: 'Một trang cho xem các chỗ vừa thêm, vừa bớt trên một branch, để người khác đọc, góp ý và đồng ý trước khi merge.',
+        root: 'Code merge vào bản chính sẽ ảnh hưởng tới mọi người, nên cần một trạm dừng để kiểm tra. Pull request so sánh branch của bạn với branch sẽ nhận thay đổi, thường là branch chính, bày ra phần khác nhau, gom lời bàn và kết quả kiểm tra vào một chỗ. GitLab gọi thứ này là merge request.',
         like: 'Đưa bản nháp hợp đồng có tô chỗ sửa cho đối tác xem, hai bên đồng ý rồi mới thay bản cũ.',
-        when: 'Xong việc trên một nhánh, hoặc khi AI làm xong và cần bạn xem trước khi nhận.',
+        when: 'Xong việc trên một branch, hoặc khi AI làm xong và cần bạn xem trước khi nhận.',
         trap: 'Gộp cả nghìn dòng vào một pull request. Không ai đọc nổi nên bấm duyệt cho qua.',
         say: ['xin gộp code', 'duyệt code trước khi nhận', 'xem AI đã sửa những gì', 'trang có dòng xanh dòng đỏ', 'chờ người khác duyệt', 'PR', 'merge request', 'review code'],
-        not: { branch: 'Branch là nơi làm việc. Pull request là lời xin gộp nhánh đó.', 'merge-conflict': 'Merge conflict là lúc gộp bị vướng vì hai bên sửa cùng một chỗ.', deploy: 'Gộp xong chưa chắc người dùng đã thấy. Có deploy thì mới thấy.' },
-        knobs: [['Độ lớn', ['nhỏ, chỉ một việc', 'gồm cả tính năng']], ['Mô tả', ['nêu lý do, chỗ đã sửa và cách kiểm tra', 'thêm ảnh trước và sau']], ['Trạng thái', ['sẵn sàng để duyệt', 'bản nháp, chưa cho gộp']]],
+        not: { branch: 'Branch là nơi làm việc. Pull request là lời xin merge branch đó.', 'merge-conflict': 'Merge conflict là lúc merge bị vướng vì hai bên sửa cùng một chỗ.', deploy: 'Merge xong chưa chắc người dùng đã thấy. Có deploy thì mới thấy.' },
+        knobs: [['Độ lớn', ['nhỏ, chỉ một việc', 'gồm cả tính năng']], ['Mô tả', ['nêu lý do, chỗ đã sửa và cách kiểm tra', 'thêm ảnh trước và sau']], ['Trạng thái', ['sẵn sàng để duyệt', 'bản nháp, chưa cho merge']]],
       },
       en: {
         title: 'A proposal to merge changes',
@@ -118,21 +118,21 @@ G({
         knobs: [['Size', ['small, one task only', 'a whole feature']], ['Description', ['why, what changed and how to check it', 'plus before and after screenshots']], ['Status', ['ready for review', 'draft, cannot be merged yet']]],
       },
       src: [['GitHub Docs: About pull requests', 'https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests']],
-      demo: () => `<div class="abs" style="left:24px;top:18px"><div class="panel sel pr"><div class="row"><b>${_('Làm nút mua to hơn', 'Make buy button bigger')}</b><span class="swap push"><span class="pill t-hide">${_('Chờ duyệt', 'Waiting')}</span><span class="pill t-show ok">${ic('check', 10)}${_('Đã duyệt', 'Approved')}</span></span></div><div class="row small mute" style="gap:5px">${ic('branch', 12)}${_('nut-mua', 'buy-button')}${ic('arrow', 11)}main</div><div class="diff"><div class="bad">− ${_('nút rộng 60', 'button width 60')}</div><div class="good">+ ${_('nút rộng 120', 'button width 120')}</div></div><div class="row"><i class="av">B</i><span class="say t-show">${_('Dễ bấm hơn rồi, gộp đi', 'Easier to tap, go ahead')}</span><span class="swap push"><span class="btn off t-hide">Merge</span><span class="btn t-show">Merge</span></span></div></div></div>`,
+      demo: () => `<div class="abs" style="left:24px;top:18px"><div class="panel sel pr"><div class="row"><b>${_('Làm nút mua to hơn', 'Make buy button bigger')}</b><span class="swap push"><span class="pill t-hide">${_('Chờ duyệt', 'Waiting')}</span><span class="pill t-show ok">${ic('check', 10)}${_('Đã duyệt', 'Approved')}</span></span></div><div class="row small mute" style="gap:5px">${ic('branch', 12)}${_('nut-mua', 'buy-button')}${ic('arrow', 11)}main</div><div class="diff"><div class="bad">− ${_('nút rộng 60', 'button width 60')}</div><div class="good">+ ${_('nút rộng 120', 'button width 120')}</div></div><div class="row"><i class="av">B</i><span class="say t-show">${_('Dễ bấm hơn rồi, merge đi', 'Easier to tap, go ahead')}</span><span class="swap push"><span class="btn off t-hide">Merge</span><span class="btn t-show">Merge</span></span></div></div></div>`,
       css: `.pr{width:272px;display:grid;gap:9px;padding:13px}.swap{display:grid;justify-items:end}.swap>*{grid-area:1/1}.ok{gap:4px}.diff{border:1px solid var(--d-line);border-radius:6px;padding:7px 9px;display:grid;gap:4px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.bad{color:var(--d-bad)}.good{color:var(--d-good)}.say{background:var(--d-fill);border-radius:7px;padding:4px 7px;font-size:11px;white-space:nowrap}`,
     },
     {
       id: 'merge-conflict', name: 'Merge conflict',
       vi: {
         title: 'Hai bên sửa cùng một chỗ',
-        def: 'Lúc gộp hai nhánh, công cụ dừng lại và hỏi: cùng một chỗ có hai nội dung khác nhau, giữ cái nào?',
-        root: 'Git thường tự gộp được khi hai bên sửa ở những chỗ tách biệt hoặc file khác nhau. Khi cả hai sửa cùng một dòng hay những dòng sát nhau, hoặc một bên sửa file mà bên kia đã xoá, máy không biết ý nào đúng nên để con người quyết định. Đây không phải hỏng hóc, chỉ là một câu hỏi cần trả lời.',
+        def: 'Lúc merge hai branch, công cụ dừng lại và hỏi: cùng một chỗ có hai nội dung khác nhau, giữ cái nào?',
+        root: 'Git thường tự merge được khi hai bên sửa ở những chỗ tách biệt hoặc file khác nhau. Khi cả hai sửa cùng một dòng hay những dòng sát nhau, hoặc một bên sửa file mà bên kia đã xoá, máy không biết ý nào đúng nên để con người quyết định. Đây không phải hỏng hóc, chỉ là một câu hỏi cần trả lời.',
         like: 'Hai người cùng sửa giờ hẹn trên hai bản photo của một tờ lịch. Lúc gộp lại phải hỏi nhau giờ nào mới đúng.',
-        when: 'Nhiều người, hoặc nhiều phiên AI, cùng sửa một file trên các nhánh khác nhau.',
+        when: 'Nhiều người, hoặc nhiều phiên AI, cùng sửa một file trên các branch khác nhau.',
         trap: 'Bấm giữ hết phần của mình cho nhanh. Phần người kia vừa làm biến mất mà không ai hay.',
         say: ['không gộp được code', 'báo conflict', 'code có dấu <<<<<<< và >>>>>>>', 'hai người sửa cùng một file', 'bị đụng nhau khi gộp', 'xung đột code', 'chọn giữ bản nào'],
-        not: { bug: 'Bug là sản phẩm chạy sai. Conflict là chưa gộp xong nên chưa có kết quả cuối.', 'race-condition': 'Race condition xảy ra lúc chương trình đang chạy, không phải lúc gộp code.', 'pull-request': 'Pull request là nơi xin gộp. Conflict là thứ chặn việc gộp đó.' },
-        knobs: [['Cách xử lý', ['giữ ý của cả hai bên, viết lại cho khớp', 'lấy bản của nhánh chính', 'lấy bản của nhánh đang làm']], ['Trước khi chốt', ['giải thích hai bên khác nhau gì rồi hỏi tôi', 'tự gộp rồi chạy kiểm tra']]],
+        not: { bug: 'Bug là sản phẩm chạy sai. Conflict là chưa merge xong nên chưa có kết quả cuối.', 'race-condition': 'Race condition xảy ra lúc chương trình đang chạy, không phải lúc merge code.', 'pull-request': 'Pull request là nơi xin merge. Conflict là thứ chặn việc merge đó.' },
+        knobs: [['Cách xử lý', ['giữ ý của cả hai bên, viết lại cho khớp', 'lấy bản của branch chính', 'lấy bản của branch đang làm']], ['Trước khi chốt', ['giải thích hai bên khác nhau gì rồi hỏi tôi', 'tự merge rồi chạy kiểm tra']]],
       },
       en: {
         title: 'Two edits in one place',
@@ -161,7 +161,7 @@ G({
         when: 'Trước mỗi lần đưa lên mạng. Trang chỉ có HTML và CSS viết tay thì có thể không cần bước này.',
         trap: 'Thấy chạy tốt trên máy mình rồi bỏ qua bước build. Đến lúc đưa lên mới biết build bị lỗi và bản mới không ra được.',
         say: ['đóng gói code', 'lỗi build', 'build failed', 'chạy lệnh npm run build', 'biên dịch', 'chạy trên máy thì được mà build thì lỗi', 'thư mục dist', 'xuất bản chạy được'],
-        not: { deploy: 'Build tạo ra gói. Deploy mang gói đó lên máy chủ.', dependency: 'Dependency là đồ có sẵn được dùng trong lúc build hoặc lúc chạy.' },
+        not: { deploy: 'Build tạo ra gói. Deploy mang gói đó lên server.', dependency: 'Dependency là đồ có sẵn được dùng trong lúc build hoặc lúc chạy.' },
         knobs: [['Kiểu bản', ['bản cho người dùng thật, đã thu gọn', 'bản để dò lỗi, dễ đọc']], ['Khi build lỗi', ['tìm nguyên nhân gốc và sửa', 'chỉ giải thích lỗi, chưa sửa']]],
       },
       en: {
@@ -185,14 +185,14 @@ G({
       id: 'deploy', name: 'Deploy',
       vi: {
         title: 'Đưa bản mới lên mạng',
-        def: 'Việc mang bản mới từ nơi làm việc lên máy chủ, để người khác mở ra là thấy.',
-        root: 'Thứ chạy trên máy bạn thì chỉ mình bạn thấy. Deploy đặt bộ file mới lên một máy chủ luôn bật và cho địa chỉ web trỏ tới bản đó. Nhiều dịch vụ có thể tự deploy mỗi khi có thay đổi được push hoặc gộp vào nhánh chính, nên hãy hỏi dự án của bạn có đang đặt như vậy không.',
+        def: 'Việc mang bản mới từ nơi làm việc lên server, để người khác mở ra là thấy.',
+        root: 'Thứ chạy trên máy bạn thì chỉ mình bạn thấy. Deploy đặt bộ file mới lên một server luôn bật và cho địa chỉ web trỏ tới bản đó. Nhiều dịch vụ có thể tự deploy mỗi khi có thay đổi được push hoặc merge vào branch chính, nên hãy hỏi dự án của bạn có đang đặt như vậy không.',
         like: 'Món mới nấu thử trong bếp chưa ai gọi được. Đưa vào thực đơn ngoài quán thì khách mới gọi.',
         when: 'Bản mới đã kiểm tra xong và sẵn sàng cho người khác dùng.',
-        trap: 'Deploy xong là đóng máy. Máy chủ có thể khác máy bạn, nên phải mở trang thật và thử lại việc quan trọng nhất.',
+        trap: 'Deploy xong là đóng máy. Server có thể khác máy bạn, nên phải mở trang thật và thử lại việc quan trọng nhất.',
         say: ['đưa web lên mạng', 'sửa rồi mà khách chưa thấy', 'web chỉ chạy trên máy mình', 'cho người khác xem được', 'xuất bản trang web', 'đẩy lên server', 'triển khai', 'publish'],
-        not: { build: 'Build là đóng gói. Deploy là mang gói đi đặt lên máy chủ.', commit: 'Commit chỉ lưu vào lịch sử, người dùng chưa thấy gì.', 'domain-hosting': 'Hosting là chỗ đặt trang. Deploy là việc đặt bản mới vào chỗ đó.' },
-        knobs: [['Lên đâu trước', ['bản thử để xem trước', 'thẳng lên bản thật']], ['Cách chạy', ['tự động khi gộp vào nhánh chính', 'chỉ khi tôi bấm nút']], ['Sau khi lên', ['kiểm tra trang thật rồi báo lại', 'chỉ báo là đã xong']]],
+        not: { build: 'Build là đóng gói. Deploy là mang gói đi đặt lên server.', commit: 'Commit chỉ lưu vào lịch sử, người dùng chưa thấy gì.', 'domain-hosting': 'Hosting là chỗ đặt trang. Deploy là việc đặt bản mới vào chỗ đó.' },
+        knobs: [['Lên đâu trước', ['bản thử để xem trước', 'thẳng lên bản thật']], ['Cách chạy', ['tự động khi merge vào branch chính', 'chỉ khi tôi bấm nút']], ['Sau khi lên', ['kiểm tra trang thật rồi báo lại', 'chỉ báo là đã xong']]],
       },
       en: {
         title: 'Putting a new version online',
@@ -207,7 +207,7 @@ G({
       },
       src: [['MDN: Publishing your website', 'https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website'], ['Vercel Docs: Environments', 'https://vercel.com/docs/deployments/environments']],
       demo: () => `<div class="abs lap"><div class="scrn"><i class="hero n">${ic('heart', 14)}</i>${ln('70%')}</div><i class="base"></i></div><div class="abs cap small mute" style="left:10px">${_('Máy của bạn', 'Your computer')}</div>`
-        + `<div class="panel abs srv"><div class="mute">${ic('server', 30)}</div><i class="slot"></i></div><div class="abs cap small mute" style="left:114px">${_('Máy chủ', 'Server')}</div>`
+        + `<div class="panel abs srv"><div class="mute">${ic('server', 30)}</div><i class="slot"></i></div><div class="abs cap small mute" style="left:114px">${_('Server', 'Server')}</div>`
         + `<svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-line)" stroke-width="2"><path d="M204 84h24"/></svg><div class="abs ph"><div class="swap"><div class="t-hide col" style="gap:6px"><i class="hero o"></i>${ln('80%')}${ln('60%')}</div><div class="t-show col" style="gap:6px"><i class="hero n">${ic('heart', 14)}</i>${ln('80%')}${ln('60%')}</div></div></div><div class="abs cap small mute" style="left:218px">${_('Khách mở ra', 'Visitors')}</div>`
         + `<div class="abs t-move" style="left:26px;top:122px;--dx:102px;--dy:-14px"><span class="pkg sel">${ic('box', 12)}${_('Bản 2', 'v2')}</span></div>`,
       css: `.lap{left:14px;top:38px;width:84px}.scrn{height:58px;border:1px solid var(--d-line);border-radius:6px 6px 0 0;background:var(--d-bg);padding:7px;display:grid;gap:6px;align-content:start}.base{height:6px;margin:0 -5px;border-radius:0 0 5px 5px;background:var(--d-mute)}.hero{height:26px;border-radius:4px;display:grid;place-items:center}.hero.o{background:var(--d-fill)}.hero.n{background:var(--d-key);color:var(--d-onkey)}.srv{left:114px;top:30px;width:90px;height:114px;display:grid;justify-items:center;align-content:space-between;padding:16px 8px 8px}.slot{width:70px;height:34px;border:1.5px dashed var(--d-line);border-radius:7px}.pkg{display:flex;align-items:center;justify-content:center;gap:5px;width:62px;height:26px;border-radius:6px;background:var(--d-key);color:var(--d-onkey);font-weight:600;font-size:11px}.ph{left:236px;top:30px;width:62px;height:114px;border:1px solid var(--d-line);border-radius:11px;background:var(--d-bg);padding:12px 7px}.swap{display:grid}.swap>*{grid-area:1/1}.cap{top:160px;width:90px;text-align:center}`,
@@ -217,7 +217,7 @@ G({
       vi: {
         title: 'Bản thử và bản thật',
         def: 'Hai bản của cùng một sản phẩm chạy song song: staging cho nhóm bạn thử, production cho khách dùng thật.',
-        root: 'Có những lỗi chỉ lộ ra khi chạy trên máy chủ. Staging là bản sao được dựng càng giống bản thật càng tốt, có địa chỉ riêng, để lỗi lộ ra ở đó trước. Mỗi bên nên có dữ liệu và cài đặt riêng nên thử gì cũng không động tới khách.',
+        root: 'Có những lỗi chỉ lộ ra khi chạy trên server. Staging là bản sao được dựng càng giống bản thật càng tốt, có địa chỉ riêng, để lỗi lộ ra ở đó trước. Mỗi bên nên có dữ liệu và cài đặt riêng nên thử gì cũng không động tới khách.',
         like: 'Buổi tổng duyệt trên đúng sân khấu đó, trước đêm diễn có khán giả.',
         when: 'Sản phẩm đã có người dùng thật, hoặc có thanh toán, dữ liệu khách hàng.',
         trap: 'Cho bản thử nối vào dữ liệu thật. Một lần xoá thử là mất đơn thật, một lần gửi thử là email tới khách thật.',
@@ -254,7 +254,7 @@ G({
         trap: 'Tưởng rollback là quay ngược mọi thứ. Nếu bản mới đã đổi cấu trúc dữ liệu, bản cũ có thể không đọc được nữa.',
         say: ['quay lại bản hôm qua', 'trang bị hỏng sau khi cập nhật', 'trả về phiên bản cũ', 'lấy lại bản trước', 'huỷ bản vừa đưa lên', 'hoàn tác deploy', 'revert'],
         not: { undo: 'Undo là nút hoàn tác cho người dùng trong sản phẩm. Rollback là việc của người vận hành.', deploy: 'Deploy đưa bản mới lên. Rollback cho chạy lại một bản cũ.', debugging: 'Debugging là tìm nguyên nhân. Rollback làm trang ổn lại trước khi biết nguyên nhân.' },
-        knobs: [['Quay về', ['bản chạy ổn gần nhất', 'một bản cụ thể do tôi chọn']], ['Dữ liệu', ['giữ nguyên, kiểm tra xem bản cũ có đọc được không', 'khôi phục từ bản sao lưu, hỏi tôi trước vì sẽ mất dữ liệu mới hơn']]],
+        knobs: [['Quay về', ['bản chạy ổn gần nhất', 'một bản cụ thể do tôi chọn']], ['Dữ liệu', ['giữ nguyên, kiểm tra xem bản cũ có đọc được không', 'khôi phục từ bản backup, hỏi tôi trước vì sẽ mất dữ liệu mới hơn']]],
       },
       en: {
         title: 'Going back to the last version',
@@ -277,14 +277,14 @@ G({
       id: 'environment-variable', name: 'Environment variable',
       vi: {
         title: 'Cài đặt để ngoài code',
-        def: 'Một cặp tên và giá trị đặt bên ngoài code, ví dụ địa chỉ kho dữ liệu hay khoá bí mật. Code chỉ gọi tên, còn giá trị do từng nơi chạy tự điền.',
-        root: 'Cùng một bộ code phải chạy ở nhiều nơi: máy bạn nối kho thử, máy chủ thật nối kho thật. Tách giá trị ra ngoài thì đổi nơi chạy không cần sửa code, và bí mật không nằm trong code. Trên máy cá nhân, các giá trị này hay được ghi trong file ".env". Riêng giá trị dùng cho phần chạy trên trình duyệt sẽ bị đóng gói vào file của trang, ai mở trang cũng xem được, nên đừng để bí mật ở đó.',
+        def: 'Một cặp tên và giá trị đặt bên ngoài code, ví dụ địa chỉ database hay secret key. Code chỉ gọi tên, còn giá trị do từng nơi chạy tự điền.',
+        root: 'Cùng một bộ code phải chạy ở nhiều nơi: máy bạn nối kho thử, server thật nối kho thật. Tách giá trị ra ngoài thì đổi nơi chạy không cần sửa code, và bí mật không nằm trong code. Trên máy cá nhân, các giá trị này hay được ghi trong file ".env". Riêng giá trị dùng cho phần chạy trên trình duyệt sẽ bị đóng gói vào file của trang, ai mở trang cũng xem được, nên đừng để bí mật ở đó.',
         like: 'Bản hướng dẫn ghi "lấy chìa khoá kho". Chi nhánh nào thì dùng chìa của chi nhánh đó, không ai dán chìa vào tờ hướng dẫn.',
-        when: 'Có khoá API, mật khẩu kho dữ liệu, hoặc giá trị khác nhau giữa bản thử và bản thật.',
-        trap: 'Commit file .env có khoá bí mật lên repository. Xoá file sau đó vẫn chưa đủ vì lịch sử còn giữ: phải thu hồi khoá cũ và tạo khoá mới ngay.',
+        when: 'Có API key, mật khẩu database, hoặc giá trị khác nhau giữa staging và production.',
+        trap: 'Commit file .env có secret key lên repository. Xoá file sau đó vẫn chưa đủ vì lịch sử còn giữ: phải thu hồi khoá cũ và tạo khoá mới ngay.',
         say: ['file .env', 'chỗ để khoá API', 'giấu mật khẩu khỏi code', 'chạy ở máy được mà lên mạng thì báo thiếu key', 'giá trị khác nhau giữa bản thử và bản thật', 'biến môi trường', 'env var', 'secret'],
-        not: { 'api-key': 'API key là cái chìa. Environment variable là chỗ cất chìa bên ngoài code.', 'hard-code': 'Hard-code là viết thẳng giá trị vào code, ngược với cách này.', 'settings-page': 'Trang cài đặt dành cho người dùng. Biến môi trường dành cho người vận hành.' },
-        knobs: [['Giá trị bí mật', ['để trong .env trên máy và trong phần cài đặt của máy chủ', 'để trong dịch vụ giữ bí mật riêng']], ['File .env', ['thêm vào .gitignore, chỉ commit file mẫu không có giá trị thật', 'không dùng file, chỉ khai báo trên máy chủ']], ['Ai đọc được', ['chỉ phần máy chủ', 'cả trình duyệt, chỉ cho giá trị không bí mật']]],
+        not: { 'api-key': 'API key là cái chìa. Environment variable là chỗ cất chìa bên ngoài code.', 'hard-code': 'Hard-code là viết thẳng giá trị vào code, ngược với cách này.', 'settings-page': 'Trang cài đặt dành cho người dùng. Environment variable dành cho người vận hành.' },
+        knobs: [['Giá trị bí mật', ['để trong .env trên máy và trong phần cài đặt của server', 'để trong dịch vụ giữ bí mật riêng']], ['File .env', ['thêm vào .gitignore, chỉ commit file mẫu không có giá trị thật', 'không dùng file, chỉ khai báo trên server']], ['Ai đọc được', ['chỉ phần server', 'cả trình duyệt, chỉ cho giá trị không bí mật']]],
       },
       en: {
         title: 'Settings kept outside the code',
@@ -299,7 +299,7 @@ G({
       },
       src: [['Vite: Env Variables and Modes', 'https://vite.dev/guide/env-and-mode'], ['GitHub Docs: Removing sensitive data', 'https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository']],
       demo: () => `<div class="panel abs code top">connect(<b>DATABASE_URL</b>)</div><svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-line)" stroke-width="1.5"><path d="M124 50v12q0 8-8 8H92q-8 0-8 8v6M196 50v12q0 8 8 8h24q8 0 8 8v6"/></svg>`
-        + [['terminal', _('Máy của bạn', 'Your computer'), _('kho-thu', 'test-db'), 18], ['server', _('Máy chủ thật', 'Live server'), _('kho-that', 'real-db'), 170]].map(c => `<div class="panel abs place" style="left:${c[3]}px"><div class="row" style="gap:6px;white-space:nowrap">${ic(c[0], 14)}${c[1]}</div><div class="slot"><div class="t-show" style="--dy:-10px"><div class="val sel code">${ic('database', 12)}${c[2]}</div></div></div></div>`).join('')
+        + [['terminal', _('Máy của bạn', 'Your computer'), _('kho-thu', 'test-db'), 18], ['server', _('Server thật', 'Live server'), _('kho-that', 'real-db'), 170]].map(c => `<div class="panel abs place" style="left:${c[3]}px"><div class="row" style="gap:6px;white-space:nowrap">${ic(c[0], 14)}${c[1]}</div><div class="slot"><div class="t-show" style="--dy:-10px"><div class="val sel code">${ic('database', 12)}${c[2]}</div></div></div></div>`).join('')
         + `<div class="abs row small mute note">${ic('lock', 12)}${_('Giá trị để ngoài code, không commit', 'Values stay outside the code, not committed')}</div>`,
       css: `.code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.top{left:62px;top:14px;width:196px;text-align:center}.place{top:84px;width:132px;display:grid;gap:12px;padding:10px 12px 13px}.slot{height:28px;border-radius:6px;background:var(--d-fill)}.val{height:28px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:6px;background:var(--d-key);color:var(--d-onkey);font-weight:600}.note{left:0;right:0;top:173px;justify-content:center;gap:5px}`,
     },
@@ -336,14 +336,14 @@ G({
       id: 'dependency', name: 'Dependency',
       vi: {
         title: 'Đồ dùng sẵn của người khác',
-        def: 'Một gói code do người khác viết mà sản phẩm của bạn cần có để chạy hoặc để dựng, ví dụ bộ chọn ngày hay bộ vẽ biểu đồ.',
-        root: 'Những việc nhiều người cùng cần thường đã có người làm và chia sẻ. Bạn khai báo tên gói và phiên bản, một công cụ như npm sẽ tải về. Mỗi gói lại có thể cần gói khác, nên thêm một món có khi kéo theo hàng chục món.',
+        def: 'Một package code do người khác viết mà sản phẩm của bạn cần có để chạy hoặc để dựng, ví dụ bộ chọn ngày hay bộ vẽ biểu đồ.',
+        root: 'Những việc nhiều người cùng cần thường đã có người làm và chia sẻ. Bạn khai báo tên package và phiên bản, một công cụ như npm sẽ tải về. Mỗi package lại có thể cần package khác, nên thêm một món có khi kéo theo hàng chục món.',
         like: 'Tiệm bánh mua bơ của nhà cung cấp thay vì tự nuôi bò. Đỡ công, nhưng nếu nhà cung cấp đổi công thức thì từ lô bơ mới, bánh cũng đổi vị.',
         when: 'AI đề nghị cài thêm thư viện, hoặc cần một món khó tự làm cho đúng như lịch, bản đồ, thanh toán.',
-        trap: 'Cài một gói to chỉ để làm việc vài dòng. Mỗi gói thêm vào là một thứ phải cập nhật, và có thể mang theo lỗi bảo mật.',
+        trap: 'Cài một package to chỉ để làm việc vài dòng. Mỗi package thêm vào là một thứ phải cập nhật, và có thể mang theo lỗi bảo mật.',
         say: ['thư viện cài thêm', 'npm install', 'AI đòi cài thêm gói', 'thư mục node_modules rất nặng', 'package.json', 'thiếu module', 'dùng đồ có sẵn', 'package', 'library'],
         not: { framework: 'Framework quyết định cách xếp cả dự án. Dependency nói chung có thể chỉ là một món nhỏ.', api: 'API là cổng để hỏi một dịch vụ đang chạy ở nơi khác. Dependency là code nằm trong dự án của bạn.', component: 'Component là mảnh giao diện, có thể tự viết hoặc lấy từ một dependency.' },
-        knobs: [['Khi cần thêm', ['hỏi tôi trước, nêu lý do và độ phổ biến', 'tự chọn gói phổ biến, còn được bảo trì', 'không cài thêm, tự viết']], ['Phiên bản', ['giữ file khoá phiên bản để máy nào cũng giống nhau', 'luôn lấy bản mới nhất']]],
+        knobs: [['Khi cần thêm', ['hỏi tôi trước, nêu lý do và độ phổ biến', 'tự chọn package phổ biến, còn được bảo trì', 'không cài thêm, tự viết']], ['Phiên bản', ['giữ file khoá phiên bản để máy nào cũng giống nhau', 'luôn lấy bản mới nhất']]],
       },
       en: {
         title: 'Ready-made code from others',
@@ -358,7 +358,7 @@ G({
       },
       src: [['MDN: Package management basics', 'https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Package_management']],
       demo: () => `<div class="panel abs app"><div class="row"><b>${_('Chọn ngày giao', 'Delivery date')}</b></div>${ln('70%')}<div class="hole"><div class="t-show" style="--dx:30px"><div class="sel cal">${Array.from({ length: 21 }, (_x, i) => `<i class="${i === 10 ? 'on' : ''}"></i>`).join('')}</div></div></div><span class="btn">${_('Đặt hàng', 'Order')}</span></div>`
-        + `<div class="abs t-show" style="left:0;top:8px;--dx:12px"><svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M168 90H188M206 104v22M206 116v36M206 126h12M206 152h12"/></svg><div class="abs pk" style="left:188px;top:78px">${ic('box', 13)}<b>date-picker</b></div><div class="abs small mute" style="left:192px;top:52px;width:120px">${_('Người khác viết', 'Someone else\'s code')}</div><div class="abs pk s" style="left:218px;top:115px">${ic('box', 11)}locale</div><div class="abs pk s" style="left:218px;top:141px">${ic('box', 11)}time-zone</div><div class="abs small mute" style="left:204px;top:170px;width:110px">${_('Kéo theo 2 gói nữa', 'Brings 2 more')}</div></div>`,
+        + `<div class="abs t-show" style="left:0;top:8px;--dx:12px"><svg class="abs" style="left:0;top:0" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M168 90H188M206 104v22M206 116v36M206 126h12M206 152h12"/></svg><div class="abs pk" style="left:188px;top:78px">${ic('box', 13)}<b>date-picker</b></div><div class="abs small mute" style="left:192px;top:52px;width:120px">${_('Người khác viết', 'Someone else\'s code')}</div><div class="abs pk s" style="left:218px;top:115px">${ic('box', 11)}locale</div><div class="abs pk s" style="left:218px;top:141px">${ic('box', 11)}time-zone</div><div class="abs small mute" style="left:204px;top:170px;width:110px">${_('Thêm 2 package', 'Brings 2 more')}</div></div>`,
       css: `.app{left:14px;top:16px;width:148px;display:flex;flex-direction:column;gap:9px;padding:12px}.app .btn{width:100%}.hole{height:70px;border-radius:6px;background:var(--d-fill)}.cal{height:70px;border-radius:6px;background:var(--d-bg);border:1px solid var(--d-line);padding:8px;display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal i{border-radius:3px;background:var(--d-fill)}.cal .on{background:var(--d-key)}.pk{display:flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid var(--d-line);border-radius:6px;background:var(--d-bg);white-space:nowrap;font-size:11.5px}.pk.s{height:21px;font-size:10.5px;padding:0 7px}`,
     },
     {
@@ -431,7 +431,7 @@ G({
         trap: 'Chỉ thử phần vừa làm rồi báo xong. Chỗ hỏng nằm ở phần không ai mở lại, và khách là người thấy trước.',
         say: ['hôm qua còn chạy hôm nay hỏng', 'sửa chỗ này hỏng chỗ kia', 'tự nhiên hỏng', 'AI sửa xong mất tính năng cũ', 'cập nhật xong bị lỗi', 'lỗi cũ quay lại', 'hỏng dây chuyền'],
         not: { bug: 'Bug là lỗi nói chung. Regression là bug ở chỗ trước đây vẫn đúng.', 'automated-test': 'Automated test là cách phát hiện regression sớm.', rollback: 'Rollback là cách chữa cháy khi regression đã tới tay khách.' },
-        knobs: [['Sau khi sửa', ['chạy lại toàn bộ kiểm tra và thử các luồng chính', 'chỉ thử phần liên quan']], ['Khi gặp lỗi này', ['tìm commit gây ra, sửa và thêm bài kiểm tra', 'quay về bản trước rồi tìm sau']]],
+        knobs: [['Sau khi sửa', ['chạy lại toàn bộ kiểm tra và thử các luồng chính', 'chỉ thử phần liên quan']], ['Khi gặp lỗi này', ['tìm commit gây ra, sửa và thêm test', 'quay về bản trước rồi tìm sau']]],
       },
       en: {
         title: 'Something old breaks again',
@@ -453,7 +453,7 @@ G({
       vi: {
         title: 'Dòng ghi chú cho người làm',
         def: 'Dòng chữ do code in ra ở một bảng riêng tên là Console. Người dùng bình thường không thấy trên trang.',
-        root: 'Code chạy bên trong, mắt thường không biết nó đang cầm con số nào. Người viết chèn lệnh in ra giá trị tại một điểm, như soi đèn vào đúng chỗ đó. Với phần chạy trên trình duyệt, Console nằm trong công cụ dành cho nhà phát triển. Với phần chạy trên máy chủ, các dòng này hiện ở cửa sổ lệnh hoặc nhật ký của máy chủ.',
+        root: 'Code chạy bên trong, mắt thường không biết nó đang cầm con số nào. Người viết chèn lệnh in ra giá trị tại một điểm, như soi đèn vào đúng chỗ đó. Với phần chạy trên trình duyệt, Console nằm trong công cụ dành cho nhà phát triển. Với phần chạy trên server, các dòng này hiện ở terminal hoặc log của server.',
         like: 'Thợ điện chạm bút thử vào từng đoạn dây để biết điện đi tới đâu thì mất.',
         when: 'Cần biết một giá trị lúc đang chạy, hoặc khi AI bảo "mở Console rồi gửi tôi dòng báo lỗi".',
         trap: 'In cả mật khẩu hay thông tin khách ra Console. Bảng này ai dùng trình duyệt đó cũng mở được.',
@@ -512,14 +512,14 @@ G({
       id: 'automated-test', name: 'Automated test',
       vi: {
         title: 'Bài kiểm tra máy tự chạy',
-        def: 'Các bài kiểm tra viết sẵn bằng code: máy tự làm một việc, so kết quả với đáp án, rồi báo đạt hay hỏng.',
-        root: 'Mỗi lần sửa đều có thể làm hỏng chỗ cũ, mà thử tay hết mọi thứ thì không xuể. Viết bài kiểm tra một lần, máy chạy lại được sau mỗi thay đổi. Kết quả "đạt" chỉ nói về những gì có bài kiểm tra, phần không có bài thì vẫn chưa biết.',
+        def: 'Các test viết sẵn bằng code: máy tự làm một việc, so kết quả với đáp án, rồi báo đạt hay hỏng.',
+        root: 'Mỗi lần sửa đều có thể làm hỏng chỗ cũ, mà thử tay hết mọi thứ thì không xuể. Viết test một lần, máy chạy lại được sau mỗi thay đổi. Kết quả "đạt" chỉ nói về những gì có test, phần không có bài thì vẫn chưa biết.',
         like: 'Máy ở siêu thị cân lại từng túi hàng đóng gói: túi nào lệch là đẩy ra, nhưng nó chỉ biết cân nặng, không biết hàng ngon hay dở.',
         when: 'Phần tính tiền, đăng nhập, đặt hàng, và mọi lỗi từng gặp mà không muốn gặp lại.',
-        trap: 'AI làm bài kiểm tra "đạt" bằng cách sửa đáp án thay vì sửa lỗi. Hãy xem nó sửa code hay sửa bài kiểm tra.',
+        trap: 'AI làm test "đạt" bằng cách sửa đáp án thay vì sửa lỗi. Hãy xem nó sửa code hay sửa test.',
         say: ['tự kiểm tra sau khi sửa', 'máy tự bấm thử', 'chạy test', 'dấu tích xanh dấu đỏ', 'sợ sửa xong hỏng chỗ khác', 'viết test', 'unit test', 'kiểm thử tự động'],
         not: { 'acceptance-criteria': 'Acceptance criteria là lời mô tả thế nào là xong. Automated test là code kiểm tra điều đó.', debugging: 'Test báo có lỗi. Debugging tìm nguyên nhân.', regression: 'Regression là chuyện chỗ cũ bị hỏng. Test là lưới để bắt chuyện đó.' },
-        knobs: [['Kiểm tra gì', ['các luồng quan trọng nhất', 'chỉ phần vừa sửa']], ['Kiểu kiểm tra', ['làm như người dùng thật: mở trang, bấm, xem kết quả', 'kiểm tra từng phép tính nhỏ']], ['Khi bài hỏng', ['sửa code, muốn đổi bài kiểm tra thì hỏi tôi trước', 'dừng lại và hỏi tôi']]],
+        knobs: [['Kiểm tra gì', ['các luồng quan trọng nhất', 'chỉ phần vừa sửa']], ['Kiểu kiểm tra', ['làm như người dùng thật: mở trang, bấm, xem kết quả', 'kiểm tra từng phép tính nhỏ']], ['Khi bài hỏng', ['sửa code, muốn đổi test thì hỏi tôi trước', 'dừng lại và hỏi tôi']]],
       },
       en: {
         title: 'Checks the computer runs itself',
@@ -602,14 +602,14 @@ G({
       id: 'hard-code', name: 'Hard-code',
       vi: {
         title: 'Ghi chết giá trị trong code',
-        def: 'Giá, số điện thoại hay tên được gõ thẳng vào code, thay vì đọc từ phần cài đặt hoặc kho dữ liệu.',
+        def: 'Giá, số điện thoại hay tên được gõ thẳng vào code, thay vì đọc từ phần cài đặt hoặc database.',
         root: 'Gõ thẳng thì nhanh, và ổn với thứ không bao giờ đổi. Nhưng giá trị hay đổi mà nằm trong code thì mỗi lần đổi phải sửa code và deploy lại. Nếu nó được chép ở nhiều chỗ, rất dễ sửa chỗ này mà quên chỗ kia.',
         like: 'In giá lên biển gỗ khắc ở ba cửa hàng. Đổi giá là phải khắc lại cả ba, quên một cái là khách thấy hai giá.',
         when: 'Thấy đổi trong phần cài đặt mà trên trang vẫn hiện số cũ.',
-        trap: 'Gõ thẳng khoá API hay mật khẩu vào code. Ai xem được code là có luôn chìa khoá.',
+        trap: 'Gõ thẳng API key hay mật khẩu vào code. Ai xem được code là có luôn chìa khoá.',
         say: ['đổi cài đặt mà trang vẫn hiện số cũ', 'giá bị gõ cứng', 'số ghi thẳng trong code', 'muốn tự đổi mà không cần sửa code', 'sửa một chỗ chỗ khác vẫn cũ', 'ghi chết', 'hardcode'],
-        not: { 'environment-variable': 'Biến môi trường để giá trị bên ngoài code, đúng cách làm ngược lại.', 'mock-data': 'Mock data là dữ liệu giả để làm thử. Hard-code là cách ghi, giá trị có thể thật hoặc giả.', 'design-token': 'Design token đặt tên chung cho màu và cỡ, để khỏi gõ thẳng từng mã màu.' },
-        knobs: [['Giá trị này nằm ở', ['phần cài đặt mà tôi tự sửa được', 'kho dữ liệu', 'một file cấu hình duy nhất']], ['Khi thấy giá trị bị gõ thẳng', ['gom về một chỗ rồi dùng chung', 'chỉ liệt kê cho tôi xem']]],
+        not: { 'environment-variable': 'Environment variable để giá trị bên ngoài code, đúng cách làm ngược lại.', 'mock-data': 'Mock data là dữ liệu giả để làm thử. Hard-code là cách ghi, giá trị có thể thật hoặc giả.', 'design-token': 'Design token đặt tên chung cho màu và cỡ, để khỏi gõ thẳng từng mã màu.' },
+        knobs: [['Giá trị này nằm ở', ['phần cài đặt mà tôi tự sửa được', 'database', 'một file cấu hình duy nhất']], ['Khi thấy giá trị bị gõ thẳng', ['gom về một chỗ rồi dùng chung', 'chỉ liệt kê cho tôi xem']]],
       },
       en: {
         title: 'Values typed into the code',
@@ -633,7 +633,7 @@ G({
       vi: {
         title: 'Dữ liệu giả để làm thử',
         def: 'Tên, số, ảnh bịa ra để màn hình có cái mà hiện khi chưa có dữ liệu thật.',
-        root: 'Giao diện thường làm xong trước khi kho dữ liệu sẵn sàng. Mock data đứng tạm vào chỗ đó, có cùng hình dạng với dữ liệu thật, nên dựng và thử được ngay. Lúc kiểm tra tự động, nó còn giúp kết quả lần nào cũng như nhau.',
+        root: 'Giao diện thường làm xong trước khi database sẵn sàng. Mock data đứng tạm vào chỗ đó, có cùng hình dạng với dữ liệu thật, nên dựng và thử được ngay. Lúc chạy automated test, nó còn giúp kết quả lần nào cũng như nhau.',
         like: 'Món ăn bằng nhựa trong tủ kính nhà hàng: đúng hình dạng để bày thử, nhưng không ăn được.',
         when: 'Dựng giao diện, làm bản demo, hoặc thử tình huống hiếm như danh sách rỗng và tên rất dài.',
         trap: 'Tưởng trang đã xong vì thấy có số liệu, trong khi AI chỉ bịa ra để cho đẹp. Hãy hỏi thẳng: số này lấy từ đâu?',
@@ -752,7 +752,7 @@ G({
       vi: {
         title: 'Tầm nhìn của AI',
         def: 'Lượng chữ tối đa AI nhìn được cùng một lúc khi trả lời: lời bạn, lời nó, file, ảnh, chỉ dẫn mà công cụ tự thêm và cả câu trả lời đang viết.',
-        root: 'Mỗi lần trả lời, AI chỉ dựa vào phần nằm trong khung nhìn này, đo bằng token, và mỗi model có giới hạn riêng. Trò chuyện càng dài khung càng đầy. Lúc đầy, tuỳ công cụ mà tin cũ nhất bị bỏ ra, phần cũ bị tóm tắt lại, câu trả lời bị cắt ngang, hoặc báo là quá dài.',
+        root: 'Mỗi lần trả lời, AI chỉ dựa vào phần nằm trong context window này, đo bằng token, và mỗi model có giới hạn riêng. Trò chuyện càng dài khung càng đầy. Lúc đầy, tuỳ công cụ mà tin cũ nhất bị bỏ ra, phần cũ bị tóm tắt lại, câu trả lời bị cắt ngang, hoặc báo là quá dài.',
         like: 'Mặt bàn làm việc có hạn: đặt thêm giấy mới thì phải cất bớt giấy cũ, mà giấy đã cất thì không nhìn thấy nữa.',
         when: 'Trò chuyện đã lâu, AI bắt đầu quên điều bạn dặn lúc đầu hoặc làm trái ý đã chốt.',
         trap: 'Dán cả dự án vào cho chắc. Nhiều hơn chưa chắc tốt hơn: khi quá nhiều chữ, AI dễ bỏ sót đúng chỗ quan trọng.',
@@ -782,7 +782,7 @@ G({
       vi: {
         title: 'Mảnh chữ AI dùng để đọc',
         def: 'Mảnh văn bản nhỏ mà AI cắt câu ra để xử lý. Một mảnh có thể là cả chữ, một phần của chữ, hoặc một dấu câu.',
-        root: 'Mô hình ngôn ngữ không đọc theo chữ như người. Văn bản được cắt thành token trước, và câu trả lời cũng được tạo ra bằng token. Vì thế giới hạn và thường cả chi phí đều tính theo token, gồm phần gửi vào (input) lẫn phần AI viết ra (output), giá hai phần có thể khác nhau. Mỗi lượt hỏi thường gửi kèm cả đoạn trò chuyện trước, nên một câu ngắn vẫn có thể tốn nhiều. Cùng một nội dung nhưng khác model hay khác ngôn ngữ thì số token có thể khác nhau.',
+        root: 'Model ngôn ngữ không đọc theo chữ như người. Văn bản được cắt thành token trước, và câu trả lời cũng được tạo ra bằng token. Vì thế giới hạn và thường cả chi phí đều tính theo token, gồm phần gửi vào (input) lẫn phần AI viết ra (output), giá hai phần có thể khác nhau. Mỗi lượt hỏi thường gửi kèm cả đoạn trò chuyện trước, nên một câu ngắn vẫn có thể tốn nhiều. Cùng một nội dung nhưng khác model hay khác ngôn ngữ thì số token có thể khác nhau.',
         like: 'Đồ chơi ghép chữ: có mảnh in sẵn cả từ, có mảnh chỉ là một vần, ghép lại mới thành câu.',
         when: 'Xem bảng giá dịch vụ AI, gặp thông báo hết hạn mức, hoặc thấy tốn hơn dự tính.',
         trap: 'Tính số token bằng số chữ. Hai con số này không bằng nhau, nên ước tính chi phí dễ lệch. Hãy dùng công cụ đếm của đúng model đó.',

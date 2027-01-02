@@ -40,6 +40,7 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
@@ -48,9 +49,9 @@
 <div class="pg-def"><p>Cùng một giao diện nhưng nền tối, chữ sáng. Có thể tự theo cài đặt của máy hoặc bật bằng nút.</p></div></div>
 <section class="pg-part"><h2>Bản chất</h2><div><p>Máy cho trang web biết người dùng thích sáng hay tối, trang dựa vào đó để chọn bộ màu. Đây là một bộ màu thứ hai được chọn riêng chứ không phải đảo ngược màu: bóng đổ khó thấy trên nền tối nên lớp nổi phải sáng hơn, còn chữ thường để trắng ngà cho đỡ chói.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Bảng đồng hồ xe hơi về đêm: vẫn các con số đó, nhưng nền tối và chữ sáng vừa đủ.</p></div></section>
-<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng dùng lâu, dùng buổi tối, hoặc người dùng đã đặt máy ở chế độ tối.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Ứng dụng dùng lâu, dùng buổi tối, hoặc người dùng đã đặt máy ở dark mode.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Chỉ đổi nền và chữ, quên logo, ảnh nền trắng và viền. Các mảng trắng còn sót lại chói lên giữa màn hình.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/backdrop/">Backdrop</a></b>: Backdrop là lớp tối tạm thời sau hộp thoại, không phải bộ màu của trang.</p><p><b><a href="/vi/design-token/">Design token</a></b>: Design token là cách đặt tên giá trị, nhờ đó việc đổi sang bộ màu tối dễ hơn.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/backdrop/">Backdrop</a></b>: Backdrop là lớp tối tạm thời sau modal, không phải bộ màu của trang.</p><p><b><a href="/vi/design-token/">Design token</a></b>: Design token là cách đặt tên giá trị, nhờ đó việc đổi sang bộ màu tối dễ hơn.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Dark mode (giao diện nền tối).
 Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói nó nằm ở màn hình nào và đang sai gì, nên hỏi tôi trước khi làm.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme" target="_blank" rel="noopener">MDN: prefers-color-scheme</a><a href="https://web.dev/articles/prefers-color-scheme" target="_blank" rel="noopener">web.dev: prefers-color-scheme</a><a href="https://atlassian.design/foundations/elevation" target="_blank" rel="noopener">Atlassian Design: Elevation</a></p></div></section>
@@ -78,6 +79,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

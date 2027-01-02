@@ -8,7 +8,7 @@ G({
       vi: {
         title: 'Trang đích của chiến dịch',
         def: 'Trang người xem rơi thẳng vào sau khi bấm quảng cáo, email hay bài đăng. Trang chỉ nói một chuyện và mời làm một việc.',
-        root: 'Người bấm quảng cáo mang theo một kỳ vọng rất cụ thể. Trang này nối tiếp đúng lời hứa đó và bỏ bớt menu, liên kết thừa để không có lối rẽ. Trang chủ thì phải phục vụ mọi loại khách nên khó làm tốt việc này.',
+        root: 'Người bấm quảng cáo mang theo một kỳ vọng rất cụ thể. Trang này nối tiếp đúng lời hứa đó và bỏ bớt menu, link thừa để không có lối rẽ. Trang chủ thì phải phục vụ mọi loại khách nên khó làm tốt việc này.',
         like: 'Tờ rơi ghi "Giảm 20% áo khoác", bước vào là gặp ngay quầy áo khoác giảm 20%, không phải đi hỏi cả toà nhà.',
         when: 'Chạy quảng cáo, mở bán sản phẩm mới, thu đăng ký cho một sự kiện.',
         trap: 'Dẫn quảng cáo về trang chủ. Khách không thấy ưu đãi vừa đọc nên dễ thoát ra, tiền quảng cáo coi như mất.',
@@ -65,7 +65,7 @@ G({
       vi: {
         title: 'Đăng nhập',
         def: 'Màn hình nhập email và mật khẩu, hoặc bấm tiếp tục bằng Google, để vào tài khoản của mình.',
-        root: 'Trang web không tự biết bạn là ai, nên bạn phải đưa ra bằng chứng. Khớp rồi thì máy chủ cấp cho trình duyệt một phiên làm việc, giống một tấm vé, để các trang sau không phải hỏi lại.',
+        root: 'Trang web không tự biết bạn là ai, nên bạn phải đưa ra bằng chứng. Khớp rồi thì server cấp cho trình duyệt một session, giống một tấm vé, để các trang sau không phải hỏi lại.',
         like: 'Trình giấy tờ ở quầy lễ tân một lần rồi nhận thẻ khách, sau đó cứ quẹt thẻ mà đi.',
         when: 'Trang có dữ liệu riêng của từng người. Chỉ xem hay mua một lần thì chưa chắc cần.',
         trap: 'Báo riêng "Email này chưa đăng ký". Kẻ xấu dựa vào đó dò ra ai có tài khoản, nên chỉ báo chung là email hoặc mật khẩu không đúng.',
@@ -121,10 +121,10 @@ G({
       vi: {
         title: 'Thanh toán đơn hàng',
         def: 'Các bước từ giỏ hàng tới lúc đặt xong: địa chỉ, cách giao, cách trả tiền, xem lại tổng tiền.',
-        root: 'Khách đã muốn mua, việc của luồng này là đừng làm họ đổi ý. Hai lý do bỏ giỏ hay gặp là phí phát sinh cao và bị bắt tạo tài khoản, nên tổng tiền phải hiện sớm và nên cho mua không cần đăng ký. Phần nhập thẻ nên giao cho cổng thanh toán, để số thẻ không đi qua hay nằm lại trên máy chủ của bạn.',
+        root: 'Khách đã muốn mua, việc của luồng này là đừng làm họ đổi ý. Hai lý do bỏ giỏ hay gặp là phí phát sinh cao và bị bắt tạo tài khoản, nên tổng tiền phải hiện sớm và nên cho mua không cần đăng ký. Phần nhập thẻ nên giao cho cổng thanh toán, để số thẻ không đi qua hay nằm lại trên server của bạn.',
         like: 'Quầy thu ngân: đọc đủ tiền trước khi khách rút ví, không bắt làm thẻ thành viên mới cho mua.',
         when: 'Bán hàng, đặt vé, đặt phòng, mọi thứ có thu tiền.',
-        trap: 'Nút Đặt hàng không khoá lại sau khi bấm, máy chủ cũng không chặn đơn trùng. Mạng chậm, khách bấm thêm lần nữa và có thể thành hai đơn.',
+        trap: 'Nút Đặt hàng không khoá lại sau khi bấm, server cũng không chặn đơn trùng. Mạng chậm, khách bấm thêm lần nữa và có thể thành hai đơn.',
         say: ['trang thanh toán', 'các bước đặt hàng', 'điền địa chỉ giao hàng', 'nhập thẻ để trả tiền', 'phí ship hiện ra ở cuối', 'mua không cần tài khoản', 'bấm hai lần bị hai đơn', 'giỏ hàng tới thanh toán'],
         not: { 'pricing-table': 'Pricing table là chỗ so gói để chọn. Checkout là chỗ trả tiền cho thứ đã chọn.', wizard: 'Wizard là kiểu chia bước. Checkout có thể dùng wizard hoặc gộp trong một trang.', paywall: 'Paywall chặn lại để mời trả tiền. Checkout là khi khách đã đồng ý trả.' },
         knobs: [['Tài khoản', ['mua không cần tài khoản, mời tạo sau khi đặt xong', 'bắt buộc đăng nhập']], ['Tổng tiền', ['luôn hiện, đã gồm phí giao', 'hiện tiền hàng trước, cộng phí giao ngay khi có địa chỉ']], ['Nhập thẻ', ['trang hoặc ô nhập của cổng thanh toán, web mình không nhận và không lưu số thẻ', 'không nhận thẻ, trả tiền khi nhận hàng hoặc chuyển khoản']]],
@@ -349,7 +349,7 @@ G({
       vi: {
         title: 'Chỗ chặn để mời trả tiền',
         def: 'Đang đọc hoặc đang dùng thì nội dung mờ đi, một khung hiện ra mời mua gói để đi tiếp.',
-        root: 'Cách hay gặp là cho thử một phần để người ta thấy giá trị rồi mới mời trả tiền. Cái khung chỉ là phần nhìn thấy, chốt chặn thật nằm ở máy chủ: phải kiểm tra gói của người dùng trước khi gửi nội dung đi.',
+        root: 'Cách hay gặp là cho thử một phần để người ta thấy giá trị rồi mới mời trả tiền. Cái khung chỉ là phần nhìn thấy, chốt chặn thật nằm ở server: phải kiểm tra gói của người dùng trước khi gửi nội dung đi.',
         like: 'Hiệu sách cho đọc thử chương đầu, các chương sau để trong quầy, trả tiền mới đưa.',
         when: 'Báo, khoá học, ứng dụng có phần miễn phí và phần trả tiền.',
         trap: 'Gửi cả bài về máy rồi chỉ che bằng lớp mờ. Ai biết chút kỹ thuật là mở ra đọc hết miễn phí.',

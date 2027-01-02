@@ -40,6 +40,7 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
@@ -49,8 +50,8 @@
 <section class="pg-part"><h2>Bản chất</h2><div><p>Dữ liệu có thể mất vì xoá nhầm, vì một lần sửa cấu trúc sai, vì bị mã độc khoá hay vì mất tài khoản dịch vụ. Bản sao chỉ cứu được khi nó đủ mới, không bị mất cùng lúc với bản gốc, và khôi phục được thật. Chưa từng khôi phục thử thì chưa biết nó có dùng được không.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Chìa khoá dự phòng gửi nhà người thân. Phải thử tra vào ổ một lần mới biết chìa có mở được.</p></div></section>
 <section class="pg-part"><h2>Thường gặp khi</h2><div><p>Ngay khi trang bắt đầu giữ dữ liệu không thể tạo lại: đơn hàng, khách, bài viết. Và trước mỗi lần sửa lớn vào database.</p></div></section>
-<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tin là dịch vụ tự lo. Có gói không tự sao lưu, có bản sao chỉ chứa database mà không có ảnh, tệp khách tải lên, và đến lúc cần mới biết.</p></div></section>
-<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/rollback/">Rollback</a></b>: Rollback đưa mã của trang về bản trước. Nó không tự lấy lại dữ liệu đã mất.</p><p><b><a href="/vi/migration/">Database migration</a></b>: Migration là một lần đổi cấu trúc database. Backup là bản sao để lỡ hỏng còn quay lại. <a href="/vi/backup-vs-migration/">So sánh với Backup</a></p></div></section>
+<section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Tin là dịch vụ tự lo. Có gói không tự backup, có bản sao chỉ chứa database mà không có ảnh, file khách tải lên, và đến lúc cần mới biết.</p></div></section>
+<section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/rollback/">Rollback</a></b>: Rollback đưa code của trang về bản trước. Nó không tự lấy lại dữ liệu đã mất.</p><p><b><a href="/vi/migration/">Database migration</a></b>: Migration là một lần đổi cấu trúc database. Backup là bản sao để lỡ hỏng còn quay lại. <a href="/vi/backup-vs-migration/">So sánh với Backup</a></p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Kiểm tra dự án của tôi về Backup (bản sao dự phòng dữ liệu).
 Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chưa ổn, nên làm gì trước. Chưa sửa gì cho tới khi tôi đồng ý.</output></div></section>
 <section class="pg-part"><h2>Đối chiếu với nguồn gốc</h2><div><p class="pg-srcs"><a href="https://www.cisa.gov/stopransomware/ransomware-guide" target="_blank" rel="noopener">CISA: #StopRansomware Guide</a><a href="https://supabase.com/docs/guides/platform/backups" target="_blank" rel="noopener">Supabase Docs: Database backups</a></p></div></section>
@@ -78,6 +79,7 @@ Cho tôi biết bằng lời thường: hiện đang thế nào, chỗ nào chư
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

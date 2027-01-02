@@ -40,15 +40,16 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="begin" hidden></div>
   <div id="signs" hidden></div>
   <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/trang-thai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Trạng thái</a></p><h1 tabindex="-1">Validation error</h1><p>Báo lỗi ngay ở ô nhập</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-validation-error"><div class="panel abs fm"><b>Số điện thoại</b><div class="ho sel"><div class="fld">0900 123<i class="er t-show"></i></div><div class="msg row t-show" style="--dy:-5px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v5M12 17.5h.01"/></svg>Cần đủ 10 số, đang thiếu 3 số</div></div><span class="btn">Đặt hàng</span></div><svg class="ptr" style="left:196px;top:156px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
 <div class="pg-def"><p>Ô nhập viền đỏ kèm dòng chữ ngay bên dưới, nói chỗ nào sai và sửa thế nào.</p></div></div>
-<section class="pg-part"><h2>Bản chất</h2><div><p>Máy so thứ bạn gõ với quy tắc đã đặt, ví dụ số di động phải đủ 10 số, và chặn lại trước khi dữ liệu sai được lưu. Dòng báo nằm sát ô để vừa nhìn vừa sửa. Phía máy chủ vẫn phải kiểm lại lần nữa, vì phần kiểm trên trang có thể bị bỏ qua.</p></div></section>
+<section class="pg-part"><h2>Bản chất</h2><div><p>Máy so thứ bạn gõ với quy tắc đã đặt, ví dụ số di động phải đủ 10 số, và chặn lại trước khi dữ liệu sai được lưu. Dòng báo nằm sát ô để vừa nhìn vừa sửa. Phía server vẫn phải kiểm lại lần nữa, vì phần kiểm trên trang có thể bị bỏ qua.</p></div></section>
 <section class="pg-part"><h2>Giống như</h2><div><p>Nhân viên ngân hàng chỉ đúng vào ô bạn điền thiếu, thay vì trả lại cả tờ và nói &quot;sai rồi&quot;.</p></div></section>
-<section class="pg-part"><h2>Dùng khi</h2><div><p>Mọi biểu mẫu có ô bắt buộc hoặc ô cần đúng định dạng.</p></div></section>
+<section class="pg-part"><h2>Dùng khi</h2><div><p>Mọi form có ô bắt buộc hoặc ô cần đúng định dạng.</p></div></section>
 <section class="pg-part"><h2>Lỗi hay gặp</h2><div><p>Báo đỏ khi người ta còn đang gõ dở, hoặc chỉ ghi &quot;Không hợp lệ&quot; mà không nói sửa ra sao.</p></div></section>
 <section class="pg-part"><h2>Dễ nhầm với</h2><div><p><b><a href="/vi/error-page/">Error page</a></b>: Error page là cả trang bị lỗi, không phải một ô nhập.</p><p><b><a href="/vi/disabled/">Disabled</a></b>: Disabled là chưa cho dùng, còn lỗi này là đã nhập nhưng sai.</p><p><b><a href="/vi/toast/">Toast</a></b>: Toast tự biến mất nên không hợp để báo ô nào sai.</p></div></section>
 <section class="pg-part"><h2>Nói với AI thế nào</h2><div><output>Sửa Validation error (báo lỗi ngay ở ô nhập).
@@ -78,6 +79,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
 <script src="/signs.js"></script>
+<script src="/start.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

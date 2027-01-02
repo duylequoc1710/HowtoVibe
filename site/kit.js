@@ -53,9 +53,10 @@ const SKIP_BARE = new Set([...SKIP].map(bare));
 let INDEX;
 const terms = () => GROUPS.flatMap(g => g.terms);
 const signs = () => typeof SIGNS === 'undefined' ? [] : SIGNS; // site/signs.js
+const starts = () => typeof START === 'undefined' ? [] : [START]; // site/start.js
 const isSign = t => !!t[LANGS[0]].why;
 function buildIndex() {
-  const rows = [...terms(), ...signs()].map(t => ({ t, fields: LANGS.flatMap(l => [[t[l].name || t.name + ' ' + t[l].title, 4], [t[l].say.join(' , '), 3], [t[l].def, 1], [t[l].root || '', .5]]).map(([s, weight]) => {
+  const rows = [...terms(), ...signs(), ...starts()].map(t => ({ t, fields: LANGS.flatMap(l => [[t[l].name || t.name + ' ' + t[l].title, 4], [t[l].say.join(' , '), 3], [t[l].def, 1], [t[l].root || '', .5]]).map(([s, weight]) => {
     const raw = words(s); return { raw, plain: raw.map(bare), weight };
   }) }));
   const seen = {};

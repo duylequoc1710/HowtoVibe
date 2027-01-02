@@ -40,10 +40,10 @@ G({
         root: 'Hàng ngang nhanh hết chỗ, còn cột dọc thêm mục chỉ việc nối xuống dưới. Tên mục thẳng hàng bên trái nên mắt lướt từ trên xuống rất nhanh. Đổi lại, cột này lấy mất một phần chiều rộng của nội dung.',
         like: 'Dãy nhãn dán bên mép tập hồ sơ, muốn thêm phần mới thì dán thêm một nhãn bên dưới.',
         when: 'Phần mềm quản lý, trang quản trị, tài liệu hướng dẫn có nhiều mục và dùng trên máy tính.',
-        trap: 'Thu cột lại chỉ còn biểu tượng không có chữ. Người dùng phải đoán hoặc rê chuột từng cái mới biết là gì.',
+        trap: 'Thu cột lại chỉ còn icon không có chữ. Người dùng phải đoán hoặc rê chuột từng cái mới biết là gì.',
         say: ['menu bên trái', 'cột menu dọc', 'thanh bên', 'danh sách mục bên trái màn hình', 'menu trang quản trị', 'thu gọn menu bên trái', 'sidebar'],
         not: { navbar: 'Navbar nằm ngang trên đầu, hợp với ít mục.', drawer: 'Drawer chỉ trượt ra khi được gọi, side nav nằm sẵn ở đó.', 'table-of-contents': 'Table of contents dẫn tới các phần trong cùng một trang.' },
-        knobs: [['Độ rộng', ['đủ chỗ cho biểu tượng và chữ, ví dụ 240px', 'thu gọn được, lúc thu chỉ còn biểu tượng']], ['Khi nhiều mục', ['chia nhóm có tiêu đề', 'mục con xổ ra khi bấm']], ['Trên điện thoại', ['ẩn đi, mở bằng nút ba gạch', 'đổi thành thanh ở đáy']]],
+        knobs: [['Độ rộng', ['đủ chỗ cho icon và chữ, ví dụ 240px', 'thu gọn được, lúc thu chỉ còn icon']], ['Khi nhiều mục', ['chia nhóm có tiêu đề', 'mục con xổ ra khi bấm']], ['Trên điện thoại', ['ẩn đi, mở bằng nút ba gạch', 'đổi thành thanh ở đáy']]],
       },
       en: {
         title: 'Menu down the left side',
@@ -94,14 +94,14 @@ G({
       id: 'tab-bar', name: 'Tab bar',
       vi: {
         title: 'Thanh mục dưới đáy ứng dụng',
-        def: 'Hàng vài biểu tượng kèm chữ ở đáy ứng dụng điện thoại, chạm vào là chuyển sang khu khác.',
+        def: 'Hàng vài icon kèm chữ ở đáy ứng dụng điện thoại, chạm vào là chuyển sang khu khác.',
         root: 'Những khu dùng nhiều nhất được bày sẵn ở vùng ngón cái dễ với, lúc nào cũng nhìn thấy. Vì bề ngang có hạn, nó chỉ chứa được khoảng 3 đến 5 mục, và mỗi mục là một nơi để đến chứ không phải một lệnh.',
         like: 'Dãy nút tầng trong thang máy: ít nút, luôn ở đó, bấm là tới.',
         when: 'Ứng dụng điện thoại có 3 đến 5 khu quan trọng ngang nhau.',
         trap: 'Nhồi 6, 7 mục vào. Chữ bị cắt, ô chạm nhỏ nên hay bấm nhầm.',
         say: ['thanh dưới đáy màn hình', 'menu dưới cùng của app', 'hàng icon ở dưới', 'thanh có trang chủ, tìm kiếm, tài khoản', 'thanh bị che mất nội dung cuối', 'bottom navigation', 'menu đáy'],
         not: { tabs: 'Tabs đổi nội dung bên trong một trang, tab bar chuyển cả khu của ứng dụng.', navbar: 'Navbar nằm trên đầu website.', 'bottom-sheet': 'Bottom sheet trượt lên khi cần rồi đóng lại.' },
-        knobs: [['Số mục', ['4 mục', '3 mục', '5 mục']], ['Mỗi mục có', ['biểu tượng và chữ', 'chỉ biểu tượng']], ['Khi cuộn', ['luôn đứng yên', 'ẩn khi cuộn xuống, hiện khi cuộn lên']]],
+        knobs: [['Số mục', ['4 mục', '3 mục', '5 mục']], ['Mỗi mục có', ['icon và chữ', 'chỉ icon']], ['Khi cuộn', ['luôn đứng yên', 'ẩn khi cuộn xuống, hiện khi cuộn lên']]],
       },
       en: {
         title: 'Section bar at the bottom',
@@ -211,7 +211,7 @@ G({
       vi: {
         title: 'Cuộn tới đâu tải tới đó',
         def: 'Kéo gần hết danh sách thì nội dung mới tự nối thêm bên dưới, không phải bấm sang trang.',
-        root: 'Trang theo dõi xem bạn đã cuộn gần đáy chưa, gần tới thì gọi máy chủ xin phần tiếp theo rồi nối vào cuối. Vì danh sách cứ dài ra nên thanh cuộn ngắn lại dần, và cũng không có số trang nào để nhớ chỗ mà quay lại.',
+        root: 'Trang theo dõi xem bạn đã cuộn gần đáy chưa, gần tới thì gọi server xin phần tiếp theo rồi nối vào cuối. Vì danh sách cứ dài ra nên thanh cuộn ngắn lại dần, và cũng không có số trang nào để nhớ chỗ mà quay lại.',
         like: 'Đi chợ đêm không đánh số gian hàng: cứ đi là có gian mới, nhưng muốn quay lại đúng gian lúc nãy thì khó.',
         when: 'Nội dung xem để giải trí, lướt không mục đích: bảng tin, ảnh, video ngắn.',
         trap: 'Dùng cho trang có thông tin quan trọng ở chân trang. Cứ gần tới đáy là nội dung mới đẩy nó xuống, rất khó bấm trúng.',
@@ -270,7 +270,7 @@ G({
       vi: {
         title: 'Làm lần lượt từng bước',
         def: 'Một việc dài được chia thành bước 1, 2, 3. Mỗi màn hình hỏi vài câu, xong thì bấm nút để sang bước sau.',
-        root: 'Một biểu mẫu dài dễ làm người ta nản, còn mỗi lần vài câu thì thấy nhẹ hơn hẳn. Chia bước còn cho phép câu trả lời ở bước trước quyết định bước sau hỏi gì. Dãy số ở trên cho biết còn bao xa.',
+        root: 'Một form dài dễ làm người ta nản, còn mỗi lần vài câu thì thấy nhẹ hơn hẳn. Chia bước còn cho phép câu trả lời ở bước trước quyết định bước sau hỏi gì. Dãy số ở trên cho biết còn bao xa.',
         like: 'Làm thủ tục ở sân bay: quầy vé, soi hành lý, cửa lên máy bay. Xong chặng này mới tới chặng kế.',
         when: 'Việc lâu lâu mới làm một lần và người làm chưa quen: cài đặt lần đầu, mở cửa hàng, đăng ký dịch vụ.',
         trap: 'Bấm quay lại bước trước thì mất hết những gì đã nhập. Nhiều người sẽ bỏ luôn.',
