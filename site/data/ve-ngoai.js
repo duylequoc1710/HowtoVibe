@@ -1,7 +1,7 @@
 G({
   id: 'g-ve-ngoai',
   vi: { name: 'Vẻ ngoài', note: 'Mắt người bị hút bởi sự khác biệt: to giữa nhỏ, đậm giữa nhạt, nổi giữa phẳng. Chữ, màu, viền và bóng đều là cách tạo khác biệt có chủ ý, để người xem biết nên nhìn vào đâu trước.' },
-  en: { name: 'Look', note: 'The eye is drawn to difference: big among small, dark among pale, raised among flat. Type, color, borders and shadows are all ways to create difference on purpose, so people know where to look first.' },
+  en: { slug: 'look', name: 'Look', note: 'The eye is drawn to difference: big among small, dark among pale, raised among flat. Type, color, borders and shadows are all ways to create difference on purpose, so people know where to look first.' },
   terms: [
     {
       id: 'font-family', name: 'Font family',

@@ -9,7 +9,7 @@ const base = `.stage{inset:0}.spot{left:70px;top:19px;width:180px;height:162px}.
 G({
   id: 'g-phong-cach',
   vi: { name: 'Phong cách giao diện', note: 'Cùng một màn hình có thể mặc nhiều bộ áo. Mỗi phong cách là một nhóm lựa chọn đi cùng nhau về màu, bóng, viền và khoảng trống, và thường ra đời để sửa chỗ dở của phong cách trước. Gọi đúng tên thì AI hiểu bạn muốn cả bộ, không phải đoán từng món.' },
-  en: { name: 'Interface styles', note: 'The same screen can wear many outfits. Each style is a set of choices about color, shadow, borders and space that belong together, and it often appeared to fix what was wrong with the one before. Say the right name and AI knows you want the whole set instead of guessing piece by piece.' },
+  en: { slug: 'interface-styles', name: 'Interface styles', note: 'The same screen can wear many outfits. Each style is a set of choices about color, shadow, borders and space that belong together, and it often appeared to fix what was wrong with the one before. Say the right name and AI knows you want the whole set instead of guessing piece by piece.' },
   terms: [
     {
       id: 'skeuomorphism', name: 'Skeuomorphism',

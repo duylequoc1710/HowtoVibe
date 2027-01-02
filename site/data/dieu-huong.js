@@ -1,7 +1,7 @@
 G({
   id: 'g-dieu-huong',
   vi: { name: 'Điều hướng', note: 'Mọi kiểu điều hướng đều trả lời ba câu: tôi đang ở đâu, còn đi được đâu, quay lại bằng cách nào. Chọn kiểu nào là tuỳ số mục nhiều hay ít và màn hình rộng hay hẹp.' },
-  en: { name: 'Navigation', note: 'All navigation answers three questions: where am I, where can I go, and how do I get back. Which kind to use depends on how many places there are and how wide the screen is.' },
+  en: { slug: 'navigation', name: 'Navigation', note: 'All navigation answers three questions: where am I, where can I go, and how do I get back. Which kind to use depends on how many places there are and how wide the screen is.' },
   terms: [
     {
       id: 'navbar', name: 'Navbar',

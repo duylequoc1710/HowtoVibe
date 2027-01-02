@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Pull request hay Merge conflict? | HowtoVibe</title>
+<meta name="description" content="Pull request là nơi xin gộp. Conflict là thứ chặn việc gộp đó. Merge conflict là lúc gộp bị vướng vì hai bên sửa cùng một chỗ.">
+<meta property="og:title" content="Pull request hay Merge conflict?">
+<meta property="og:description" content="Pull request là nơi xin gộp. Conflict là thứ chặn việc gộp đó. Merge conflict là lúc gộp bị vướng vì hai bên sửa cùng một chỗ.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/pull-request-vs-merge-conflict/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/pull-request-vs-merge-conflict/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/pull-request-vs-merge-conflict/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/pull-request-vs-merge-conflict/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-pull-request{.pr{width:272px;display:grid;gap:9px;padding:13px}.swap{display:grid;justify-items:end}.swap>*{grid-area:1/1}.ok{gap:4px}.diff{border:1px solid var(--d-line);border-radius:6px;padding:7px 9px;display:grid;gap:4px;font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.bad{color:var(--d-bad)}.good{color:var(--d-good)}.say{background:var(--d-fill);border-radius:7px;padding:4px 7px;font-size:11px;white-space:nowrap}}.d-merge-conflict{.who{top:16px;width:126px;display:grid;gap:6px;padding:9px}.code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.swap{display:grid}.swap>*{grid-area:1/1}.mid2{display:grid;place-items:center}.both{padding:5px;display:grid;gap:4px}.hl{display:flex;gap:.6ch;background:var(--d-fill);border-radius:5px;padding:4px 8px}.keep{left:0;right:0;top:179px;display:flex;justify-content:center;gap:5px;font-weight:600;font-size:11.5px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/pull-request-vs-merge-conflict/">VI</a> <a lang="en" href="/en/pull-request-vs-merge-conflict/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/pull-request/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Pull request</a></p><h1 tabindex="-1">Pull request hay Merge conflict?</h1>
+<div class="pg-why"><p>Pull request là nơi xin gộp. Conflict là thứ chặn việc gộp đó.</p><p>Merge conflict là lúc gộp bị vướng vì hai bên sửa cùng một chỗ.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/pull-request/"><div class="pic" aria-hidden="true"><div class="d d-pull-request"><div class="abs" style="left:24px;top:18px"><div class="panel sel pr"><div class="row"><b>Làm nút mua to hơn</b><span class="swap push"><span class="pill t-hide">Chờ duyệt</span><span class="pill t-show ok"><svg class="ic" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Đã duyệt</span></span></div><div class="row small mute" style="gap:5px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 5-12 3-12 7"/></svg>nut-mua<svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>main</div><div class="diff"><div class="bad">− nút rộng 60</div><div class="good">+ nút rộng 120</div></div><div class="row"><i class="av">B</i><span class="say t-show">Dễ bấm hơn rồi, gộp đi</span><span class="swap push"><span class="btn off t-hide">Merge</span><span class="btn t-show">Merge</span></span></div></div></div></div></div><h2>Pull request</h2><p>Đề nghị gộp thay đổi</p></a></div><div><a href="/vi/merge-conflict/"><div class="pic" aria-hidden="true"><div class="d d-merge-conflict"><div class="panel abs who" style="left:18px"><div class="row"><i class="av">A</i>An sửa</div><div class="code">giá = <b>90k</b></div></div><div class="panel abs who" style="left:176px"><div class="row"><i class="av">B</i>Bình sửa</div><div class="code">giá = <b>120k</b></div></div><svg class="abs t-show" style="left:0;top:0;--dy:-6px" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M81 84v16M77 96l4 5 4-5M239 84v16M235 96l4 5 4-5"/></svg><div class="abs" style="left:64px;top:109px;width:192px"><div class="swap"><div class="panel t-hide mid2"><span class="code">giá = 100k</span></div><div class="t-show"><div class="panel sel both"><div class="code hl">giá = <b>90k</b><span class="push mute">A</span></div><div class="code hl">giá = <b>120k</b><span class="push mute">B</span></div></div></div></div></div><div class="abs t-show keep"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v5M12 17.5h.01"/></svg>Giữ dòng nào?</div></div></div><h2>Merge conflict</h2><p>Hai bên sửa cùng một chỗ</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Pull request</b><p>Một trang cho xem các chỗ vừa thêm, vừa bớt trên một nhánh, để người khác đọc, góp ý và đồng ý trước khi gộp.</p></div><div><b>Merge conflict</b><p>Lúc gộp hai nhánh, công cụ dừng lại và hỏi: cùng một chỗ có hai nội dung khác nhau, giữ cái nào?</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Pull request</b><p>Đưa bản nháp hợp đồng có tô chỗ sửa cho đối tác xem, hai bên đồng ý rồi mới thay bản cũ.</p></div><div><b>Merge conflict</b><p>Hai người cùng sửa giờ hẹn trên hai bản photo của một tờ lịch. Lúc gộp lại phải hỏi nhau giờ nào mới đúng.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Pull request</b><p>Xong việc trên một nhánh, hoặc khi AI làm xong và cần bạn xem trước khi nhận.</p></div><div><b>Merge conflict</b><p>Nhiều người, hoặc nhiều phiên AI, cùng sửa một file trên các nhánh khác nhau.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

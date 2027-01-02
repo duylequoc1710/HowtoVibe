@@ -52,13 +52,15 @@ let state = { id: '', act: 'fix', picks: [], where: '', now: '', q: '', open: fa
 const scrolled = {};
 const u = key => UI[LANG][key];
 const VS = '-vs-', HOME = 'tat-ca';
-// Trên website, mỗi mục có địa chỉ thật /vi/modal/ (tệp do tools/pages.mjs tạo), màn hình khác dùng #. Mở từ tệp hoặc trong artifact thì mọi thứ dùng #.
+// Trên website, mục, chủ đề và cặp dễ nhầm có địa chỉ thật /vi/modal/ (tệp do tools/pages.mjs tạo), màn hình khác dùng #. Mở từ tệp hoặc trong artifact thì mọi thứ dùng #.
 const ROOT = location.protocol.startsWith('http') && !window.claude && document.currentScript?.src ? new URL('.', document.currentScript.src).pathname : '';
-const addr = id => !ROOT ? `#${id || HOME}` : byId[id] ? `${ROOT}${LANG}/${id}/` : ROOT + (id && `#${id}`);
-const pair = id => { const [a, b] = id.split(VS).map(x => byId[x]); return a && b && a !== b ? [a, b] : null; };
+// Cặp có trang riêng luôn xếp theo thứ tự trong từ điển, để mỗi cặp chỉ có một địa chỉ.
+const pair = id => { const [a, b] = id.split(VS).map(x => byId[x]); return !a || !b || a === b ? null : isTwin(a, b) && all.indexOf(a) > all.indexOf(b) ? [b, a] : [a, b]; };
+const pageOf = id => { const g = GROUPS.find(x => x.id === id), p = pair(id); return byId[id] ? id : g ? slugOf(g, LANG) : p && isTwin(...p) ? p.map(t => t.id).join(VS) : ''; };
+const addr = id => !ROOT ? `#${id || HOME}` : pageOf(id) ? `${ROOT}${LANG}/${pageOf(id)}/` : ROOT + (id && `#${id}`);
 const viewOf = id => byId[id] ? 'term' : pair(id) ? 'pair' : GROUPS.some(g => g.id === id) ? 'topic' : id === LENS ? 'layers' : id === HOME ? 'home' : '';
 const inPath = () => ROOT && location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length).split('/') : [];
-const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); return viewOf(id) ? id : LANGS.includes(l) && byId[own] ? own : HOME; };
+const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); if (viewOf(id)) return id; if (!LANGS.includes(l) || !own) return HOME; return byId[own] || pair(own) ? own : GROUPS.find(g => LANGS.some(x => slugOf(g, x) === own))?.id || HOME; };
 
 document.head.append(Object.assign(document.createElement('style'), { textContent: all.map(t => (t.css ? `.d-${t.id}{${t.css}}` : '') + (t.frames || '')).join('\n') }));
 const fit = new ResizeObserver(list => { for (const e of list) { const w = e.contentRect.width; if (e.target.classList.contains('sx')) { const narrow = w < 600 && !e.target.closest('.pic'); e.target.classList.toggle('narrow', narrow); e.target.style.setProperty('--z', w / (narrow ? 390 : 1040)); continue; } e.target.style.setProperty('--z', e.target.classList.contains('fit') ? Math.min(w / (w <= 600 ? 380 : 760), 1.35) : w / 320); } });

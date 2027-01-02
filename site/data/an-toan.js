@@ -3,7 +3,7 @@ const row = t => `<div class="row" style="gap:5px">${ic('file', 11)}${t}</div>`;
 G({
   id: 'g-an-toan',
   vi: { name: 'An toàn và dữ liệu', note: 'Trang chạy được chưa có nghĩa là dữ liệu của bạn và của khách đã an toàn. Nhóm này gọi tên từng lớp bảo vệ để bạn biết cần nhờ AI dựng gì và kiểm gì trước khi mất tiền hoặc mất dữ liệu.' },
-  en: { name: 'Safety and data', note: 'A site that works is not yet a site that keeps your data and your customers safe. This group names each layer of protection so you know what to ask the AI to build and check before money or data is lost.' },
+  en: { slug: 'safety-and-data', name: 'Safety and data', note: 'A site that works is not yet a site that keeps your data and your customers safe. This group names each layer of protection so you know what to ask the AI to build and check before money or data is lost.' },
   terms: [
     {
       id: 'backup', name: 'Backup',

@@ -5,7 +5,7 @@ const tag = `.tag{background:var(--sel);color:var(--d-bg);font-size:10.5px;font-
 G({
   id: 'g-bo-cuc',
   vi: { name: 'Bố cục', note: 'Trên màn hình, mọi thứ đều là những chiếc hộp. Bố cục là việc quyết định hộp nào nằm trong hộp nào, cách nhau bao xa, và xếp lại ra sao khi màn hình đổi cỡ.' },
-  en: { name: 'Layout', note: 'Everything on a screen is a box. Layout decides which box sits inside which, how far apart they are, and how they rearrange when the screen changes size.' },
+  en: { slug: 'layout', name: 'Layout', note: 'Everything on a screen is a box. Layout decides which box sits inside which, how far apart they are, and how they rearrange when the screen changes size.' },
   terms: [
     {
       id: 'container', name: 'Container',

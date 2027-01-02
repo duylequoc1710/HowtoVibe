@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Grid hay Flexbox? | HowtoVibe</title>
+<meta name="description" content="Grid giữ thẳng cả hàng lẫn cột. Flexbox chỉ lo từng hàng một. Flexbox xếp theo một hàng hoặc một cột. Grid điều khiển cả hàng và cột cùng lúc.">
+<meta property="og:title" content="Grid hay Flexbox?">
+<meta property="og:description" content="Grid giữ thẳng cả hàng lẫn cột. Flexbox chỉ lo từng hàng một. Flexbox xếp theo một hàng hoặc một cột. Grid điều khiển cả hàng và cột cùng lúc.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/grid-vs-flexbox/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/grid-vs-flexbox/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/grid-vs-flexbox/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/grid-vs-flexbox/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-grid{.track{top:16px;width:72px;bottom:0;text-align:center;background:var(--d-fill);padding-top:2px}.tile{height:67px;padding:9px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;font-size:11.5px;white-space:nowrap}}.d-flexbox{.line{width:242px;height:32px;background:var(--d-bg)}.logo{left:3px;top:3px;width:26px;height:26px;display:grid;place-items:center;border-radius:7px;background:var(--d-fill)}.find{left:37px;top:3px;width:142px;height:26px;padding:0 9px;display:flex;align-items:center;gap:6px;background:var(--d-fill);border-radius:7px;white-space:nowrap;clip-path:inset(0 round 7px);animation-name:flexbox-grow}.spare{left:186px;right:0;top:3px;height:26px;border:1px dashed var(--d-mute);border-radius:7px}.note{top:97px;text-align:center;white-space:nowrap}}@keyframes flexbox-grow{0%,28%{clip-path:inset(0 58px 0 0 round 7px)}40%,88%{clip-path:inset(0 round 7px)}97%,to{clip-path:inset(0 58px 0 0 round 7px)}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/grid-vs-flexbox/">VI</a> <a lang="en" href="/en/grid-vs-flexbox/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/grid/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Grid</a></p><h1 tabindex="-1">Grid hay Flexbox?</h1>
+<div class="pg-why"><p>Grid giữ thẳng cả hàng lẫn cột. Flexbox chỉ lo từng hàng một.</p><p>Flexbox xếp theo một hàng hoặc một cột. Grid điều khiển cả hàng và cột cùng lúc.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/grid/"><div class="pic" aria-hidden="true"><div class="d d-grid"><div class="abs t-show track" style="left:50px"><span class="small mute">cột 1</span></div><div class="abs t-show track" style="left:130px"><span class="small mute">cột 2</span></div><div class="abs t-show track" style="left:210px"><span class="small mute">cột 3</span></div><div class="abs t-show" style="left:50px;top:42px;z-index:2"><div class="sel" style="width:232px;height:142px"></div></div><div class="abs" style="left:50px;top:42px"><div class="abs t-move" style="left:-18px;top:-9px;--dx:18px;--dy:9px"><div class="tile" style="width:152px"><b>Doanh thu</b><svg width="130" height="28" viewBox="0 0 130 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M1 25 26 17l25 5 26-13 25 5L129 2"/></svg></div></div><div class="abs t-move" style="left:174px;top:-14px;--dx:-14px;--dy:14px"><div class="tile" style="width:72px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/></svg><b>38 đơn</b></div></div><div class="abs t-move" style="left:-12px;top:67px;--dx:12px;--dy:8px"><div class="tile" style="width:72px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><b>12 khách</b></div></div><div class="abs t-move" style="left:71px;top:84px;--dx:9px;--dy:-9px"><div class="tile" style="width:72px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.5 5.2 5.5.8-4 4 1 5.7-5-2.7-5 2.7 1-5.7-4-4 5.5-.8z"/></svg><b>4,8</b></div></div><div class="abs t-move" style="left:168px;top:88px;--dx:-8px;--dy:-13px"><div class="tile" style="width:72px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg><b>6 món</b></div></div></div></div></div><h2>Grid</h2><p>Lưới hàng và cột</p></a></div><div><a href="/vi/flexbox/"><div class="pic" aria-hidden="true"><div class="d d-flexbox"><div class="win" style=""><div class="bar"><i></i><i></i><i></i></div><div class="page"><div style="height:34px"></div><div class="row" style="width:100%;margin-top:22px"><div class="img" style="flex:1;height:62px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img" style="flex:1;height:62px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="img" style="flex:1;height:62px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div></div></div></div><div class="abs sel line" style="left:39px;top:57px"><span class="abs logo"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg></span><div class="abs find"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm món</div><div class="abs t-hide spare"></div><div class="abs t-move" style="left:128px;top:3px;--dx:58px"><span class="btn"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/></svg>2</span></div></div><div class="abs t-hide small mute note" style="left:221px;width:60px">chỗ dư</div><div class="abs t-show small mute note" style="left:80px;width:140px">ô tìm giãn ra lấp đầy</div></div></div><h2>Flexbox</h2><p>Xếp một hàng co giãn</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Grid</b><p>Các ô xếp thẳng hàng cả chiều ngang lẫn chiều dọc, như bảng ô vuông vô hình phía sau trang.</p></div><div><b>Flexbox</b><p>Các món nằm nối nhau trên một hàng hoặc một cột, tự co giãn hay giãn cách để vừa với chỗ có sẵn.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Grid</b><p>Giấy kẻ ô: đường kẻ có sẵn, bạn chỉ chọn vẽ vào ô nào.</p></div><div><b>Flexbox</b><p>Mấy người ngồi chung băng ghế dài: đông thì ngồi sát lại, vắng thì có người ngồi rộng ra.</p></div></div></section>
+<section class="pg-vs"><h2>Dùng khi</h2><div class="pg-two"><div><b>Grid</b><p>Danh sách sản phẩm, thư viện ảnh, trang tổng quan có nhiều khối số liệu.</p></div><div><b>Flexbox</b><p>Thanh đầu trang, dãy nút, một dòng gồm ảnh, tên và nút bấm.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 G({
   id: 'g-nhap',
   vi: { name: 'Bấm và nhập', note: 'Đây là những chỗ người dùng nói chuyện với phần mềm: ra lệnh, chọn, hoặc điền thông tin. Muốn gọi đúng tên, hãy hỏi: bấm vào thì có việc xảy ra, được đưa sang chỗ khác, hay chỉ ghi lại một lựa chọn?' },
-  en: { name: 'Buttons and inputs', note: 'These are the places where people talk to the software: giving a command, choosing, or filling something in. To find the right name, ask: does clicking it make something happen, take me somewhere, or just record a choice?' },
+  en: { slug: 'buttons-and-inputs', name: 'Buttons and inputs', note: 'These are the places where people talk to the software: giving a command, choosing, or filling something in. To find the right name, ask: does clicking it make something happen, take me somewhere, or just record a choice?' },
   terms: [
     {
       id: 'button', name: 'Button',

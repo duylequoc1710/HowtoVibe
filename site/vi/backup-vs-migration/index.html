@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Backup hay Database migration? | HowtoVibe</title>
+<meta name="description" content="Backup chép lại dữ liệu. Migration ghi lại cách đổi cấu trúc, không phải bản sao. Migration là một lần đổi cấu trúc database. Backup là bản sao để lỡ hỏng còn quay lại.">
+<meta property="og:title" content="Backup hay Database migration?">
+<meta property="og:description" content="Backup chép lại dữ liệu. Migration ghi lại cách đổi cấu trúc, không phải bản sao. Migration là một lần đổi cấu trúc database. Backup là bản sao để lỡ hỏng còn quay lại.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/backup-vs-migration/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/backup-vs-migration/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/backup-vs-migration/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/backup-vs-migration/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-backup{.bx{width:114px;gap:5px;padding:9px}.tryit{width:280px;display:flex;align-items:center;gap:8px;padding:9px 12px}.okk{display:flex;align-items:center;gap:4px;color:var(--d-good);white-space:nowrap}}.d-migration{.tbl{width:280px;display:grid;grid-template-columns:60px 110px 110px;border:1px solid var(--d-line);border-radius:7px;overflow:hidden;background:var(--d-bg)}.tbl>*{height:23px;padding:3px 9px;border-bottom:1px solid var(--d-line);white-space:nowrap}.tbl>*:nth-child(n+7){border-bottom:0}.nc{background:var(--d-fill)}.logb{width:280px;gap:7px;padding:9px 10px}.w1{animation-delay:.5s;animation-fill-mode:backwards}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/backup-vs-migration/">VI</a> <a lang="en" href="/en/backup-vs-migration/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/backup/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Backup</a></p><h1 tabindex="-1">Backup hay Database migration?</h1>
+<div class="pg-why"><p>Backup chép lại dữ liệu. Migration ghi lại cách đổi cấu trúc, không phải bản sao.</p><p>Migration là một lần đổi cấu trúc database. Backup là bản sao để lỡ hỏng còn quay lại.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/backup/"><div class="pic" aria-hidden="true"><div class="d d-backup"><span class="abs small mute" style="left:22px;top:16px">Đang dùng</span><div class="panel abs col bx" style="left:20px;top:38px"><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 101</div><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 102</div><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 103</div></div><div class="abs mute" style="left:151px;top:72px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg></div><span class="abs small mute" style="left:188px;top:16px">Bản sao, cất riêng</span><div class="abs panel sel col bx" style="left:186px;top:38px"><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 101</div><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 102</div><div class="row" style="gap:5px"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Đơn 103</div></div><div class="abs panel tryit" style="left:20px;top:146px"><span class="mute"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></svg></span><span>Khôi phục thử</span><b class="push okk t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>đủ 3 đơn</b></div></div></div><h2>Backup</h2><p>Bản sao dự phòng dữ liệu</p></a></div><div><a href="/vi/migration/"><div class="pic" aria-hidden="true"><div class="d d-migration"><span class="abs small mute" style="left:20px;top:20px">Bảng đơn hàng</span><div class="abs tbl" style="left:20px;top:38px"><b>Mã</b><b>Khách</b><b class="t-show w1 nc">Ghi chú</b><span>101</span><span>An</span><span class="t-show w1 nc">gói quà</span><span>102</span><span>Bình</span><span class="t-show w1 nc"></span></div><div class="abs panel sel col logb" style="left:20px;top:122px"><div class="row"><span class="pill">001</span>Tạo bảng đơn hàng<span class="push"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="row t-show"><span class="pill">002</span>Thêm cột ghi chú<span class="push"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span></div></div></div></div><h2>Database migration</h2><p>Sổ ghi thay đổi database</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Backup</b><p>Bản chụp dữ liệu ở một thời điểm, cất ở chỗ khác với dữ liệu đang dùng, để khi mất hoặc hỏng còn lấy lại được.</p></div><div><b>Database migration</b><p>Một tệp ghi lại một lần đổi cấu trúc database, như thêm cột, thêm bảng, đổi tên. Các tệp này chạy lần lượt theo thứ tự.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Backup</b><p>Chìa khoá dự phòng gửi nhà người thân. Phải thử tra vào ổ một lần mới biết chìa có mở được.</p></div><div><b>Database migration</b><p>Sổ ghi từng lần sửa nhà. Đội khác cầm sổ làm theo đúng thứ tự thì ra căn nhà giống hệt, ít nhất là phần khung.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Backup</b><p>Ngay khi trang bắt đầu giữ dữ liệu không thể tạo lại: đơn hàng, khách, bài viết. Và trước mỗi lần sửa lớn vào database.</p></div><div><b>Database migration</b><p>Mỗi khi thêm tính năng cần lưu thêm thông tin, ví dụ thêm ghi chú cho đơn hàng.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

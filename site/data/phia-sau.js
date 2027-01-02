@@ -1,7 +1,7 @@
 G({
   id: 'g-phia-sau',
   vi: { name: 'Phía sau màn hình', note: 'Có những lỗi mà trang nhìn vẫn đẹp, nhưng số liệu sai, hiện chậm, hoặc hiện nhầm cho người khác xem. Nguyên nhân thường nằm ở chỗ dữ liệu được lấy, lưu và canh giữ, không nằm ở màu sắc hay bố cục.' },
-  en: { name: 'Behind the screen', note: 'Sometimes the page looks right but the data is wrong, slow, or shown to the wrong person. The cause is usually in how data is fetched, stored and guarded, not in colors or layout.' },
+  en: { slug: 'behind-the-screen', name: 'Behind the screen', note: 'Sometimes the page looks right but the data is wrong, slow, or shown to the wrong person. The cause is usually in how data is fetched, stored and guarded, not in colors or layout.' },
   terms: [
     {
       id: 'frontend', name: 'Frontend',

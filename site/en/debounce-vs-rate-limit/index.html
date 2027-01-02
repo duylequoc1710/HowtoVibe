@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Debounce or Rate limit? | HowtoVibe</title>
+<meta name="description" content="Debounce merges calls inside the page. A rate limit sits on the server, so changing the page does not get around it. A rate limit is the server capping calls. Debounce is the page merging them before it calls.">
+<meta property="og:title" content="Debounce or Rate limit?">
+<meta property="og:description" content="Debounce merges calls inside the page. A rate limit sits on the server, so changing the page does not get around it. A rate limit is the server capping calls. Debounce is the page merging them before it calls.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/debounce-vs-rate-limit/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/debounce-vs-rate-limit/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/debounce-vs-rate-limit/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/debounce-vs-rate-limit/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-debounce{.fld .t-type{animation-timing-function:steps(6)!important}.axis{left:20px;right:20px;top:112px;border-top:1.5px solid var(--d-line)}.key{top:103px;width:17px;height:19px;border:1px solid var(--d-mute);border-radius:4px;background:var(--d-bg);text-align:center;line-height:16px;font-size:11px}.gap{display:flex;align-items:center;justify-content:center;gap:4px;width:70px;height:29px;background:var(--d-fill);border-radius:4px;font-size:11px;font-weight:600;white-space:nowrap}.go i{width:30px;height:30px;border-radius:50%;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.w1,.w2{animation-delay:.3s;animation-fill-mode:backwards}.w2{animation-delay:.7s}.k0{animation-name:debounce-0}.k1{animation-name:debounce-1}.k2{animation-name:debounce-2}.k3{animation-name:debounce-3}.k4{animation-name:debounce-4}.k5{animation-name:debounce-5}}@keyframes debounce-0{0%,10%{opacity:0}12%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-1{0%,15%{opacity:0}17%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-2{0%,20%{opacity:0}22%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-3{0%,25%{opacity:0}27%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-4{0%,30%{opacity:0}32%,92%{opacity:1}98%,to{opacity:0}}@keyframes debounce-5{0%,35%{opacity:0}37%,92%{opacity:1}98%,to{opacity:0}}.d-rate-limit{.qt{left:46px;top:28px;width:228px;padding:13px;display:grid;gap:12px}.sl{width:34px;height:34px;border:1px dashed var(--d-mute);border-radius:7px}.sl i{width:100%;height:100%;border-radius:6px;background:var(--d-key);color:var(--d-onkey);display:grid;place-items:center}.f0{animation-name:rate-limit-0}.f1{animation-name:rate-limit-1}.f2{animation-name:rate-limit-2}.f3{animation-name:rate-limit-3}.f4{animation-name:rate-limit-4}.rf{left:146px;top:128px;display:flex;flex-direction:column;white-space:nowrap}.rf b{color:var(--d-bad)}.w1{animation-delay:.3s;animation-fill-mode:backwards}}@keyframes rate-limit-0{0%,2%{opacity:0;transform:scale(.6)}5%,92%{opacity:1;transform:none}98%,to{opacity:0;transform:none}}@keyframes rate-limit-1{0%,7%{opacity:0;transform:scale(.6)}10%,92%{opacity:1;transform:none}98%,to{opacity:0;transform:none}}@keyframes rate-limit-2{0%,12%{opacity:0;transform:scale(.6)}15%,92%{opacity:1;transform:none}98%,to{opacity:0;transform:none}}@keyframes rate-limit-3{0%,17%{opacity:0;transform:scale(.6)}20%,92%{opacity:1;transform:none}98%,to{opacity:0;transform:none}}@keyframes rate-limit-4{0%,22%{opacity:0;transform:scale(.6)}25%,92%{opacity:1;transform:none}98%,to{opacity:0;transform:none}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/debounce-vs-rate-limit/">VI</a> <a lang="en" href="/en/debounce-vs-rate-limit/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/en/debounce/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Debounce</a></p><h1 tabindex="-1">Debounce or Rate limit?</h1>
+<div class="pg-why"><p>Debounce merges calls inside the page. A rate limit sits on the server, so changing the page does not get around it.</p><p>A rate limit is the server capping calls. Debounce is the page merging them before it calls.</p></div>
+<div class="pg-two pg-heads"><div><a href="/en/debounce/"><div class="pic" aria-hidden="true"><div class="d d-debounce"><div class="fld abs" style="left:28px;top:28px;width:264px;height:34px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="t-type" style="--w:30px">coat</span></div><i class="abs axis"></i><i class="abs key k0" style="left:28px">c</i><i class="abs key k1" style="left:47px">o</i><i class="abs key k2" style="left:66px">a</i><i class="abs key k3" style="left:85px">t</i><span class="abs small mute" style="left:28px;top:142px">Each key: no search</span><div class="abs t-show w1" style="left:156px;top:98px"><div class="sel gap"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>0.3 s</div></div><div class="abs t-show w2 go" style="left:248px;top:97px"><i><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></i></div><span class="abs small t-show w2" style="left:228px;top:142px;width:68px;text-align:center">One search</span></div></div><h2>Debounce</h2><p>Waits until you stop</p></a></div><div><a href="/en/rate-limit/"><div class="pic" aria-hidden="true"><div class="d d-rate-limit"><div class="panel abs sel qt"><div class="row"><b>5 per minute</b><span class="push small mute t-show">5 used</span></div><div class="row" style="gap:7px"><i class="sl"><i class="f0"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f1"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f2"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f3"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f4"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i></div></div><div class="abs" style="left:46px;top:132px"><span class="btn t-press">Send code</span></div><div class="abs t-show w1 rf" style="--dx:-8px"><b>No. 6: refused</b><span class="small mute">Try again in 40 s</span></div><i class="hand" style="left:106px;top:158px;"></i></div></div><h2>Rate limit</h2><p>A cap on how often</p></a></div></div>
+<section class="pg-vs"><h2>What it is</h2><div class="pg-two"><div><b>Debounce</b><p>You type in a search box and the page waits for a short pause before searching, instead of searching after every letter.</p></div><div><b>Rate limit</b><p>A rule on how many times someone may call within a period. Go over it and you are refused and have to wait.</p></div></div></section>
+<section class="pg-vs"><h2>It is like</h2><div class="pg-two"><div><b>Debounce</b><p>Elevator doors: each person who steps in resets the timer, and the lift leaves only when nobody else comes.</p></div><div><b>Rate limit</b><p>A giveaway desk with a sign: &quot;5 per person per day&quot;. Ask for a sixth and you are told to come back tomorrow.</p></div></div></section>
+<section class="pg-vs"><h2>You run into it when</h2><div class="pg-two"><div><b>Debounce</b><p>Search boxes, saving while someone writes, recalculating while a window is being resized.</p></div><div><b>Rate limit</b><p>Send-code buttons, login, public forms, AI features. You also meet it when another service says you call too often.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

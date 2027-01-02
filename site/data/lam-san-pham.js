@@ -1,7 +1,7 @@
 G({
   id: 'g-lam-san-pham',
   vi: { name: 'Cách làm ra sản phẩm', note: 'Phần mềm là một chuỗi thay đổi nhỏ: mỗi thay đổi được lưu lại, thử riêng, kiểm tra rồi mới tới tay người dùng. Các từ ở đây gọi tên từng chặng của con đường đó, kể cả khi người viết code là AI.' },
-  en: { name: 'How products get made', note: 'Software is a chain of small changes: each one is saved, tried apart, checked, and only then handed to users. These words name the stops along that road, including when an AI writes the code.' },
+  en: { slug: 'making-products', name: 'How products get made', note: 'Software is a chain of small changes: each one is saved, tried apart, checked, and only then handed to users. These words name the stops along that road, including when an AI writes the code.' },
   terms: [
     {
       id: 'repository', name: 'Repository',

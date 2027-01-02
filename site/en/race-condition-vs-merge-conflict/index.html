@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Race condition or Merge conflict? | HowtoVibe</title>
+<meta name="description" content="A race condition happens while the program runs, not while code is merged. A merge conflict is two people editing the same code, and a tool points it out. A race condition happens while running, usually with no warning.">
+<meta property="og:title" content="Race condition or Merge conflict?">
+<meta property="og:description" content="A race condition happens while the program runs, not while code is merged. A merge conflict is two people editing the same code, and a tool points it out. A race condition happens while running, usually with no warning.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://howtovibe.vercel.app/en/race-condition-vs-merge-conflict/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What is this called? Describe it in everyday words and get the right name.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/en/race-condition-vs-merge-conflict/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/race-condition-vs-merge-conflict/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/race-condition-vs-merge-conflict/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-race-condition{.st{display:grid;place-items:center}.st>*{grid-area:1/1}.got{display:flex;gap:3px;align-items:center;font-weight:600;font-size:11px;white-space:nowrap}.stock{left:128px;top:52px;width:64px;height:92px;background:var(--d-bg);border:1px solid var(--d-line);border-radius:8px;display:grid;place-items:center;place-content:center;gap:6px;font-size:11.5px;white-space:nowrap}.over{color:var(--d-bad);font-size:13px}.w1{animation-delay:.4s;animation-fill-mode:backwards}}@keyframes race-condition-hand{0%{transform:translate(-46px,34px)}22%,26%{transform:none}29%{transform:scale(.82)}33%,88%{transform:none}to{transform:translate(-46px,34px)}}.d-merge-conflict{.who{top:16px;width:126px;display:grid;gap:6px;padding:9px}.code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}.swap{display:grid}.swap>*{grid-area:1/1}.mid2{display:grid;place-items:center}.both{padding:5px;display:grid;gap:4px}.hl{display:flex;gap:.6ch;background:var(--d-fill);border-radius:5px;padding:4px 8px}.keep{left:0;right:0;top:179px;display:flex;justify-content:center;gap:5px;font-weight:600;font-size:11.5px}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/race-condition-vs-merge-conflict/">VI</a> <a lang="en" href="/en/race-condition-vs-merge-conflict/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/en/race-condition/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Race condition</a></p><h1 tabindex="-1">Race condition or Merge conflict?</h1>
+<div class="pg-why"><p>A race condition happens while the program runs, not while code is merged.</p><p>A merge conflict is two people editing the same code, and a tool points it out. A race condition happens while running, usually with no warning.</p></div>
+<div class="pg-two pg-heads"><div><a href="/en/race-condition/"><div class="pic" aria-hidden="true"><div class="d d-race-condition"><div class="phone" style="left:14px;top:30px;width:88px;height:138px"><b style="text-align:center">An</b><div class="img" style="height:52px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="st"><span class="btn t-hide">Buy</span><span class="got t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Got it</span></div></div><div class="phone" style="left:218px;top:30px;width:88px;height:138px"><b style="text-align:center">Bình</b><div class="img" style="height:52px"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg></div><div class="st"><span class="btn t-hide">Buy</span><span class="got t-show"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Got it</span></div></div><div class="abs mute" style="left:106px;top:91px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs mute" style="left:200px;top:91px"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="abs sel stock"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></svg><b>1 left</b><b class="over t-show w1">2 orders</b></div><i class="hand" style="left:84px;top:163px;"></i><i class="hand" style="left:288px;top:163px;animation-name:race-condition-hand"></i></div></div><h2>Race condition</h2><p>Two things at the same time</p></a></div><div><a href="/en/merge-conflict/"><div class="pic" aria-hidden="true"><div class="d d-merge-conflict"><div class="panel abs who" style="left:18px"><div class="row"><i class="av">A</i>Ann edits</div><div class="code">price = <b>$9</b></div></div><div class="panel abs who" style="left:176px"><div class="row"><i class="av">B</i>Ben edits</div><div class="code">price = <b>$12</b></div></div><svg class="abs t-show" style="left:0;top:0;--dy:-6px" width="320" height="200" fill="none" stroke="var(--d-mute)" stroke-width="1.5"><path d="M81 84v16M77 96l4 5 4-5M239 84v16M235 96l4 5 4-5"/></svg><div class="abs" style="left:64px;top:109px;width:192px"><div class="swap"><div class="panel t-hide mid2"><span class="code">price = $10</span></div><div class="t-show"><div class="panel sel both"><div class="code hl">price = <b>$9</b><span class="push mute">A</span></div><div class="code hl">price = <b>$12</b><span class="push mute">B</span></div></div></div></div></div><div class="abs t-show keep"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v5M12 17.5h.01"/></svg>Which line stays?</div></div></div><h2>Merge conflict</h2><p>Two edits in one place</p></a></div></div>
+<section class="pg-vs"><h2>What it is</h2><div class="pg-two"><div><b>Race condition</b><p>A bug that shows up only when two things run at almost the same moment, like two customers both buying the last sweater.</p></div><div><b>Merge conflict</b><p>While merging two branches the tool stops and asks: the same spot has two different contents, which one stays?</p></div></div></section>
+<section class="pg-vs"><h2>It is like</h2><div class="pg-two"><div><b>Race condition</b><p>Two clerks glance at the shelf, both see one box left, and each promises it to their own customer.</p></div><div><b>Merge conflict</b><p>Two people change the meeting time on two photocopies of the same calendar page. When the copies are combined, someone must ask which time is right.</p></div></div></section>
+<section class="pg-vs"><h2>You run into it when</h2><div class="pg-two"><div><b>Race condition</b><p>Limited stock, bookings, wallet balances, single-use discount codes. A bug that comes and goes is a reason to suspect it.</p></div><div><b>Merge conflict</b><p>Several people, or several AI sessions, edit the same file on different branches.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Free for everyone. Every entry links to its sources so you can check it yourself.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

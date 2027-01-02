@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Prompt hay Context window? | HowtoVibe</title>
+<meta name="description" content="Prompt chỉ là phần bạn gửi. Context window chứa cả prompt, lịch sử và câu trả lời. Prompt là lời bạn gửi. Context window là tất cả những gì AI nhìn được cùng lúc, gồm cả prompt.">
+<meta property="og:title" content="Prompt hay Context window?">
+<meta property="og:description" content="Prompt chỉ là phần bạn gửi. Context window chứa cả prompt, lịch sử và câu trả lời. Prompt là lời bạn gửi. Context window là tất cả những gì AI nhìn được cùng lúc, gồm cả prompt.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/prompt-vs-context-window/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/prompt-vs-context-window/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/prompt-vs-context-window/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/prompt-vs-context-window/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-prompt{.me{background:var(--d-key);color:var(--d-onkey);border-radius:11px;padding:9px 12px}.short{right:20px;top:92px}.long{width:226px;display:grid;gap:5px;font-size:11.5px;padding:11px 12px}.ro{display:grid;grid-template-columns:48px 1fr;white-space:nowrap}.ro span{opacity:.7}.swap{display:grid}.swap>*{grid-area:1/1}.say{align-self:start;background:var(--d-fill);border-radius:11px;padding:8px 11px;white-space:nowrap}.res{width:196px;border:1px solid var(--d-line);border-radius:11px;background:var(--d-bg);padding:9px;display:grid;gap:7px}}.d-context-window{.view{width:200px;height:124px;border-radius:8px;background:var(--d-bg);border:1px solid var(--d-line)}.msgs{width:184px;display:grid;gap:14px;justify-items:end}.m{display:flex;align-items:center;height:27px;padding:0 10px;border-radius:9px;background:var(--d-fill);white-space:nowrap;font-size:11.5px;justify-self:start}.m.me{background:var(--d-key);color:var(--d-onkey);justify-self:end}.old{opacity:.35;animation-name:context-window-old}.lb{left:14px;width:80px}}@keyframes context-window-old{0%,28%{opacity:1}40%,88%{opacity:.35}97%,to{opacity:1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/prompt-vs-context-window/">VI</a> <a lang="en" href="/en/prompt-vs-context-window/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/prompt/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Prompt</a></p><h1 tabindex="-1">Prompt hay Context window?</h1>
+<div class="pg-why"><p>Prompt chỉ là phần bạn gửi. Context window chứa cả prompt, lịch sử và câu trả lời.</p><p>Prompt là lời bạn gửi. Context window là tất cả những gì AI nhìn được cùng lúc, gồm cả prompt.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/prompt/"><div class="pic" aria-hidden="true"><div class="d d-prompt"><div class="abs t-hide me short">Sửa cái nút đi</div><div class="abs t-show" style="right:20px;top:18px"><div class="me sel long"><div class="ro"><span>Ở đâu</span><b>nút Đặt hàng, trang giỏ</b></div><div class="ro"><span>Đang</span><b>nhỏ và nhạt, khó thấy</b></div><div class="ro"><span>Muốn</span><b>đậm, rộng hết hàng</b></div><div class="ro"><span>Giữ</span><b>mọi phần khác</b></div></div></div><div class="abs row" style="left:18px;top:131px;align-items:start"><i class="av">AI</i><div class="swap"><div class="t-hide say">Bạn muốn sửa nút nào?</div><div class="t-show res"><i class="ln" style="width:60%;"></i><span class="btn">Đặt hàng</span></div></div></div></div></div><h2>Prompt</h2><p>Lời yêu cầu gửi cho AI</p></a></div><div><a href="/vi/context-window/"><div class="pic" aria-hidden="true"><div class="d d-context-window"><div class="abs" style="left:104px;top:56px"><div class="sel view"></div></div><div class="abs t-move" style="left:112px;top:64px;--dy:-41px"><div class="msgs"><span class="m me old">Tiệm mình tên Mây</span><span class="m me">Làm trang giỏ hàng</span><span class="m me">Tên tiệm là gì?</span><span class="m t-show">Tôi không thấy tên tiệm</span></div></div><div class="abs small mute t-show lb" style="top:21px">Đã ra khỏi tầm nhìn</div><div class="abs lb" style="top:92px"><b>AI đang nhìn thấy</b></div></div></div><h2>Context window</h2><p>Tầm nhìn của AI</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Prompt</b><p>Những gì bạn viết cho AI để nhờ nó làm việc: câu hỏi, mô tả, ví dụ, kèm file hay ảnh.</p></div><div><b>Context window</b><p>Lượng chữ tối đa AI nhìn được cùng một lúc khi trả lời: lời bạn, lời nó, file, ảnh, chỉ dẫn mà công cụ tự thêm và cả câu trả lời đang viết.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Prompt</b><p>Dặn thợ mới ngày đầu đi làm: rất giỏi nghề nhưng chưa biết gì về quán của bạn.</p></div><div><b>Context window</b><p>Mặt bàn làm việc có hạn: đặt thêm giấy mới thì phải cất bớt giấy cũ, mà giấy đã cất thì không nhìn thấy nữa.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Prompt</b><p>Mỗi lần nhờ AI viết, sửa hay giải thích.</p></div><div><b>Context window</b><p>Trò chuyện đã lâu, AI bắt đầu quên điều bạn dặn lúc đầu hoặc làm trái ý đã chốt.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

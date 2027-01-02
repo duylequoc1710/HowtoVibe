@@ -1,7 +1,7 @@
 G({
   id: 'g-luong',
   vi: { name: 'Luồng thường gặp', note: 'Một luồng là chuỗi màn hình đưa người dùng từ ý định đến kết quả. Đừng chỉ tả màn hình đẹp, hãy nói rõ: vào từ đâu, xong thì tới đâu, và lỡ sai thì quay lại thế nào.' },
-  en: { name: 'Common flows', note: 'A flow is a chain of screens that takes someone from an intention to a result. Do not only describe a nice screen. Say where people come from, where they end up, and how they recover when something goes wrong.' },
+  en: { slug: 'common-flows', name: 'Common flows', note: 'A flow is a chain of screens that takes someone from an intention to a result. Do not only describe a nice screen. Say where people come from, where they end up, and how they recover when something goes wrong.' },
   terms: [
     {
       id: 'landing-page', name: 'Landing page',

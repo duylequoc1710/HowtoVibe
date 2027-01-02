@@ -1,7 +1,7 @@
 G({
   id: 'g-hien-len',
   vi: { name: 'Thứ hiện lên', note: 'Những thứ chỉ hiện ra khi cần, phần lớn nổi lên trên trang. Khác nhau ở hai điểm: có chặn phần còn lại không, và ai là người đóng nó.' },
-  en: { name: 'Things that pop up', note: 'Things that show up when needed, most of them floating above the page. Two questions tell them apart: does it block the rest, and who closes it?' },
+  en: { slug: 'pop-ups', name: 'Things that pop up', note: 'Things that show up when needed, most of them floating above the page. Two questions tell them apart: does it block the rest, and who closes it?' },
   terms: [
     {
       id: 'modal', name: 'Modal',

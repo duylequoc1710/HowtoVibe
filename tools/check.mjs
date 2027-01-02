@@ -7,11 +7,13 @@ const plan = JSON.parse(read('tools/plan.json'));
 const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
 const groups = Object.keys(plan).filter(g => (!only || g === only) && existsSync(new URL(`../site/data/${g}.js`, import.meta.url)));
 assert.ok(groups.length === (only ? 1 : Object.keys(plan).length), `Thiếu tệp nhóm, mới có: ${groups.join(', ') || 'không có'}`);
-const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + ';return {GROUPS,LANGS,terms,find,buildRequest,setLang:l=>LANG=l}')();
+const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + ';return {GROUPS,LANGS,terms,find,buildRequest,setLang:l=>LANG=l,slugOf}')();
 const ids = new Set(Object.values(plan).flat()), errors = [];
 const need = (ok, msg) => ok || errors.push(msg);
 groups.forEach((g, i) => assert.deepEqual(kit.GROUPS[i].terms.map(t => t.id), plan[g], `${g}: thiếu hoặc sai thứ tự mục`));
 for (const g of kit.GROUPS) for (const l of kit.LANGS) need(g[l]?.name && g[l]?.note, `${g.id}.${l}`);
+const slugs = kit.GROUPS.map(g => new Set(kit.LANGS.map(l => kit.slugOf(g, l))));
+for (const s of slugs.flatMap(x => [...x])) need(/^[a-z0-9-]+$/.test(s) && !ids.has(s) && slugs.filter(x => x.has(s)).length === 1, `địa chỉ chủ đề "${s}" trùng hoặc có ký tự lạ`);
 for (const t of kit.terms()) {
   for (const l of kit.LANGS) {
     const tr = t[l]; kit.setLang(l);

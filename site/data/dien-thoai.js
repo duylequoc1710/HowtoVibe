@@ -1,7 +1,7 @@
 G({
   id: 'g-dien-thoai',
   vi: { name: 'Ứng dụng điện thoại', note: 'Bạn muốn cửa hàng của mình "có app" nhưng không biết nên làm loại nào, và lúc đưa lên điện thoại thì gặp những thứ trên web không có. Nhóm này gọi tên các thứ đó để bạn hỏi và giao việc cho đúng.' },
-  en: { name: 'Phone apps', note: 'You want your shop to have an app but do not know which kind to build, and on a phone you meet things a website never had. These are their names, so you can ask for the right one.' },
+  en: { slug: 'phone-apps', name: 'Phone apps', note: 'You want your shop to have an app but do not know which kind to build, and on a phone you meet things a website never had. These are their names, so you can ask for the right one.' },
   terms: [
     {
       id: 'native-app', name: 'Native app',

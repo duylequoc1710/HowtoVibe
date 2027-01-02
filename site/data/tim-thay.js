@@ -1,7 +1,7 @@
 G({
   id: 'g-tim-thay',
   vi: { name: 'Được tìm thấy và đo lường', note: 'Trang làm xong mà không ai tìm ra, chia sẻ link thì trống trơn, và bạn không biết có ai ghé. Nhóm này gọi tên những thứ giúp người ta tìm đến, và giúp bạn đo xem họ làm gì.' },
-  en: { name: 'Getting found and measuring', note: 'The site is finished but nobody finds it, a shared link shows up bare, and you have no idea who visits. These are the things that help people arrive and help you measure what they do.' },
+  en: { slug: 'getting-found', name: 'Getting found and measuring', note: 'The site is finished but nobody finds it, a shared link shows up bare, and you have no idea who visits. These are the things that help people arrive and help you measure what they do.' },
   terms: [
     {
       id: 'seo', name: 'SEO',

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-view="pair">
+<head>
+<meta charset="utf-8">
+<title>Native app hay WebView? | HowtoVibe</title>
+<meta name="description" content="Giao diện của native app do chính thành phần của máy vẽ, không phải trang web. Webview chỉ là khung hiện trang web bên trong ứng dụng.">
+<meta property="og:title" content="Native app hay WebView?">
+<meta property="og:description" content="Giao diện của native app do chính thành phần của máy vẽ, không phải trang web. Webview chỉ là khung hiện trang web bên trong ứng dụng.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HowtoVibe">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://howtovibe.vercel.app/vi/native-app-vs-webview/">
+<meta property="og:image" content="https://howtovibe.vercel.app/og-vi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cái này gọi là gì? Tả bằng lời thường, biết ngay tên đúng.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://howtovibe.vercel.app/vi/native-app-vs-webview/">
+<link rel="alternate" hreflang="vi" href="https://howtovibe.vercel.app/vi/native-app-vs-webview/">
+<link rel="alternate" hreflang="en" href="https://howtovibe.vercel.app/en/native-app-vs-webview/">
+<noscript><style>.pg-seek,.pg-tools>button{display:none!important}</style></noscript>
+<style>.pg-lang a{padding:0 8px}.pg-heads .pic{--z:1.05}@media(min-width:1081px){.pg-heads .pic{--z:1.5}}@media(min-width:1216px){.pg-heads .pic{--z:1.69}}.d-native-app{.file{display:flex;align-items:center;justify-content:center;gap:5px;height:26px;border:1px solid var(--d-line);border-radius:6px;background:var(--d-bg)}.dev{width:100%;height:100%;border:1px solid var(--d-line);background:var(--d-bg);padding:14px 9px 9px;gap:7px}.go{margin-top:auto;height:20px;display:grid;place-items:center;background:var(--d-key);color:var(--d-onkey);font-size:10.5px;font-weight:600}}.d-webview{.tabs2{justify-content:space-around;border-top:1px solid var(--d-line);padding-top:6px;margin-top:auto}.web{width:100%;height:100%;padding:6px;gap:6px;background:var(--d-bg);border:1px dashed var(--d-mute);border-radius:4px}.swap{display:grid}.swap>*{grid-area:1/1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 6h20v20H6z' fill='none' stroke='%231466f2' stroke-width='2.5'/%3E%3Cpath d='M3 3h6v6H3zM23 3h6v6h-6zM3 23h6v6H3zM23 23h6v6h-6z' fill='%231466f2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/demo.css">
+<link rel="stylesheet" href="/screens.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="pg-top"><a class="pg-logo" href="/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/native-app-vs-webview/">VI</a> <a lang="en" href="/en/native-app-vs-webview/">EN</a></div></div></header>
+<div class="pg-hero" id="intro" hidden><h1 id="t-h1"></h1><p id="t-sub"></p></div>
+<div class="pg-seek"><label for="q" id="q-label"></label><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div>
+<main>
+  <div id="home" hidden></div>
+  <div id="results" aria-live="polite" hidden></div>
+  <div id="topic" hidden></div>
+  <div id="layers" hidden></div>
+  <div id="term" hidden></div>
+  <div id="pair"><p class="pg-crumb"><a href="/vi/native-app/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Native app</a></p><h1 tabindex="-1">Native app hay WebView?</h1>
+<div class="pg-why"><p>Giao diện của native app do chính thành phần của máy vẽ, không phải trang web.</p><p>Webview chỉ là khung hiện trang web bên trong ứng dụng.</p></div>
+<div class="pg-two pg-heads"><div><a href="/vi/native-app/"><div class="pic" aria-hidden="true"><div class="d d-native-app"><div class="abs file" style="left:46px;top:10px;width:90px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><b>Swift</b></div><div class="abs mute" style="left:84px;top:41px;transform:rotate(90deg)"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs sel t-show" style="left:54px;top:64px;width:74px;height:112px;--dy:-10px"><div class="dev col" style="border-radius:18px"><b class="small">Đặt bàn</b><i class="ln" style="width:100%;"></i><i class="ln" style="width:70%;"></i><span class="go" style="border-radius:7px">OK</span></div></div><div class="abs small mute" style="left:46px;width:90px;top:182px;text-align:center">iPhone</div><div class="abs file" style="left:184px;top:10px;width:90px"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><b>Kotlin</b></div><div class="abs mute" style="left:222px;top:41px;transform:rotate(90deg)"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs sel t-show" style="left:192px;top:64px;width:74px;height:112px;--dy:-10px"><div class="dev col" style="border-radius:7px"><b class="small">Đặt bàn</b><i class="ln" style="width:100%;"></i><i class="ln" style="width:70%;"></i><span class="go" style="border-radius:13px">OK</span></div></div><div class="abs small mute" style="left:184px;width:90px;top:182px;text-align:center">Android</div></div></div><h2>Native app</h2><p>Ứng dụng viết riêng cho máy</p></a></div><div><a href="/vi/webview/"><div class="pic" aria-hidden="true"><div class="d d-webview"><div class="phone" style="left:28px"><div class="row small" style="gap:4px"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><b>Khuyến mãi</b></div><div style="height:102px"></div><div class="row mute tabs2"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19.5" r="1.2"/><circle cx="17" cy="19.5" r="1.2"/></svg><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></div></div><div class="abs sel" style="left:37px;top:47px;width:106px;height:102px"><div class="web col"><div class="img" style="height:34px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 6 6 12 0 18M12 3c-6 6-6 12 0 18"/></svg></div><div class="swap"><b class="t-hide">Giảm 10%</b><b class="t-show">Giảm 30%</b></div><i class="ln" style="width:90%;"></i><i class="ln" style="width:64%;"></i></div></div><div class="abs panel col small" style="left:194px;top:66px;width:108px;align-items:center;gap:5px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg><b>example.com</b><span class="mute" style="text-align:center">Sửa trang ở đây</span></div><div class="abs mute" style="left:162px;top:88px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div></div></div><h2>WebView</h2><p>Trang web nằm trong app</p></a></div></div>
+<section class="pg-vs"><h2>Là gì</h2><div class="pg-two"><div><b>Native app</b><p>Ứng dụng thường cài từ kho ứng dụng, được viết bằng công cụ riêng của từng loại điện thoại. Bản cho iPhone và bản cho Android là hai sản phẩm làm riêng.</p></div><div><b>WebView</b><p>Một vùng bên trong ứng dụng hiện nguyên một trang web, không có thanh địa chỉ nên nhìn như một phần của app.</p></div></div></section>
+<section class="pg-vs"><h2>Giống như</h2><div class="pg-two"><div><b>Native app</b><p>Đóng hai cái tủ đo riêng cho hai căn bếp. Vừa khít từng nơi, nhưng tốn công gấp đôi.</p></div><div><b>WebView</b><p>Ô cửa sổ trong tường nhà nhìn sang một gian hàng khác. Gian hàng đổi đồ là bạn thấy ngay.</p></div></div></section>
+<section class="pg-vs"><h2>Thường gặp khi</h2><div class="pg-two"><div><b>Native app</b><p>Khi ứng dụng dựa nhiều vào máy: camera, cảm biến, chạy nền, đồ hoạ nặng, hoặc cần giống hệt thói quen của từng loại máy.</p></div><div><b>WebView</b><p>Hiện điều khoản, bài trợ giúp, trang khuyến mãi hay đổi, hoặc đưa tạm một phần web đã có vào app.</p></div></div></section></div>
+</main>
+<footer class="pg-foot"><p id="t-foot">Miễn phí cho mọi người. Mỗi mục đều dẫn nguồn để bạn tự đối chiếu.</p><p lang="en">From Duyle1710 with love</p></footer>
+<script src="/kit.js"></script>
+<script src="/data/bo-cuc.js"></script>
+<script src="/data/ve-ngoai.js"></script>
+<script src="/data/phong-cach.js"></script>
+<script src="/data/bo-dung-san.js"></script>
+<script src="/data/noi-dung.js"></script>
+<script src="/data/nhap.js"></script>
+<script src="/data/dieu-huong.js"></script>
+<script src="/data/hien-len.js"></script>
+<script src="/data/trang-thai.js"></script>
+<script src="/data/chuyen-dong.js"></script>
+<script src="/data/ai-cung-dung.js"></script>
+<script src="/data/luong.js"></script>
+<script src="/data/dien-thoai.js"></script>
+<script src="/data/phia-sau.js"></script>
+<script src="/data/an-toan.js"></script>
+<script src="/data/lam-san-pham.js"></script>
+<script src="/data/voi-ai.js"></script>
+<script src="/data/tim-thay.js"></script>
+<script src="/screens.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
