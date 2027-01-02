@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Bàn giao, rà soát trang thật
 - 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
 - 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
 - 02/01/2027: Thêm năm chủ đề mới, 60 mục
@@ -25,6 +26,24 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Bàn giao, rà soát trang thật
+
+- **Yêu cầu:** chủ dự án bảo bàn giao sang phiên mới và xem trang còn việc gì. PR 10 tới PR 14 đã merge, trang thật đã khớp: 275 mục, 18 chủ đề. Không có việc dở.
+- **Rà trang thật, những chỗ còn hở, xếp theo mức đáng làm:**
+  1. Gõ sai địa chỉ thì gặp trang lỗi trắng của Vercel, không có đường về. `/vi/` và `/en/` cũng báo lỗi 404, nên trang chủ tiếng Anh không có địa chỉ riêng để gửi hay để Google thấy. Trang chủ trống khi tắt script.
+  2. Tiêu đề trang chủ trên Google chỉ là "HowtoVibe", chưa nói trang làm gì. Chưa có biểu tượng cho màn hình chính iPhone (`apple-touch-icon`) và chưa có `favicon.ico`.
+  3. Mỗi trang tải đủ 18 tệp dữ liệu, khoảng 444 KB đã nén, dù người xem chỉ mở một mục. Mạng điện thoại yếu sẽ thấy chậm. Chưa đo thời gian thật.
+  4. Lời giới thiệu repo trên GitHub còn ghi 195 mục.
+- **Ý chủ dự án để sau:** ngày "Đã kiểm lần cuối" ở mỗi mục, và lịch rà nội dung (máy gọi thử link nguồn hằng tháng, khoảng 40 mục dễ cũ mỗi 3 tháng, toàn bộ mỗi năm, mỗi đợt một PR). Không làm khi chưa được bảo.
+- **Chưa chốt:** ảnh xem trước riêng cho từng mục, tên miền riêng.
+- **Chủ dự án tự làm:** bật Push protection (Secret scanning đã bật); gửi `sitemap.xml` cho Google Search Console, nếu định mua tên miền thì mua trước; thử trang trên iPhone thật.
+- **Đo:** khởi động ~81k · đỉnh ~339k · compact 0 · cache 96.9% · chi phí quy đổi 2502k · ghi lại cache 1 lần (1 sau nghỉ, 598k) · subagent 111 lần (2434k) · effort medium:88 · làm 34 phút · Giao việc: Sonnet 7, Haiku 0, Opus kiểm chứng 5.
+- **Lưu ý cho AI tiếp theo:**
+  - Item 1: `tools/pages.mjs` builds every page from `site/index.html` with `page()`; a home view per language and a `404.html` fit there. `here()` and `addr()` in `app.js` map an empty id to `/`, so a real `/vi/` and `/en/` need both changed, plus `hreflang` and the sitemap. `setLang` renders the home before `route`. Keep `/` working.
+  - Item 3: search needs `say` of all entries, but drawings (`demo`, `css`) are the heavy part and only the visible ones are needed. Measure first. There is no build step by rule, so any split must come from `tools/pages.mjs` or a plain second file per topic.
+  - Auto mode blocked two bundled commands that edited `CLAUDE.md` together with other files. Run edits, checks and pushes as separate commands.
+  - The search floor in `CLAUDE.md` (98 vi, 97 en) still holds; the last run gave 100 and 98.
 
 ## 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
 
