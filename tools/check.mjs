@@ -7,13 +7,14 @@ const plan = JSON.parse(read('tools/plan.json'));
 const only = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
 const groups = Object.keys(plan).filter(g => (!only || g === only) && existsSync(new URL(`../site/data/${g}.js`, import.meta.url)));
 assert.ok(groups.length === (only ? 1 : Object.keys(plan).length), `Thiếu tệp nhóm, mới có: ${groups.join(', ') || 'không có'}`);
-const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + ';return {GROUPS,LANGS,terms,find,buildRequest,setLang:l=>LANG=l,slugOf}')();
+const kit = new Function(read('site/kit.js') + groups.map(g => read(`site/data/${g}.js`)).join('\n') + ';return {GROUPS,LANGS,terms,find,buildRequest,waysOf,WAYS,isConcept,firstPicks,setLang:l=>LANG=l,slugOf}')();
 const ids = new Set(Object.values(plan).flat()), errors = [];
 const need = (ok, msg) => ok || errors.push(msg);
 groups.forEach((g, i) => assert.deepEqual(kit.GROUPS[i].terms.map(t => t.id), plan[g], `${g}: thiếu hoặc sai thứ tự mục`));
 for (const g of kit.GROUPS) for (const l of kit.LANGS) need(g[l]?.name && g[l]?.note, `${g.id}.${l}`);
 const slugs = kit.GROUPS.map(g => new Set(kit.LANGS.map(l => kit.slugOf(g, l))));
 for (const s of slugs.flatMap(x => [...x])) need(/^[a-z0-9-]+$/.test(s) && !ids.has(s) && slugs.filter(x => x.has(s)).length === 1, `địa chỉ chủ đề "${s}" trùng hoặc có ký tự lạ`);
+if (!only) for (const id of Object.values(kit.WAYS).flat()) need(kit.terms().some(t => t.id === id && kit.isConcept(t)) && Object.values(kit.WAYS).flat().filter(x => x === id).length === 1, `WAYS trong kit.js: "${id}" không phải khái niệm hoặc bị ghi hai lần`);
 for (const t of kit.terms()) {
   for (const l of kit.LANGS) {
     const tr = t[l]; kit.setLang(l);
@@ -24,6 +25,10 @@ for (const t of kit.terms()) {
     need(tr.knobs.length >= 1 && tr.knobs.every(([a, b]) => a && b.length >= 2), `${t.id}.${l}.knobs`);
     const html = t.demo(); need(html.length > 40 && !/undefined|NaN|\[object/.test(html), `${t.id}.${l}.demo lỗi`);
     need((html.match(/<(div|span|i|b)\b/g) || []).length === (html.match(/<\/(div|span|i|b)>/g) || []).length, `${t.id}.${l}.demo thẻ đóng mở lệch`);
+    for (const act of kit.waysOf(t)) for (const picks of [[], kit.firstPicks(t), tr.knobs.map(() => 1)]) {
+      const say = kit.buildRequest(t, { act, picks, where: 'A', now: 'B' });
+      need(say.includes(t.name) && !/undefined|\baI\b|\bX\b(?! )/.test(say), `${t.id}.${l}: câu mẫu kiểu ${act} bị lỗi`);
+    }
     need(!/—/.test(JSON.stringify(tr)), `${t.id}.${l} có dấu gạch dài`);
   }
   need(JSON.stringify(t.vi.knobs.map(k => k[1].length)) === JSON.stringify(t.en.knobs.map(k => k[1].length)), `${t.id}.knobs hai tiếng lệch nhau`);

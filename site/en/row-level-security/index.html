@@ -49,12 +49,8 @@
 <section class="pg-part"><h2>You run into it when</h2><div><p>Any table the browser can reach needs it, especially orders, profiles and messages. On Supabase, leaving it off can let strangers read and change the table using the public key that ships with your site.</p></div></section>
 <section class="pg-part"><h2>Common mistake</h2><div><p>Turning it on, then adding an allow-everything rule to make errors stop. Strangers can now read the whole table while the site looks fine.</p></div></section>
 <section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/authorization/">Authorization</a></b>: Authorization is the question of who may do what, at any layer. RLS is one way to enforce it inside the database.</p><p><b><a href="/en/authentication/">Authentication</a></b>: Authentication works out who you are. RLS uses that answer to filter rows.</p></div></section>
-<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Row-level security (the database filters each row).
-What I want:
-- Default: nobody sees anything, then open only what is needed
-- Testing: log in as two accounts and try to read and change each other's data
-- Secret key: stays on the server, never in the browser
-Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Check how my project handles Row-level security (the database filters each row).
+Tell me in plain words how it works now, what is not right, and what to do first. Do not change anything until I agree.</output></div></section>
 <section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://www.postgresql.org/docs/current/ddl-rowsecurity.html" target="_blank" rel="noopener">PostgreSQL: Row Security Policies</a><a href="https://supabase.com/docs/guides/database/postgres/row-level-security" target="_blank" rel="noopener">Supabase Docs: Row Level Security</a></p></div></section>
 <nav class="pg-turn"><a href="/en/leaked-secret/"><small>← Previous</small>Leaked secret<span>A secret that got out</span></a><a href="/en/input-validation/"><small>Next →</small>Server-side input validation<span>The server checks what arrives</span></a></nav></article></div>
   <div id="pair" hidden></div>

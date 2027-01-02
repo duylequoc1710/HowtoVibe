@@ -21,7 +21,7 @@ Per language:
 - `trap` one common mistake and its consequence.
 - `say` 5-9 phrases a layperson would type when they do NOT know the name: how it looks, where it is, what happens, what is wrong ("chữ bị dính sát mép"). Include common synonyms in the last ones. Each language has its own natural phrases, not translations.
 - `not` 1-3 easily confused ids from plan.json, each with one sentence on the difference. Same ids in both languages.
-- `knobs` 1-3 decisions the person should state when asking an AI, each `[label, [2-3 options]]`; first option is the sensible default. Same shape in both languages. Options are lowercase fragments that read well after "Label: ".
+- `knobs` 1-3 decisions the person should state when asking an AI, each `[label, [2-3 options]]`; first option is the sensible default (preselected only for entries about how the AI should work). A new concept entry starts as "check my project"; if it is a problem, a working habit or something to set up, add its id to `WAYS` in `kit.js`. Same shape in both languages. Options are lowercase fragments that read well after "Label: ".
 - `src` 1-2 `[label, https url]` pages you actually opened with WebFetch in this session and that support your text. Prefer MDN, W3C/WAI, web.dev, Material Design, Apple HIG, NN/g, GitHub Docs, git-scm, official docs. No blogs of unknown origin, no Wikipedia unless nothing better exists. If a page is JavaScript-only and comes back empty, choose another source. If a source contradicts what you believed, the source wins.
 
 ## Voice

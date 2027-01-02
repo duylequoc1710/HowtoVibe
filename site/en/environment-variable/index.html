@@ -49,12 +49,8 @@
 <section class="pg-part"><h2>You run into it when</h2><div><p>You have an API key, a database password, or values that differ between the test and live versions.</p></div></section>
 <section class="pg-part"><h2>Common mistake</h2><div><p>Committing a .env file with secrets to the repository. Deleting the file later is not enough because the history keeps it: revoke the old key and create a new one at once.</p></div></section>
 <section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/api-key/">API key</a></b>: An API key is the key itself. An environment variable is where you keep it, outside the code. <a href="/en/api-key-vs-environment-variable/">Compare with Environment variable</a></p><p><b><a href="/en/hard-code/">Hard-code</a></b>: Hard-coding writes the value straight into the code, the opposite of this. <a href="/en/environment-variable-vs-hard-code/">Compare with Environment variable</a></p><p><b><a href="/en/settings-page/">Settings page</a></b>: A settings page is for users. Environment variables are for whoever runs the product.</p></div></section>
-<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Environment variable (settings kept outside the code).
-What I want:
-- Secret values: in .env on my computer and in the server settings
-- The .env file: listed in .gitignore, commit only a sample without real values
-- Who can read it: the server part only
-Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Check how my project handles Environment variable (settings kept outside the code).
+Tell me in plain words how it works now, what is not right, and what to do first. Do not change anything until I agree.</output></div></section>
 <section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://vite.dev/guide/env-and-mode" target="_blank" rel="noopener">Vite: Env Variables and Modes</a><a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository" target="_blank" rel="noopener">GitHub Docs: Removing sensitive data</a></p></div></section>
 <nav class="pg-turn"><a href="/en/rollback/"><small>← Previous</small>Rollback<span>Going back to the last version</span></a><a href="/en/framework/"><small>Next →</small>Framework<span>A ready-made structure</span></a></nav></article></div>
   <div id="pair" hidden></div>

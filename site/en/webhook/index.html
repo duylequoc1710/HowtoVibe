@@ -49,12 +49,8 @@
 <section class="pg-part"><h2>You run into it when</h2><div><p>Payments, shipping updates, forms, or anything where you react to an event somewhere else.</p></div></section>
 <section class="pg-part"><h2>Common mistake</h2><div><p>Trusting whatever arrives. A fake &quot;order 102 is paid&quot; message and you ship for free. The same message can also arrive twice, so duplicates have to be recognized.</p></div></section>
 <section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/api/">API</a></b>: With an API you ask. With a webhook the other side speaks first. <a href="/en/api-vs-webhook/">Compare with Webhook</a></p><p><b><a href="/en/realtime/">Realtime</a></b>: Realtime pushes news to a screen. A webhook goes to a server, and maybe nobody is watching. <a href="/en/realtime-vs-webhook/">Compare with Webhook</a></p><p><b><a href="/en/cron-job/">Cron job</a></b>: A cron job runs by the clock. A webhook runs when something happens. <a href="/en/webhook-vs-cron-job/">Compare with Webhook</a></p></div></section>
-<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Webhook (another system tells you).
-What I want:
-- Checking the sender: verify the signature as the service documents it
-- Same message twice: store the id of each message once handled, and skip repeats
-- When handling fails: return an error code so they send it again if they support that, and alert me
-Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Do this for me: Webhook (another system tells you).
+Before you start, tell me briefly in plain words what you will do and which parts it touches. If there are several ways, say which one you recommend and why. Wait for my OK.</output></div></section>
 <section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://docs.github.com/en/webhooks/about-webhooks" target="_blank" rel="noopener">GitHub Docs: About webhooks</a><a href="https://docs.stripe.com/webhooks" target="_blank" rel="noopener">Stripe Docs: Webhooks</a></p></div></section>
 <nav class="pg-turn"><a href="/en/realtime/"><small>← Previous</small>Realtime<span>Updates by itself, right away</span></a><a href="/en/debounce/"><small>Next →</small>Debounce<span>Waits until you stop</span></a></nav></article></div>
   <div id="pair" hidden></div>

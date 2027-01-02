@@ -49,11 +49,8 @@
 <section class="pg-part"><h2>You run into it when</h2><div><p>Whenever a new feature needs to store more, for example a note on each order.</p></div></section>
 <section class="pg-part"><h2>Common mistake</h2><div><p>Letting the AI drop or rename a column on the real database without a backup. Some tools rename by deleting the old column and adding an empty one, so the data may be gone for good, and putting the old code back does not return it.</p></div></section>
 <section class="pg-part"><h2>Easily confused with</h2><div><p><b><a href="/en/backup/">Backup</a></b>: A backup copies the data. A migration records how the structure changes and is not a copy. <a href="/en/backup-vs-migration/">Compare with Database migration</a></p><p><b><a href="/en/commit/">Commit</a></b>: A commit saves changes to code. A migration must be run before the database changes.</p></div></section>
-<section class="pg-part"><h2>How to ask your AI</h2><div><output>This is about Database migration (a record of database changes).
-What I want:
-- How to change: only through migration files, never by hand on the real database
-- Before running: back up and try it on a test database first
-Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.</output></div></section>
+<section class="pg-part"><h2>How to ask your AI</h2><div><output>Check how my project handles Database migration (a record of database changes).
+Tell me in plain words how it works now, what is not right, and what to do first. Do not change anything until I agree.</output></div></section>
 <section class="pg-part"><h2>Check the original sources</h2><div><p class="pg-srcs"><a href="https://supabase.com/docs/guides/deployment/database-migrations" target="_blank" rel="noopener">Supabase Docs: Database migrations</a><a href="https://www.prisma.io/docs/orm/v7/prisma-migrate/understanding-prisma-migrate/mental-model" target="_blank" rel="noopener">Prisma Docs: Prisma Migrate mental model</a></p></div></section>
 <nav class="pg-turn"><a href="/en/backup/"><small>← Previous</small>Backup<span>A spare copy of your data</span></a><a href="/en/encryption/"><small>Next →</small>Encryption<span>Scrambled, readable only with a key</span></a></nav></article></div>
   <div id="pair" hidden></div>
