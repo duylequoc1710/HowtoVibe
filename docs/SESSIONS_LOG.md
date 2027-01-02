@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
 - 02/01/2027: Thêm bốn dạng màn hình mẫu
 - 02/01/2027: Bàn giao, thêm bốn dạng màn hình mẫu
 - 02/01/2027: Thêm chủ đề Phong cách giao diện
@@ -19,6 +20,21 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Thêm chủ đề Bộ giao diện dựng sẵn
+
+- **Yêu cầu:** làm tiếp chủ đề đã để dành sau Phong cách giao diện.
+- **Đã làm:** chủ đề thứ 13, 10 mục: Component library, Bootstrap, Tailwind CSS, Material UI, Ant Design, shadcn/ui, Radix UI, Chakra UI, Fluent UI, daisyUI. Trang có 215 mục.
+- **Quyết định:**
+  - Mở đầu bằng mục Component library để người đọc hiểu khái niệm chung trước khi gặp tên riêng.
+  - Câu cho AI có mẫu riêng (`isKit` trong `kit.js`): xem dự án đang dùng bộ nào, không trộn hai bộ, làm thử một màn hình.
+  - Không ghi thứ hạng phổ biến: W3Techs đếm trang web, State of CSS hỏi người làm web, hai cách cho kết quả ngược nhau và đổi theo tháng.
+  - "Sáu lớp" ở trang chủ chuyển vào phần trống của hàng ô cuối, vì 13 ô để lẻ một ô.
+- **Kiểm tra:** một AI khác đối chiếu cả 10 mục với tài liệu chính thức, sửa 5 điểm, thay 2 nguồn. Đáng nhớ: từ tháng 7/2026 shadcn/ui mặc định dùng Base UI, không còn là Radix.
+- **Xem lại khi:** Bootstrap 6 ra bản chính thức (nay đang alpha), Material UI chuyển khỏi Material Design 2.
+- **Chưa làm:** câu thi tìm kiếm cho 20 mục của hai chủ đề mới (người viết nội dung không được viết); iPhone thật.
+- **Việc còn lại:** Secret scanning với Push protection; gửi `sitemap.xml` cho Google Search Console.
+- **Đo:** không đo.
 
 ## 02/01/2027: Thêm bốn dạng màn hình mẫu
 

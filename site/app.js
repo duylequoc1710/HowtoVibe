@@ -40,7 +40,7 @@ const LAYERS = [
     spots: [['.tbl', 'api'], ['.r2', 'database'], ['.me', 'authentication'], ['.fld', 'debounce'], ['.bellwrap', 'realtime'], ['.r4 .cash', 'cache']] },
 ];
 // Hình đại diện cho mỗi chủ đề ở trang chủ.
-const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
+const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-bo-dung-san': 'component-library', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
 const LENS = 'sau-lop';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
@@ -97,8 +97,8 @@ setInterval(() => {
 function renderHome() {
   $('home').innerHTML = `<section id="live">${u('tries').map(live).join('')}</section>
   <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
-  <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>
-  <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>`;
+  <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}
+  <a class="pg-topic pg-rest" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a></div>`;
 }
 const backHome = () => `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p>`;
 // Xem phong cách trên cả màn hình: nhìn trước, đọc sau.
@@ -185,7 +185,7 @@ function renderTerm() {
   ${isStyle(t) ? `<section class="pg-full"><h2>${u('full')}</h2>${kinds()}<div class="pg-see"></div><a class="pg-open" href="${addr(STYLES)}">${u('others')}</a></section>` : ''}
   ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
   ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why, t.id + VS + id, `${u('side')} ${t.name}`)).join(''))}
-  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) || isStyle(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
+  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) || isStyle(t) || isKit(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
   <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}

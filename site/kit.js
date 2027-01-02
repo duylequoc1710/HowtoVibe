@@ -75,22 +75,26 @@ function find(query) {
 }
 
 const ASK = {
-  vi: { fix: 'Sửa', add: 'Thêm', about: 'Việc này liên quan đến', style: 'Đổi giao diện sang kiểu', at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn',
+  vi: { fix: 'Sửa', add: 'Thêm', about: 'Việc này liên quan đến', style: 'Đổi giao diện sang kiểu', kit: 'Dựng giao diện bằng', at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn',
     fixEnd: 'Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.',
     addEnd: 'Làm theo kiểu dáng sẵn có của trang, không đổi các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.',
-    styleEnd: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' },
-  en: { fix: 'Fix the', add: 'Add this:', about: 'This is about', style: 'Restyle the interface as', at: 'on the screen', now: 'Right now', want: 'What I want',
+    styleEnd: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.',
+    kitEnd: 'Trước khi làm, xem dự án đang dùng bộ giao diện nào. Nếu đã có bộ khác thì dừng lại hỏi tôi, đừng trộn hai bộ. Theo tài liệu chính thức của đúng phiên bản. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' },
+  en: { fix: 'Fix the', add: 'Add this:', about: 'This is about', style: 'Restyle the interface as', kit: 'Build the interface with', at: 'on the screen', now: 'Right now', want: 'What I want',
     fixEnd: 'Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.',
     addEnd: 'Match the existing look of the product and leave everything else as it is. If anything is unclear, ask me before you start.',
-    styleEnd: 'Change only the look and keep the content and behavior as they are. Text and buttons must stay easy to read and see. Show me one screen first, before doing the rest.' },
+    styleEnd: 'Change only the look and keep the content and behavior as they are. Text and buttons must stay easy to read and see. Show me one screen first, before doing the rest.',
+    kitEnd: 'First check which interface kit this project already uses. If there is a different one, stop and ask me, and do not mix the two. Follow the official docs for the exact version. Show me one screen first, before doing the rest.' },
 };
 // Khái niệm hoặc sự cố thì không "thêm mới" được, nên câu yêu cầu mở đầu khác.
 const isConcept = t => ['layout-shift', 'overflow'].includes(t.id) || GROUPS.some(g => ['g-phia-sau', 'g-lam-san-pham'].includes(g.id) && g.terms.includes(t));
 // Phong cách áp dụng cho cả màn hình, không phải một món để sửa hay thêm.
 const isStyle = t => GROUPS.some(g => g.id === 'g-phong-cach' && g.terms.includes(t));
+// Bộ dựng sẵn là lựa chọn cho cả dự án, chọn trước khi làm.
+const isKit = t => GROUPS.some(g => g.id === 'g-bo-dung-san' && g.terms.includes(t));
 function buildRequest(t, { act = 'fix', where = '', now = '', picks = [] } = {}) {
   const a = ASK[LANG], tr = t[LANG];
-  if (isStyle(t)) act = 'style';
+  if (isStyle(t)) act = 'style'; else if (isKit(t)) act = 'kit';
   const wants = tr.knobs.flatMap(([label, options], i) => options[picks[i]] ? [`- ${label}: ${options[picks[i]]}`] : []);
   return [
     `${a[act]} ${t.name} (${tr.title[0].toLowerCase() + tr.title.slice(1)})${where.trim() ? ` ${a.at} ${where.trim()}` : ''}.`,
