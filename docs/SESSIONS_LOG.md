@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
 - 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
 - 02/01/2027: Thêm năm chủ đề mới, 60 mục
 - 02/01/2027: Câu thi tìm kiếm cho 20 mục mới
@@ -24,6 +25,14 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
 
 ---
+
+## 02/01/2027: Đưa "sáu lớp" lên đầu trang chủ
+
+- **Yêu cầu và lý do của chủ dự án:** "Mọi màn hình đều xếp từ sáu lớp" là điều người làm cần nắm trước tiên, nên đặt trên "Xem cả màn hình qua 10 phong cách".
+- **Đã làm:** hai lối vào cùng một kiểu hàng, xếp chồng, đứng trước 18 ô chủ đề. Bỏ `.pg-rest`, nên đổi số chủ đề không còn phải sửa bố cục trang chủ.
+- **Kiểm tra:** xem bằng mắt ở 1280px và 375px; `check.mjs` đạt.
+- **Lưu ý cho AI tiếp theo:** two headless browsers at once make `python3 -m http.server` drop files, so topics go missing in the picture. Shoot one at a time.
+- **Đo:** không đo. Giao việc: 0, vì sửa vài dòng.
 
 ## 02/01/2027: Trang riêng cho chủ đề và cặp so sánh
 
