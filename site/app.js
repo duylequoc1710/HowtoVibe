@@ -4,6 +4,7 @@ const UI = {
     h1: '<span class="sel">Cái này</span> gọi là gì?', sub: 'Tả bằng lời thường ngày. Bạn sẽ có tên đúng, hình minh hoạ, bản chất phía sau, và câu để nhờ AI làm.',
     seek: 'Tả thứ bạn đang thấy', tries: ['bảng hiện lên che hết màn hình', 'nút bị mờ không bấm được', 'ô xám nhấp nháy khi đang tải', 'sửa rồi mà vẫn thấy bản cũ'],
     lens: 'Mọi màn hình đều xếp từ sáu lớp', lensNote: 'Bóc cùng một màn hình ra từng lớp. Biết thứ mình muốn sửa nằm ở lớp nào là đã nói trúng một nửa.',
+    looks: 'Xem cả màn hình qua 10 phong cách', looksNote: 'Đang tìm kiểu giao diện để tham khảo? Bấm từng tên, cả màn hình đổi theo.', full: 'Nhìn trên cả màn hình', others: 'Đổi sang phong cách khác', know: 'Tìm hiểu', read: 'Đọc kỹ từng phong cách',
     root: 'Bản chất', like: 'Giống như', when: 'Dùng khi', meet: 'Thường gặp khi', trap: 'Lỗi hay gặp', near: 'Dễ nhầm với', srcs: 'Đối chiếu với nguồn gốc',
     ask: 'Nói với AI thế nào', fix: 'Sửa cái đang có', add: 'Thêm mới', where: 'Ở màn hình nào?', whereEg: 'Danh sách đơn hàng', now: 'Hiện đang thế nào?', nowEg: 'Tả điều bạn đang thấy',
     copy: 'Sao chép', copied: 'Đã sao chép', manual: 'Đã bôi đen, nhấn Ctrl C hoặc ⌘C',
@@ -15,6 +16,7 @@ const UI = {
     h1: 'What is <span class="sel">this</span> called?', sub: 'Describe it in everyday words. You get the right name, a moving picture, what is really going on, and a sentence to give your AI.',
     seek: 'Describe what you see', tries: ['box covering the whole screen', 'greyed out button', 'grey blocks while loading', 'still seeing the old version'],
     lens: 'Every screen is built from six layers', lensNote: 'The same screen, taken apart. Knowing which layer your problem lives in is half of explaining it.',
+    looks: 'See a full screen in 10 styles', looksNote: 'Looking for a design direction? Click a name and the whole screen changes.', full: 'On a full screen', others: 'Try another style', know: 'About', read: 'Read about each style',
     root: 'What is really going on', like: 'It is like', when: 'Use it when', meet: 'You run into it when', trap: 'Common mistake', near: 'Easily confused with', srcs: 'Check the original sources',
     ask: 'How to ask your AI', fix: 'Fix what is there', add: 'Add a new one', where: 'On which screen?', whereEg: 'Order list', now: 'What happens now?', nowEg: 'Describe what you see',
     copy: 'Copy', copied: 'Copied', manual: 'Selected, press Ctrl C or ⌘C',
@@ -59,8 +61,8 @@ const inPath = () => ROOT && location.pathname.startsWith(ROOT) ? location.pathn
 const here = () => { const id = location.hash.slice(1), [l, own] = inPath(); return viewOf(id) ? id : LANGS.includes(l) && byId[own] ? own : HOME; };
 
 document.head.append(Object.assign(document.createElement('style'), { textContent: all.map(t => (t.css ? `.d-${t.id}{${t.css}}` : '') + (t.frames || '')).join('\n') }));
-const fit = new ResizeObserver(list => { for (const e of list) { const w = e.contentRect.width; e.target.style.setProperty('--z', e.target.classList.contains('fit') ? Math.min(w / (w <= 600 ? 380 : 760), 1.35) : w / 320); } });
-const refit = () => document.querySelectorAll('.pic,.fit').forEach(e => fit.observe(e));
+const fit = new ResizeObserver(list => { for (const e of list) { const w = e.contentRect.width; if (e.target.classList.contains('sx')) { const narrow = w < 600 && !e.target.closest('.pic'); e.target.classList.toggle('narrow', narrow); e.target.style.setProperty('--z', w / (narrow ? 390 : 1040)); continue; } e.target.style.setProperty('--z', e.target.classList.contains('fit') ? Math.min(w / (w <= 600 ? 380 : 760), 1.35) : w / 320); } });
+const refit = () => document.querySelectorAll('.pic,.fit,.sx').forEach(e => fit.observe(e));
 
 const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>`;
 const cell = t => `<a class="pg-cell pg-mini" href="${addr(t.id)}">${pic(t)}<h2>${t.name}</h2><p>${t[LANG].title}</p></a>`;
@@ -94,12 +96,36 @@ setInterval(() => {
 }, STEP);
 function renderHome() {
   $('home').innerHTML = `<section id="live">${u('tries').map(live).join('')}</section>
+  <a class="pg-row pg-peel" href="${addr(STYLES)}"><div class="pic" aria-hidden="true">${styleScreen('bento-grid', 'admin')}</div><div><h3>${u('looks')}</h3><p>${u('looksNote')}</p></div></a>
   <h2 class="pg-label">${u('topics')(all.length, GROUPS.length)}</h2><div class="pg-topics">${GROUPS.map(g => `<a class="pg-topic pg-mini" href="${addr(g.id)}">${pic(byId[COVER[g.id]])}<h3>${g[LANG].name}</h3><p>${g.terms.length} ${u('items')}: ${g.terms.slice(0, 3).map(t => t.name).join(', ')}…</p></a>`).join('')}</div>
   <a class="pg-row pg-peel" href="${addr(LENS)}"><div class="pic" aria-hidden="true">${sheets}</div><div><h3>${u('lens')}</h3><p>${u('lensNote')}</p></div></a>`;
 }
 const backHome = () => `<p class="pg-crumb"><a href="${addr('')}">${ic('back', 16)}${u('all')}</a></p>`;
+// Xem phong cách trên cả màn hình: nhìn trước, đọc sau.
+const STYLES = 'g-phong-cach';
+let look = 'glassmorphism', kind = 'shop';
+const kinds = () => `<div class="pg-kinds">${Object.entries(SCREENS).map(([k, names]) => `<button data-kind="${k}">${_(...names)}</button>`).join('')}</div>`;
+function drawLook() {
+  const t = byId[look], id = at === 'term' ? 'term' : 'topic';
+  $(id).querySelector('.pg-see').innerHTML = styleScreen(look, kind);
+  const sx = $(id).querySelector('.pg-see .sx'); sx.classList.toggle('narrow', sx.clientWidth < 600);
+  for (const [key, now] of [['look', look], ['kind', kind]]) $(id).querySelectorAll(`[data-${key}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[key] === now));
+  if ($('look-note') && id === 'topic') $('look-note').innerHTML = `<p><b>${t[LANG].title}.</b> ${t[LANG].def}</p><a class="pg-open" href="${addr(look)}">${u('know')} ${t.name}</a>`;
+  const row = $(id).querySelector('.pg-looks'), on = row?.querySelector('[aria-pressed=true]'); if (on) row.scrollLeft = on.offsetLeft - (row.clientWidth - on.offsetWidth) / 2;
+  refit();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-look],[data-kind]'); if (!b) return;
+  if (b.dataset.look) look = b.dataset.look; else kind = b.dataset.kind;
+  drawLook();
+});
+function renderStyles(g, i) {
+  $('topic').innerHTML = `${backHome()}<div class="pg-pick"><h1 tabindex="-1">${g[LANG].name}</h1>${kinds()}</div><div class="pg-looks">${g.terms.map(t => `<button data-look="${t.id}">${t.name}</button>`).join('')}</div>
+  <div class="pg-see"></div><div class="pg-look" id="look-note" aria-live="polite"></div>
+  <h2 class="pg-label">${u('read')}</h2><p class="pg-note">${g[LANG].note}</p><div class="pg-grid">${g.terms.map(cell).join('')}</div>${turn(GROUPS[i - 1], GROUPS[i + 1], x => x[LANG].name, ['prevT', 'nextT'])}`;
+}
 function renderTopic(g) {
-  const i = GROUPS.indexOf(g);
+  const i = GROUPS.indexOf(g); if (g.id === STYLES) return renderStyles(g, i);
   $('topic').innerHTML = `${backHome()}<h1 tabindex="-1">${g[LANG].name}</h1><p class="pg-note">${g[LANG].note}</p><div class="pg-grid">${g.terms.map(cell).join('')}</div>${turn(GROUPS[i - 1], GROUPS[i + 1], x => x[LANG].name, ['prevT', 'nextT'])}`;
 }
 function renderLayers() {
@@ -156,6 +182,7 @@ function renderTerm() {
   const t = byId[state.id], g = groupOf[t.id], tr = t[LANG], i = all.indexOf(t);
   $('term').innerHTML = `<article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="${addr(g.id)}">${ic('back', 16)}${g[LANG].name}</a></p><h1 tabindex="-1">${t.name}</h1><p>${tr.title}</p></div>${pic(t)}
   <div class="pg-def"><p>${tr.def}</p><button class="pg-key" id="jump">${u('jump')}</button></div></div>
+  ${isStyle(t) ? `<section class="pg-full"><h2>${u('full')}</h2>${kinds()}<div class="pg-see"></div><a class="pg-open" href="${addr(STYLES)}">${u('others')}</a></section>` : ''}
   ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
   ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why, t.id + VS + id, `${u('side')} ${t.name}`)).join(''))}
   ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) || isStyle(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
@@ -164,6 +191,7 @@ function renderTerm() {
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}
   ${part(u('srcs'), `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
   ${turn(all[i - 1], all[i + 1], x => `${x.name}<span>${x[LANG].title}</span>`, ['prev', 'next'])}</article>`;
+  if (isStyle(t)) look = t.id;
   $('tune').addEventListener('toggle', e => state.open = e.target.open);
   $('where').value = state.where; $('now').value = state.now;
   sync();
@@ -220,6 +248,7 @@ function route() {
   if (at === 'pair') renderPair(a, b);
   state.q = $('q').value = ''; show(at);
   if (at === 'layers') setLayer(layer);
+  if ($(at).querySelector('.pg-see')) drawLook(); // cần trang đã hiện ra để đo bề rộng
   document.title = at === 'term' ? `${byId[id].name}: ${byId[id][LANG].title} | HowtoVibe` : g ? `${g[LANG].name} | HowtoVibe` : at === 'layers' ? `${u('lens')} | HowtoVibe` : at === 'pair' ? `${a.name} ${u('or')} ${b.name}? | HowtoVibe` : 'HowtoVibe';
   if (was) $(at).querySelector('h1')?.focus({ preventScroll: true });
   scrollTo(0, was && DEPTH[at] < DEPTH[was] ? scrolled[from] || 0 : 0);

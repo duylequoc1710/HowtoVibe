@@ -26,6 +26,7 @@ Mục mới nhất ở trên cùng.
   - Không gọi là "top 10 năm": không ai đếm phong cách. Chỉ nêu thời điểm khi có nguồn.
   - Hình vẽ cùng một thẻ gọi cà phê đổi áo theo từng phong cách, để chỉ còn khác ở vẻ ngoài. Chủ đề này được dùng màu riêng trong hình; ô ở trang chủ lấy Neumorphism vì gần đơn sắc.
   - Câu cho AI có mẫu riêng (`isStyle` trong `kit.js`): đổi cả vẻ ngoài, giữ nội dung, làm thử một màn hình trước.
+- **Thêm theo góp ý của chủ dự án:** giao diện là thứ tổng thể, người tham khảo thiết kế cần được nhìn. Chủ đề mở bằng một màn hình lớn đổi theo 10 phong cách, hai mẫu (bán hàng, quản lý), có bản điện thoại; mỗi mục phong cách và trang chủ đều có lối vào.
 - **Kiểm tra:** `check.mjs` đạt 205 mục; một AI khác kiểm chứng, mở đủ 14 nguồn, sửa 7 điểm. Tìm kiếm giữ 97% và 97%. Xem bằng nhân Safari, 390px và 1280px, sáng và tối.
 - **Chưa làm:** câu thi tìm kiếm cho 10 mục mới (người viết nội dung không được viết).
 - **Việc còn lại:** chủ đề "Bộ giao diện dựng sẵn": Bootstrap, Tailwind CSS, Material UI, Ant Design, shadcn/ui, Radix, Chakra UI, Fluent UI, daisyUI. Số liệu phổ biến phải ghi nguồn và ngày đo (W3Techs đếm trang web, State of CSS hỏi người làm web, hai cách cho kết quả ngược nhau).
