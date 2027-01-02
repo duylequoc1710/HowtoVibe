@@ -1,5 +1,6 @@
 {"bo-cuc":["container","grid","flexbox","padding","margin","gap","alignment","white-space","sticky","fixed-position","z-index","overflow","responsive","breakpoint","aspect-ratio","layout-shift","above-the-fold"],
 "ve-ngoai":["font-family","font-weight","type-scale","line-height","truncate","contrast","accent-color","color-palette","design-token","dark-mode","border","border-radius","shadow","gradient","opacity","blur","icon","svg","visual-hierarchy"],
+"phong-cach":["skeuomorphism","minimalism","flat-design","material-design","flat-2","neumorphism","glassmorphism","bento-grid","neobrutalism","liquid-glass"],
 "noi-dung":["card","table","list","badge","tag","avatar","thumbnail","divider","hero","call-to-action","carousel","timeline","kanban","tree-view","chart","pricing-table"],
 "nhap":["button","icon-button","fab","text-link","form","text-field","placeholder","textarea","select","autocomplete","checkbox","radio","toggle","segmented-control","slider","number-stepper","date-picker","file-upload","otp-input","rating"],
 "dieu-huong":["navbar","side-nav","hamburger-menu","tab-bar","tabs","breadcrumb","pagination","infinite-scroll","accordion","wizard","table-of-contents","mega-menu","footer","back-to-top"],

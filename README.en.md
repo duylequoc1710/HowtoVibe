@@ -29,11 +29,12 @@ With the right name, the AI understands you. HowtoVibe takes you from a descript
 
 Not sure which of two similar things you mean? Put them side by side, for example [Modal or Popover](https://howtovibe.vercel.app/#modal-vs-popover).
 
-## 195 entries in 11 topics
+## 205 entries in 12 topics
 | Topic | Entries | Examples |
 |---|---|---|
 | Layout | 17 | Grid, Padding, Sticky |
 | Look | 19 | Font weight, Contrast, Dark mode |
+| Interface styles | 10 | Flat design, Glassmorphism, Bento grid |
 | Content blocks | 16 | Card, Table, Badge |
 | Buttons and inputs | 20 | Button, Toggle switch, Date picker |
 | Navigation | 14 | Navbar, Tabs, Breadcrumb |

@@ -6,6 +6,7 @@ Mục mới nhất ở trên cùng.
 
 ## Mục Lục
 
+- 02/01/2027: Thêm chủ đề Phong cách giao diện
 - 02/01/2027: Sửa tên nguồn, kiểm trang trên Safari
 - 02/01/2027: Bàn giao sau khi mở công khai
 - 31/12/2026: Đồng bộ kit 2.6 (phiên kit)
@@ -14,6 +15,21 @@ Mục mới nhất ở trên cùng.
 - 31/12/2026: Giao diện mới, tối giản hơn
 - 31/12/2026: Bàn giao, dựng lại giao diện tối giản hơn
 - 31/12/2026: Dựng trang và áp dụng kit 2.5
+
+---
+
+## 02/01/2027: Thêm chủ đề Phong cách giao diện
+
+- **Yêu cầu:** thêm nội dung về giao diện phổ biến suốt 10 năm qua. Chủ dự án chọn làm phong cách trước, bộ giao diện dựng sẵn sau.
+- **Đã làm:** chủ đề thứ 12, 10 mục: Skeuomorphism, Minimalism, Flat design, Material Design, Flat 2.0, Neumorphism, Glassmorphism, Bento grid, Neobrutalism, Liquid Glass. Trang có 205 mục.
+- **Quyết định:**
+  - Không gọi là "top 10 năm": không ai đếm phong cách. Chỉ nêu thời điểm khi có nguồn.
+  - Hình vẽ cùng một thẻ gọi cà phê đổi áo theo từng phong cách, để chỉ còn khác ở vẻ ngoài. Chủ đề này được dùng màu riêng trong hình; ô ở trang chủ lấy Neumorphism vì gần đơn sắc.
+  - Câu cho AI có mẫu riêng (`isStyle` trong `kit.js`): đổi cả vẻ ngoài, giữ nội dung, làm thử một màn hình trước.
+- **Kiểm tra:** `check.mjs` đạt 205 mục; một AI khác kiểm chứng, mở đủ 14 nguồn, sửa 7 điểm. Tìm kiếm giữ 97% và 97%. Xem bằng nhân Safari, 390px và 1280px, sáng và tối.
+- **Chưa làm:** câu thi tìm kiếm cho 10 mục mới (người viết nội dung không được viết).
+- **Việc còn lại:** chủ đề "Bộ giao diện dựng sẵn": Bootstrap, Tailwind CSS, Material UI, Ant Design, shadcn/ui, Radix, Chakra UI, Fluent UI, daisyUI. Số liệu phổ biến phải ghi nguồn và ngày đo (W3Techs đếm trang web, State of CSS hỏi người làm web, hai cách cho kết quả ngược nhau).
+- **Đo:** không đo.
 
 ---
 

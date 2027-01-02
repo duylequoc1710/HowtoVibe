@@ -38,7 +38,7 @@ const LAYERS = [
     spots: [['.tbl', 'api'], ['.r2', 'database'], ['.me', 'authentication'], ['.fld', 'debounce'], ['.bellwrap', 'realtime'], ['.r4 .cash', 'cache']] },
 ];
 // Hình đại diện cho mỗi chủ đề ở trang chủ.
-const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
+const COVER = { 'g-bo-cuc': 'grid', 'g-ve-ngoai': 'type-scale', 'g-phong-cach': 'neumorphism', 'g-noi-dung': 'card', 'g-nhap': 'toggle', 'g-dieu-huong': 'navbar', 'g-hien-len': 'modal', 'g-trang-thai': 'loading-spinner', 'g-chuyen-dong': 'drag-and-drop', 'g-luong': 'checkout', 'g-phia-sau': 'database', 'g-lam-san-pham': 'branch' };
 const LENS = 'sau-lop';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
@@ -158,7 +158,7 @@ function renderTerm() {
   <div class="pg-def"><p>${tr.def}</p><button class="pg-key" id="jump">${u('jump')}</button></div></div>
   ${['root', 'like', 'when', 'trap'].map(k => part(u(k === 'when' && isConcept(t) ? 'meet' : k), `<p>${tr[k]}</p>`)).join('')}
   ${part(u('near'), Object.entries(tr.not).filter(([id]) => byId[id]).map(([id, why]) => row(byId[id], '', why, t.id + VS + id, `${u('side')} ${t.name}`)).join(''))}
-  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
+  ${part(u('ask'), `<div class="pg-acts" ${isConcept(t) || isStyle(t) ? 'hidden' : ''}><button data-act="fix">${u('fix')}</button><button data-act="add">${u('add')}</button></div>
   <details id="tune" ${state.open ? 'open' : ''}><summary>${ic('edit', 16)}${u('tune')}${ic('down', 18)}</summary><div class="pg-form"><div><label for="where">${u('where')}</label><input id="where" placeholder="${u('whereEg')}"></div><div id="now-row"><label for="now">${u('now')}</label><input id="now" placeholder="${u('nowEg')}"></div>
   ${tr.knobs.map(([label, options], k) => `<fieldset><legend>${label}</legend><div class="pg-opts">${options.map((o, n) => `<button data-k="${k}" data-n="${n}">${o}</button>`).join('')}</div></fieldset>`).join('')}</div></details>
   <output id="out"></output><button class="pg-key" id="copy"></button>`, 'ask')}

@@ -75,20 +75,25 @@ function find(query) {
 }
 
 const ASK = {
-  vi: { fix: 'Sửa', add: 'Thêm', about: 'Việc này liên quan đến', at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn',
+  vi: { fix: 'Sửa', add: 'Thêm', about: 'Việc này liên quan đến', style: 'Đổi giao diện sang kiểu', at: 'ở màn hình', now: 'Hiện tại', want: 'Mong muốn',
     fixEnd: 'Chỉ sửa đúng phần này, giữ nguyên các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi sửa.',
-    addEnd: 'Làm theo kiểu dáng sẵn có của trang, không đổi các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.' },
-  en: { fix: 'Fix the', add: 'Add this:', about: 'This is about', at: 'on the screen', now: 'Right now', want: 'What I want',
+    addEnd: 'Làm theo kiểu dáng sẵn có của trang, không đổi các phần khác. Có chỗ nào chưa rõ thì hỏi tôi trước khi làm.',
+    styleEnd: 'Chỉ đổi vẻ ngoài, giữ nguyên nội dung và cách hoạt động. Chữ và nút phải luôn dễ đọc, dễ thấy. Làm thử một màn hình cho tôi xem trước khi làm tiếp.' },
+  en: { fix: 'Fix the', add: 'Add this:', about: 'This is about', style: 'Restyle the interface as', at: 'on the screen', now: 'Right now', want: 'What I want',
     fixEnd: 'Change only this part and leave everything else as it is. If anything is unclear, ask me before you edit.',
-    addEnd: 'Match the existing look of the product and leave everything else as it is. If anything is unclear, ask me before you start.' },
+    addEnd: 'Match the existing look of the product and leave everything else as it is. If anything is unclear, ask me before you start.',
+    styleEnd: 'Change only the look and keep the content and behavior as they are. Text and buttons must stay easy to read and see. Show me one screen first, before doing the rest.' },
 };
 // Khái niệm hoặc sự cố thì không "thêm mới" được, nên câu yêu cầu mở đầu khác.
 const isConcept = t => ['layout-shift', 'overflow'].includes(t.id) || GROUPS.some(g => ['g-phia-sau', 'g-lam-san-pham'].includes(g.id) && g.terms.includes(t));
+// Phong cách áp dụng cho cả màn hình, không phải một món để sửa hay thêm.
+const isStyle = t => GROUPS.some(g => g.id === 'g-phong-cach' && g.terms.includes(t));
 function buildRequest(t, { act = 'fix', where = '', now = '', picks = [] } = {}) {
   const a = ASK[LANG], tr = t[LANG];
+  if (isStyle(t)) act = 'style';
   const wants = tr.knobs.flatMap(([label, options], i) => options[picks[i]] ? [`- ${label}: ${options[picks[i]]}`] : []);
   return [
-    `${a[act]} ${t.name} (${tr.title.toLowerCase()})${where.trim() ? ` ${a.at} ${where.trim()}` : ''}.`,
+    `${a[act]} ${t.name} (${tr.title[0].toLowerCase() + tr.title.slice(1)})${where.trim() ? ` ${a.at} ${where.trim()}` : ''}.`,
     now.trim() && `${a.now}: ${now.trim()}`,
     wants.length && `${a.want}:\n${wants.join('\n')}`,
     a[act + 'End'] || a.fixEnd,

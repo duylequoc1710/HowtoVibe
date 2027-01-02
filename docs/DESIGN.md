@@ -10,7 +10,7 @@
 ## Màn hình
 | Màn hình | Địa chỉ | Cách bày |
 |---|---|---|
-| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi 11 ô chủ đề, "sáu lớp" thành một hàng riêng bên dưới. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
+| Trang chủ | `#tat-ca` | Câu hỏi, ô tìm, ví dụ sống ba bước (tả, tên, câu cho AI), rồi 12 ô chủ đề, "sáu lớp" thành một hàng riêng bên dưới. Mỗi ô ghi số mục và ba tên đầu: thiếu dòng này chủ dự án đã tưởng trang chỉ có 12 mục |
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `#g-…` | Tên, một đoạn dẫn, lưới 3 cột |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
@@ -43,5 +43,6 @@ Biến ở đầu `style.css`, mỗi biến có giá trị sáng và tối.
 - Lớp của trang mang tiền tố `pg-` vì hình minh hoạ dùng tên lớp ngắn; `check.mjs` chặn trùng.
 - Khung xám của hình nhỏ có thêm viền mảnh màu nền, nếu bỏ thì khung chìm mất trên nền tối của Modal, Drawer.
 - `id` trong trang không được trùng `id` của mục (đã gặp với `hero` và `tabs`), nếu không trình duyệt tự cuộn tới đó.
-- Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 195 mục phải chia đôi.
+- Chrome bỏ qua lệnh đổi `#` sau khoảng 200 lần liên tiếp: kịch bản quét cả 205 mục phải chia đôi.
 - Hình thu nhỏ bằng `transform: scale`, không bằng `zoom`: Safari không vẽ chữ dưới `zoom` nhỏ hơn 9px, nên chữ trong hình nhỏ phình ra và bị cắt.
+- Hình của chủ đề Phong cách giao diện được dùng màu riêng, vì màu là một phần của phong cách. Ô đại diện ở trang chủ vẫn phải gần đơn sắc.
