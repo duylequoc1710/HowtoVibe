@@ -20,7 +20,7 @@ export function pages() {
   const home = `const {homeHtml,startHtml,signHtml,signsHtml,COVER}=(()=>{const all=terms(), byId=Object.fromEntries(all.map(t=>[t.id,t])), u=k=>UI[LANG][k];
     const pic=t=>'<div class="pic" aria-hidden="true"><div class="d d-'+t.id+'">'+t.demo()+'</div></div>';
     const addr=id=>{ if(!id) return '/'+LANG+'/'; const g=GROUPS.find(g=>g.id===id), s=[START,...SIGNS].find(s=>s.id===id); return byId[id]||g||s||id===SIGNS_PAGE ? '/'+LANG+'/'+(g?slugOf(g,LANG):s?signSlug(s,LANG):byId[id]?id:SIGNS_SLUG[LANG])+'/' : '/#'+id; };` + app.match(/\/\* dùng chung \*\/([^]*?)\/\* hết dùng chung \*\//)[1] + 'return {homeHtml,startHtml,signHtml,signsHtml,COVER}})();';
-  const { homeHtml, startHtml, signHtml, signsHtml, START, SIGNS, SIGNS_SLUG, signSlug, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, firstPicks, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/start.js') + read('site/screens.js') + ui + home + ';return {homeHtml,startHtml,signHtml,signsHtml,START,SIGNS,SIGNS_SLUG,signSlug,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,firstPicks,ic,esc,UI,setLang:l=>LANG=l}')();
+  const { homeHtml, startHtml, signHtml, signsHtml, START, SIGNS, SIGNS_SLUG, signSlug, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, firstPicks, related, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/start.js') + read('site/screens.js') + ui + home + ';return {homeHtml,startHtml,signHtml,signsHtml,START,SIGNS,SIGNS_SLUG,signSlug,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,firstPicks,related,ic,esc,UI,setLang:l=>LANG=l}')();
   const all = terms(), byId = Object.fromEntries(all.map(t => [t.id, t])), shell = read('site/index.html'), out = {};
   const swap = (html, pairs) => pairs.reduce((h, [a, b]) => { if (typeof a === 'string' ? !h.includes(a) : !a.test(h)) throw Error(`site/index.html không còn đoạn ${a}`); return h.replace(a, () => b); }, html);
 
@@ -110,7 +110,7 @@ ${pic(t)}
 ${['root', 'like', 'when', 'trap'].map(k => part(u[k === 'when' && isConcept(t) ? 'meet' : k], `<p>${esc(tr[k])}</p>`)).join('\n')}
 ${part(u.near, Object.entries(tr.not).map(near).join(''))}
 ${part(u.ask, `<output>${esc(buildRequest(t, { picks: firstPicks(t) }))}</output>`)}
-${part(u.srcs, `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
+${related(t).length ? part(u.rel, `<p class="pg-names">${related(t).map(x => `<a href="${x.demo ? pathOf.term(l, x) : pathOf.sign(l, x)}">${esc(x.name)}</a>`).join('')}</p>`) + '\n' : ''}${part(u.srcs, `<p class="pg-srcs">${t.src.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`)}
 ${turn(side(all[i - 1], '← ' + u.prev), side(all[i + 1], u.next + ' →'))}</article>` });
     }
   }

@@ -55,6 +55,8 @@ const terms = () => GROUPS.flatMap(g => g.terms);
 const signs = () => typeof SIGNS === 'undefined' ? [] : SIGNS; // site/signs.js
 const starts = () => typeof START === 'undefined' ? [] : [START]; // site/start.js
 const isSign = t => !!t[LANGS[0]].why;
+// Hàng "Liên quan": triệu chứng coi mục này là nguyên nhân, rồi mục khác có nhắc tới nó ở `not` mà nó chưa nhắc lại. Chỉ lấy liên kết đã có, không soạn tay.
+const related = t => { const l = LANGS[0]; return [...signs().filter(s => s[l].why[t.id]), ...terms().filter(x => x[l].not[t.id] && !t[l].not[x.id])].slice(0, 6); };
 function buildIndex() {
   const rows = [...terms(), ...signs(), ...starts()].map(t => ({ t, fields: LANGS.flatMap(l => [[t[l].name || t.name + ' ' + t[l].title, 4], [t[l].say.join(' , '), 3], [t[l].def, 1], [t[l].root || '', .5]]).map(([s, weight]) => {
     const raw = words(s); return { raw, plain: raw.map(bare), weight };

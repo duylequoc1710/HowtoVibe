@@ -157,6 +157,7 @@ fieldset{border:0;margin:0;padding:0}
 .fit{container-type:inline-size}
 
 @media(min-width:701px){
+  .pg-part .pg-names{margin-top:-9px}
   /* Ngoài trang chủ, ô tìm nằm gọn trong thanh trên cùng. */
   :root:not([data-view=home]) .pg-seek{position:sticky;top:14px;z-index:21;width:min(400px,100% - 440px);margin-top:-58px;margin-bottom:14px}
   :root:not([data-view=home]) .pg-seek input{height:44px;font-size:16px;padding:0 10px 0 46px}:root:not([data-view=home]) .pg-seek label{left:16px}

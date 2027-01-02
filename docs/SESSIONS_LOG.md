@@ -40,6 +40,7 @@ Mục mới nhất ở trên cùng.
 - **Kiểm chứng:** một phiên khác người viết đọc đoạn chọn công cụ và mở đủ nguồn, nêu 4 điểm và 1 nguồn yếu, đã sửa hết. Nặng nhất: không nói rằng hết tiền thì ứng dụng đang chạy có thể bị dừng, và file ở máy mình vẫn được gửi cho hãng AI. Phần đổi thuật ngữ chỉ thay từ, không đổi ý, nên rà bằng danh sách thay đổi, không kiểm chứng lại.
 - **Kiểm tra:** `check.mjs --links` ổn. Trong 4 kết quả đầu 99% (vi), 97% (en); bộ câu kể chuyện hỏng đúng ngay đầu 80% (vi), 90% (en). Đã xem sáng, tối, 1280 và 375px, bản tắt script.
 - **Đổi tên mục:** "Dễ nhầm với" thành "Phân biệt với" ("How it differs from"). Chủ dự án xem các trang so sánh thì thấy nhiều cặp chỉ hay đi cùng nhau, không hẳn dễ nhầm. Không dùng "Có thể liên quan đến" vì chữ bên trong đều nói chỗ khác nhau.
+- **Hàng "Liên quan":** chủ dự án hỏi có nên khai thác, đồng ý làm bản nhỏ. 174 trên 275 mục có hàng này, lấy từ triệu chứng (44 mục) và mục khác có nhắc tới (159 mục). Không viết thêm kiến thức.
 - **Còn để ngỏ:** "Thư viện", "trình duyệt", "tên miền", "mã hoá" vẫn để tiếng Việt vì là từ phổ thông.
 - **Đo:** không đo. Giao việc: đọc nguồn 1, Opus kiểm chứng 1.
 

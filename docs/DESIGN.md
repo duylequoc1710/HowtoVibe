@@ -32,6 +32,7 @@
 - Phần "Nói với AI" cho sẵn câu dùng được ngay. Hai ô "Ở màn hình nào?" và "Hiện đang thế nào?" nằm ngay trên câu, vì thiếu hai điều đó thì AI phải đoán; chưa điền thì câu tự bảo AI hỏi lại. Các lựa chọn khác nằm sau "Chọn thêm yêu cầu" để người mới không gặp biểu mẫu dài.
 - Không chọn sẵn yêu cầu nào: người ta chép ngay mà không đọc, AI sẽ sửa cả thứ đang ổn. Ngoại lệ: "Dặn AI" (nội dung chính là các lựa chọn) và khoá bí mật bị lộ (phải thu hồi trước).
 - Mỗi mục có vài kiểu câu, kiểu đầu hiện sẵn: món trên màn hình thì sửa hoặc thêm; chuyện hỏng thì sửa giúp; thứ của dự án thì kiểm tra hoặc làm giúp; cách làm việc thì dặn AI. Khái niệm nào cũng có "Giải thích". Xếp loại ở `WAYS` trong `kit.js`. Câu cho khái niệm luôn bảo AI nói trước, chờ đồng ý rồi mới sửa.
+- Hàng "Liên quan" gần cuối trang một mục chỉ có tên để bấm, tối đa 6, triệu chứng đứng trước. Lấy từ liên kết đã có (`related` trong `kit.js`), không soạn tay: danh sách dài và lỏng lẻo làm người mới ngợp. Không có liên kết thì không hiện hàng.
 - Hình đại diện của mỗi chủ đề khai báo ở `COVER` trong `app.js`.
 
 ## Chữ
