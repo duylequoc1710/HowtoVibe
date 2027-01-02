@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/tool-use/">VI</a> <a lang="en" href="/en/tool-use/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/voi-ai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Làm việc với AI</a></p><h1 tabindex="-1">Tool use</h1><p>AI nhờ chương trình làm hộ</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-tool-use"><div class="abs uq" style="left:14px;top:14px">Còn áo len không?</div><div class="abs ubox" style="left:14px;top:60px"><b>AI</b><span class="small mute">chỉ viết chữ</span></div><div class="abs ubox" style="left:214px;top:60px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><span class="small mute">Chương trình</span></div><div class="abs uslip sel t-show" style="left:116px;top:58px;--dx:-40px">Tra kho: áo len</div><div class="abs uslip uback t-show w1" style="left:116px;top:100px;--dx:40px">Còn 3 cái</div><div class="abs uans t-show w2" style="left:14px;top:150px">Dạ còn 3 cái ạ.</div></div></div>
@@ -77,6 +79,7 @@ Nếu dự án có file hướng dẫn cho AI thì ghi các điều này vào đ
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

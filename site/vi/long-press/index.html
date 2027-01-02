@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/long-press/">VI</a> <a lang="en" href="/en/long-press/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/chuyen-dong/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Chuyển động và cử chỉ</a></p><h1 tabindex="-1">Long press</h1><p>Nhấn giữ một lúc</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-long-press"><div class="phone" style=""><div class="say2"><i class="ln" style="width:48px;"></i></div><div class="say2 me">3 giờ nhé</div></div><div class="abs sel ring"><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke-width="4"><circle cx="22" cy="22" r="19" stroke="var(--d-bg)"/><circle cx="22" cy="22" r="19" stroke="var(--d-fill)"/><circle class="fill" cx="22" cy="22" r="19" stroke="var(--d-ink)" pathLength="100" stroke-dasharray="100" transform="rotate(-90 22 22)"/></svg></div><i class="hand" style="left:196px;top:72px;animation-name:long-press-hand"></i><div class="abs t-show" style="left:106px;top:106px;--dy:-6px;--s:.9"><div class="panel" style="width:108px;padding:4px"><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg>Trả lời</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg>Sao chép</div><div class="item"><svg class="ic" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Thu hồi</div></div></div>
@@ -76,6 +78,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

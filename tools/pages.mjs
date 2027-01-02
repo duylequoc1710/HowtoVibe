@@ -1,4 +1,4 @@
-// node tools/pages.mjs  — tạo trang chủ site/<ngôn ngữ>/index.html, trang 404.html và trang site/<ngôn ngữ>/<địa chỉ>/index.html cho từng mục, từng chủ đề, từng cặp dễ nhầm, từ site/index.html và site/data/. Đừng sửa tay các tệp đó.
+// node tools/pages.mjs  — tạo trang chủ site/<ngôn ngữ>/index.html, trang 404.html và trang site/<ngôn ngữ>/<địa chỉ>/index.html cho từng mục, từng chủ đề, từng cặp dễ nhầm, từ site/index.html, site/data/ và site/signs.js. Đừng sửa tay các tệp đó.
 // Trang tạo ra đọc được khi tắt script (Google, khung xem trước khi gửi link); có script thì app.js vẽ đè lên.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname } from 'node:path';
@@ -16,18 +16,18 @@ const HOME = {
 
 export function pages() {
   const app = read('site/app.js'), ui = app.match(/const UI = \{[^]*?\n\};/)[0];
-  // Trang chủ dùng lại đúng đoạn vẽ trong app.js; ở đây chỉ cấp những thứ đoạn đó cần.
-  const home = `const all=terms(), byId=Object.fromEntries(all.map(t=>[t.id,t])), u=k=>UI[LANG][k];
+  // Trang chủ và trang triệu chứng dùng lại đúng đoạn vẽ trong app.js; ở đây chỉ cấp những thứ đoạn đó cần.
+  const home = `const {homeHtml,signHtml,signsHtml,COVER}=(()=>{const all=terms(), byId=Object.fromEntries(all.map(t=>[t.id,t])), u=k=>UI[LANG][k];
     const pic=t=>'<div class="pic" aria-hidden="true"><div class="d d-'+t.id+'">'+t.demo()+'</div></div>';
-    const addr=id=>{ const g=GROUPS.find(g=>g.id===id); return byId[id]||g ? '/'+LANG+'/'+(g?slugOf(g,LANG):id)+'/' : '/#'+id; };` + app.match(/\/\* trang chủ \*\/([^]*?)\/\* hết trang chủ \*\//)[1];
-  const { homeHtml, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, firstPicks, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/screens.js') + ui + home + ';return {homeHtml,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,firstPicks,ic,esc,UI,setLang:l=>LANG=l}')();
+    const addr=id=>{ if(!id) return '/'+LANG+'/'; const g=GROUPS.find(g=>g.id===id), s=SIGNS.find(s=>s.id===id); return byId[id]||g||s||id===SIGNS_PAGE ? '/'+LANG+'/'+(g?slugOf(g,LANG):s?signSlug(s,LANG):byId[id]?id:SIGNS_SLUG[LANG])+'/' : '/#'+id; };` + app.match(/\/\* dùng chung \*\/([^]*?)\/\* hết dùng chung \*\//)[1] + 'return {homeHtml,signHtml,signsHtml,COVER}})();';
+  const { homeHtml, signHtml, signsHtml, SIGNS, SIGNS_SLUG, signSlug, COVER, GROUPS, LANGS, terms, slugOf, isTwin, isConcept, buildRequest, firstPicks, ic, esc, UI, setLang } = new Function(read('site/kit.js') + Object.keys(JSON.parse(read('tools/plan.json'))).map(g => read(`site/data/${g}.js`)).join('\n') + read('site/signs.js') + read('site/screens.js') + ui + home + ';return {homeHtml,signHtml,signsHtml,SIGNS,SIGNS_SLUG,signSlug,COVER,GROUPS,LANGS,terms,slugOf,isTwin,isConcept,buildRequest,firstPicks,ic,esc,UI,setLang:l=>LANG=l}')();
   const all = terms(), byId = Object.fromEntries(all.map(t => [t.id, t])), shell = read('site/index.html'), out = {};
   const swap = (html, pairs) => pairs.reduce((h, [a, b]) => { if (typeof a === 'string' ? !h.includes(a) : !a.test(h)) throw Error(`site/index.html không còn đoạn ${a}`); return h.replace(a, () => b); }, html);
 
-  const pathOf = { home: l => `/${l}/`, term: (l, t) => `/${l}/${t.id}/`, topic: (l, g) => `/${l}/${slugOf(g, l)}/`, pair: (l, [a, b]) => `/${l}/${a.id}-vs-${b.id}/` };
+  const pathOf = { home: l => `/${l}/`, term: (l, t) => `/${l}/${t.id}/`, topic: (l, g) => `/${l}/${slugOf(g, l)}/`, signs: l => `/${l}/${SIGNS_SLUG[l]}/`, sign: (l, s) => `/${l}/${signSlug(s, l)}/`, pair: (l, [a, b]) => `/${l}/${a.id}-vs-${b.id}/` };
   const pic = t => `<div class="pic" aria-hidden="true"><div class="d d-${t.id}">${t.demo()}</div></div>`;
   const css = list => list.map(t => `.d-${t.id}{${t.css || ''}}${t.frames || ''}`).join('');
-  // Ghép phần thân vào site/index.html. view: home, term, topic hoặc pair; x: mục, chủ đề hoặc cặp mục.
+  // Ghép phần thân vào site/index.html. view: home, term, topic, signs, sign hoặc pair; x: mục, chủ đề hoặc cặp mục.
   const page = (l, view, x, { title, heading = title, desc, style, body }) => {
     const at = y => SITE + pathOf[view](y, x), name = pathOf[view](l, x).slice(1) + 'index.html';
     if (out[name]) throw Error(`Trùng địa chỉ ${name}`);
@@ -78,6 +78,10 @@ export function pages() {
 <div class="pg-grid">${g.terms.map(t => `<a class="pg-cell pg-mini" href="${pathOf.term(l, t)}">${pic(t)}<h2>${esc(t.name)}</h2><p>${esc(t[l].title)}</p></a>`).join('\n')}</div>
 ${turn(side(GROUPS[i - 1], '← ' + u.prevT), side(GROUPS[i + 1], u.nextT + ' →'))}` });
     }
+
+    page(l, 'signs', null, { title: esc(u.signs), desc: esc(u.signsNote), style: '', body: signsHtml() });
+    for (const s of SIGNS) page(l, 'sign', s, { title: esc(s.name), desc: esc(s[l].def), body: signHtml(s),
+      style: `#sign .pic{--z:.35}@media(min-width:701px){#sign .pic{--z:.41}}${css(all.filter(t => s[l].why[t.id]))}` });
 
     for (const two of twins) {
       const [a, b] = two, why = [b[l].not[a.id], a[l].not[b.id]], title = esc(`${a.name} ${u.or} ${b.name}?`);

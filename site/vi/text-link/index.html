@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/text-link/">VI</a> <a lang="en" href="/en/text-link/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/nhap/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Bấm và nhập</a></p><h1 tabindex="-1">Text link</h1><p>Chữ bấm để sang trang khác</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-text-link"><div class="abs panel pg" style="left:12px"><span class="url">/ao-khoac</span><b>Áo khoác gió</b><i class="ln" style="width:100%;"></i><i class="ln" style="width:82%;"></i><span>Xem <span class="sel lk">cách đổi trả</span></span></div><div class="abs t-show" style="left:151px;top:90px;--dx:-8px"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="abs t-show" style="left:178px;top:0;--dx:-16px"><div class="panel pg" style="position:absolute"><span class="url">/doi-tra</span><b>Cách đổi trả</b><i class="ln" style="width:100%;"></i><i class="ln" style="width:90%;"></i><i class="ln" style="width:96%;"></i><i class="ln" style="width:60%;"></i></div></div><svg class="ptr" style="left:92px;top:133px;" width="16" height="20" viewBox="0 0 16 20"><path d="M1.5 1.5v14l3.7-3.3 2.4 5.5 2.7-1.2-2.4-5.3h5z"/></svg></div></div>
@@ -75,6 +77,7 @@ Chỉ sửa đúng phần này, giữ nguyên các phần khác. Tôi chưa nói
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

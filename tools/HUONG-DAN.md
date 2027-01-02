@@ -24,6 +24,16 @@ Per language:
 - `knobs` 1-3 decisions the person should state when asking an AI, each `[label, [2-3 options]]`; first option is the sensible default (preselected only for entries about how the AI should work). A new concept entry starts as "check my project"; if it is a problem, a working habit or something to set up, add its id to `WAYS` in `kit.js`. Same shape in both languages. Options are lowercase fragments that read well after "Label: ".
 - `src` 1-2 `[label, https url]` pages you actually opened with WebFetch in this session and that support your text. Prefer MDN, W3C/WAI, web.dev, Material Design, Apple HIG, NN/g, GitHub Docs, git-scm, official docs. No blogs of unknown origin, no Wikipedia unless nothing better exists. If a page is JavaScript-only and comes back empty, choose another source. If a source contradicts what you believed, the source wins.
 
+## Symptoms (`site/signs.js`)
+For people who say "it is broken" and do not know a name yet. One object per symptom, ordered like the list page. Same sourcing, voice and fact-check rules as entries; no drawing.
+- `id` is the English address, `vi.slug` the Vietnamese one. Both are shared links: never change them.
+- `name` what happened, in the person's words. `def` what they see, one sentence.
+- `now` only when waiting makes it worse (lost data, leaks, a stolen key). One or two safe steps.
+- `look` exactly 3 checks a person can do without code. Say what each result means. Nothing that deletes, charges or shows a secret.
+- `why` 3-5 `{entry id: how that causes this symptom}`, same ids in both languages.
+- `ask` what the AI should look at, a fragment that follows "Xem giúp tôi: " / "Check this for me: ", no final full stop. Forbid the tempting wrong fix when there is one.
+- `say` 12 or more phrases an annoyed shop owner would type. Do not read `tools/queries-signs.json`.
+
 ## Voice
 Vietnamese: natural, everyday, the way a patient colleague talks; keep English terms when Vietnamese developers do (commit, deploy, token), explain them. Not a word-for-word translation of the English, and no stiff textbook phrasing. English: plain and equally natural. No em dashes, no emoji, no exclamation marks, no "không chỉ... mà còn", no hype. State numbers only if a source supports them or they are clearly a suggestion ("khoảng 0,3 giây").
 

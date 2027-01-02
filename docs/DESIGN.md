@@ -14,6 +14,8 @@
 | Kết quả tìm | không có | Kết quả khớp nhất bày lớn, còn lại là hàng: hình, tên, tên thường, định nghĩa. Người xem nhận ra thứ mình cần nhờ lời giải thích, không chỉ nhờ hình |
 | Chủ đề | `/vi/bo-cuc/`, `/en/layout/` | Tên, một đoạn dẫn, lưới 3 cột |
 | Phong cách giao diện | `/vi/phong-cach/` | Một màn hình lớn đổi theo phong cách được chọn, sáu dạng mỗi dạng một ngành: bán hàng, quản lý (quán cà phê), giới thiệu sản phẩm (học ngoại ngữ), chat với AI, bài viết (tạp chí du lịch), ứng dụng cá nhân (sức khoẻ). Dừng ở sáu, nhiều hơn người xem bị ngợp. Hai hàng nút phải trông khác hẳn nhau: dạng màn hình là một thanh viền bo tròn có biểu tượng, tên phong cách là hàng chữ trơn. Thanh dạng nằm cạnh tên trang, dưới 1160px thành hàng riêng, trên điện thoại thành lưới 3 × 2 để thấy đủ sáu. Tên trang này nhỏ hơn trang khác (36px) để màn hình mẫu lên cao. Nhìn trước, đọc sau: lời dẫn và lưới 10 mục nằm bên dưới. Lý do: người tìm kiểu thiết kế cần thấy tổng thể, không cần tra chữ. Mỗi mục phong cách cũng có màn hình này, nên link của mục là link để gửi cho người khác |
+| Nó đang hỏng | `/vi/dang-hong/`, `/en/something-broke/` | Danh sách 20 triệu chứng, chỉ chữ, hai cột. Đứng thứ hai ở trang chủ, sau sáu lớp |
+| Một triệu chứng | `/vi/trang-trang/`, `/en/blank-page/` | Việc cần làm ngay (nếu có), cách tự xem, nguyên nhân hay gặp dẫn tới các mục, rồi câu cho AI. Câu luôn bảo AI tìm nguyên nhân trước, chưa sửa, vì một triệu chứng có nhiều nguyên nhân. Mọi triệu chứng dùng chung một hình: vẽ riêng thì người xem tưởng hình đó là nguyên nhân |
 | Sáu lớp | `#sau-lop` | Danh sách lớp bên trái, màn hình mẫu bên phải |
 | Một mục | `/vi/id/`, `/en/id/` | Tên, định nghĩa và hình ở đầu; bên dưới là các phần có nhãn bên trái, chữ bên phải |
 | Sai địa chỉ | `404.html` | Nói không có trang, một nút về trang chủ, và tên của chính thứ đang thấy (Error page). Biết ngôn ngữ từ địa chỉ hoặc lựa chọn cũ thì hiện một tiếng, không biết thì hiện cả hai. Không tải từ điển nên mở nhanh |
@@ -23,7 +25,7 @@
 - Chủ đề có trang riêng; `slug` trong tệp dữ liệu là địa chỉ đã chia sẻ, không đổi. Tiếng Việt không khai báo thì lấy `id` bỏ `g-`.
 - Cặp so sánh chỉ có trang riêng khi cả hai mục cùng nhắc nhau ở `not` (185 trên 511 cặp), xếp theo thứ tự trong từ điển nên đảo chiều vẫn về một địa chỉ. Các cặp khác và sáu lớp dùng `#`: chữ ở đó chỉ ghép lại, tạo cả nghìn trang giống nhau thì không giúp người tìm. Bỏ một chiều `not` là mất trang của cặp đó.
 - `/` vẫn mở được, rồi đổi sang `/vi/` hoặc `/en/` theo lựa chọn đã nhớ, chưa có thì tiếng Việt. `/#modal`, `/#tat-ca` vẫn chạy như cũ.
-- Trang chủ chỉ có một nơi vẽ: đoạn giữa hai dấu `/* trang chủ */` trong `app.js`, `tools/pages.mjs` chạy lại đúng đoạn đó.
+- Trang chủ và trang triệu chứng chỉ có một nơi vẽ: đoạn giữa hai dấu `/* dùng chung */` trong `app.js`, `tools/pages.mjs` chạy lại đúng đoạn đó.
 - Chữ trang một mục, chủ đề và so sánh có hai nơi vẽ: `renderTerm`, `renderTopic`, `renderPair` trong `app.js` và `tools/pages.mjs` (bản đọc khi tắt script). Đổi phần nào thì xem cả hai.
 - Ô tìm là một phần tử duy nhất: lớn ở trang chủ, thu vào thanh trên cùng ở các trang khác, nên đang gõ không mất con trỏ.
 - Phần "Nói với AI" cho sẵn câu dùng được ngay. Hai ô "Ở màn hình nào?" và "Hiện đang thế nào?" nằm ngay trên câu, vì thiếu hai điều đó thì AI phải đoán; chưa điền thì câu tự bảo AI hỏi lại. Các lựa chọn khác nằm sau "Chọn thêm yêu cầu" để người mới không gặp biểu mẫu dài.

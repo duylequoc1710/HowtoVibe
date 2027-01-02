@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/en/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/noi-dung/">VI</a> <a lang="en" href="/en/content-blocks/">EN</a></div></div></header>
@@ -57,6 +57,8 @@
 <a class="pg-cell pg-mini" href="/en/chart/"><div class="pic" aria-hidden="true"><div class="d d-chart"><div class="abs panel ch"><b>Orders per day</b><div class="plot sel"><div class="c "><span class="v" style="bottom:43.599999999999994px">12</span><i style="height:27.599999999999998px"></i><span class="small mute">Mon</span></div><div class="c "><span class="v" style="bottom:57.4px">18</span><i style="height:41.4px"></i><span class="small mute">Tue</span></div><div class="c "><span class="v" style="bottom:36.7px">9</span><i style="height:20.7px"></i><span class="small mute">Wed</span></div><div class="c top"><span class="v" style="bottom:87.3px">31</span><i style="height:71.3px"></i><span class="small mute">Thu</span></div><div class="c "><span class="v" style="bottom:66.6px">22</span><i style="height:50.599999999999994px"></i><span class="small mute">Fri</span></div></div></div></div></div><h2>Chart</h2><p>Numbers drawn as a picture</p></a>
 <a class="pg-cell pg-mini" href="/en/pricing-table/"><div class="pic" aria-hidden="true"><div class="d d-pricing-table"><div class="abs pr sel"><div class="lab"><span></span><span>Reports</span><span>Locations</span><span>Support</span></div><div class="pl "><span class="hd"><span class="small mute">Free</span><b>0</b></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="mute"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="mute"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="btn ghost">Pick</span></div><div class="pl panel"><span class="hd"><span class="small mute">Pro</span><b>$9</b></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="mute"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></span><span class="btn ">Pick</span></div><div class="pl "><span class="hd"><span class="small mute">Team</span><b>$19</b></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="t-show"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="btn ghost">Pick</span></div></div></div></div><h2>Pricing table</h2><p>Plans compared side by side</p></a></div>
 <nav class="pg-turn"><a href="/en/interface-kits/"><small>← Previous topic</small>Ready-made interface kits</a><a href="/en/buttons-and-inputs/"><small>Next topic →</small>Buttons and inputs</a></nav></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term" hidden></div>
   <div id="pair" hidden></div>
@@ -81,6 +83,7 @@
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

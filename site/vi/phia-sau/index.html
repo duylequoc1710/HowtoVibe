@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/phia-sau/">VI</a> <a lang="en" href="/en/behind-the-screen/">EN</a></div></div></header>
@@ -65,6 +65,8 @@
 <a class="pg-cell pg-mini" href="/vi/rate-limit/"><div class="pic" aria-hidden="true"><div class="d d-rate-limit"><div class="panel abs sel qt"><div class="row"><b>Mỗi phút 5 lần</b><span class="push small mute t-show">Đã dùng 5</span></div><div class="row" style="gap:7px"><i class="sl"><i class="f0"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f1"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f2"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f3"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i><i class="sl"><i class="f4"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg></i></i></div></div><div class="abs" style="left:46px;top:132px"><span class="btn t-press">Gửi mã</span></div><div class="abs t-show w1 rf" style="--dx:-8px"><b>Lần thứ 6: bị từ chối</b><span class="small mute">Thử lại sau 40 giây</span></div><i class="hand" style="left:106px;top:158px;"></i></div></div><h2>Rate limit</h2><p>Giới hạn số lần gọi</p></a>
 <a class="pg-cell pg-mini" href="/vi/domain-hosting/"><div class="pic" aria-hidden="true"><div class="d d-domain-hosting"><b class="abs tg" style="top:29px">Tên miền</b><div class="abs" style="left:112px;top:20px"><div class="fld sel ad"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 6 6 12 0 18M12 3c-6 6-6 12 0 18"/></svg><b class="t-type" style="--w:84px">example.com</b></div></div><div class="abs t-show dn" style="--dy:-10px"><i class="wire"></i><span class="pill">Danh bạ DNS chỉ đường</span><i class="wire"></i></div><b class="abs tg" style="top:140px">Hosting</b><div class="abs sel ho" style="left:112px;top:112px"><span class="mute"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v7H4zM4 13h16v7H4zM8 7.5h.01M8 16.5h.01"/></svg></span><div class="col" style="gap:7px"><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Trang chủ</div><div class="row"><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 5-4 4 3 3-3 4 4"/></svg>Ảnh sản phẩm</div></div></div></div></div><h2>Domain and hosting</h2><p>Tên miền và chỗ đặt trang</p></a></div>
 <nav class="pg-turn"><a href="/vi/dien-thoai/"><small>← Chủ đề trước</small>Ứng dụng điện thoại</a><a href="/vi/an-toan/"><small>Chủ đề tiếp theo →</small>An toàn và dữ liệu</a></nav></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term" hidden></div>
   <div id="pair" hidden></div>
@@ -89,6 +91,7 @@
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

@@ -34,7 +34,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/bo-dung-san/">VI</a> <a lang="en" href="/en/interface-kits/">EN</a></div></div></header>
@@ -55,6 +55,8 @@
 <a class="pg-cell pg-mini" href="/vi/fluent-ui/"><div class="pic" aria-hidden="true"><div class="d d-fluent-ui"><div class="abs st sel"><div class="rail"><span class="on"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></span><span class=""><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></span><span class=""><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 11h16M8 3v5M16 3v5"/></svg></span><span class=""><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg></span></div><div class="mn"><div class="tl"><span class="bt"><svg class="ic" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Soạn</span><span><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></span><span><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h13l-3 4 3 4H5"/></svg></span><span><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg></span><span><svg class="ic" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="3"/></svg></span></div><div class="ms on"><i>L</i><div><b>Lan</b><small>Hợp đồng bản mới</small></div></div><div class="ms "><i>M</i><div><b>Minh</b><small>Lịch họp thứ Hai</small></div></div><div class="ms "><i>H</i><div><b>Hà</b><small>Số liệu tháng 6</small></div></div></div></div></div></div><h2>Fluent UI</h2><p>Bộ làm sẵn theo kiểu Microsoft</p></a>
 <a class="pg-cell pg-mini" href="/vi/daisyui/"><div class="pic" aria-hidden="true"><div class="d d-daisyui"><div class="abs long"><span class="cd t-hide">px-4 h-10 rounded font-semibold<br>bg-blue-600 text-white shadow…</span><span class="t-show sh"><span class="cd sel">class="<b>btn btn-primary</b>"</span></span></div><div class="abs th"><div class="tc k1"><small>light</small><b>Trà đào</b><span class="bt">Mua</span></div><div class="tc k2"><small>dark</small><b>Trà đào</b><span class="bt">Mua</span></div><div class="tc k3"><small>cupcake</small><b>Trà đào</b><span class="bt">Mua</span></div></div></div></div><h2>daisyUI</h2><p>Tên gọn cho Tailwind, nhiều bộ màu</p></a></div>
 <nav class="pg-turn"><a href="/vi/phong-cach/"><small>← Chủ đề trước</small>Phong cách giao diện</a><a href="/vi/noi-dung/"><small>Chủ đề tiếp theo →</small>Khối nội dung</a></nav></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term" hidden></div>
   <div id="pair" hidden></div>
@@ -79,6 +81,7 @@
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>

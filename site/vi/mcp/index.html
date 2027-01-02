@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/demo.css">
 <link rel="stylesheet" href="/screens.css">
 <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<noscript><style>.pg-seek,.pg-tools>button,[href="/#sau-lop"]{display:none!important}</style></noscript>
+<noscript><style>.pg-seek,.pg-tools>button,.pg-tell,#jump,#copy,[href="/#sau-lop"]{display:none!important}</style></noscript>
 </head>
 <body>
 <header class="pg-top"><a class="pg-logo" href="/vi/">HowtoVibe</a><div class="pg-tools"><button id="still"></button><button id="shade"></button><div class="pg-lang" id="lang"><a lang="vi" href="/vi/mcp/">VI</a> <a lang="en" href="/en/mcp/">EN</a></div></div></header>
@@ -40,6 +40,8 @@
     <div id="home" hidden></div>
   <div id="results" aria-live="polite" hidden></div>
   <div id="topic" hidden></div>
+  <div id="signs" hidden></div>
+  <div id="sign" hidden></div>
   <div id="layers" hidden></div>
   <div id="term"><article><div class="pg-lead"><div class="pg-head"><p class="pg-crumb"><a href="/vi/voi-ai/"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Làm việc với AI</a></p><h1 tabindex="-1">MCP (Model Context Protocol)</h1><p>Ổ cắm chung cho công cụ AI</p></div>
 <div class="pic" aria-hidden="true"><div class="d d-mcp"><div class="abs xapp" style="left:14px;top:62px"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><b>Ứng dụng AI</b></div><i class="abs xw" style="left:94px;top:99px;width:24px"></i><div class="abs sel xhub" style="left:118px;top:30px"><b>MCP</b></div><i class="abs xw" style="left:162px;top:46px;width:48px"></i><i class="abs xpin t-show x0" style="left:162px;top:40px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:30px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v15H4zM4 11h16M8 3v5M16 3v5"/></svg>Lịch</div><i class="abs xw" style="left:162px;top:100px;width:48px"></i><i class="abs xpin t-show x1" style="left:162px;top:94px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:84px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg>File</div><i class="abs xw" style="left:162px;top:154px;width:48px"></i><i class="abs xpin t-show x2" style="left:162px;top:148px;--dx:34px"></i><div class="abs xtool" style="left:210px;top:138px"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Dữ liệu</div></div></div>
@@ -75,6 +77,7 @@ Trước khi làm, nói ngắn gọn bằng lời thường bạn sẽ làm gì 
 <script src="/data/lam-san-pham.js"></script>
 <script src="/data/voi-ai.js"></script>
 <script src="/data/tim-thay.js"></script>
+<script src="/signs.js"></script>
 <script src="/screens.js"></script>
 <script src="/app.js"></script>
 </body>
